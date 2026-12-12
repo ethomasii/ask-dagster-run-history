@@ -1,0 +1,20 @@
+{
+  "site_type": "dashboard",
+  "generated_at": "2026-12-12T15:16:18.347885+00:00",
+  "dashboard": {
+    "tiles": [
+      "Runs",
+      "Failure rate",
+      "Avg duration",
+      "Runs per day by status",
+      "Runs by weekday and hour",
+      "Job x status",
+      "Duration distribution",
+      "Duration by job",
+      "Failure rate by job",
+      "50 most recent failures"
+    ],
+    "rows": 83,
+    "live": false
+  }
+}

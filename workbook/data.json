@@ -1,0 +1,20 @@
+{
+  "site_type": "workbook",
+  "generated_at": "2026-12-12T15:16:18.651204+00:00",
+  "workbook": {
+    "rows": 83,
+    "columns": [
+      "runId",
+      "status",
+      "jobName",
+      "mode",
+      "tags",
+      "created_at",
+      "started_at",
+      "ended_at",
+      "is_failure",
+      "duration_seconds"
+    ],
+    "data": "data.parquet"
+  }
+}
