@@ -1,18 +1,18 @@
 {
   "site_type": "summary",
-  "generated_at": "2026-12-13T02:01:03.239700+00:00",
+  "generated_at": "2026-12-13T03:00:53.497906+00:00",
   "summary": {
     "period": "Last 7 days vs the 7 days before",
     "metrics": [
       {
         "label": "Runs",
-        "value": 136.0,
+        "value": 138.0,
         "previous": 0.0,
         "change": null
       },
       {
         "label": "Failure rate",
-        "value": 0.125,
+        "value": 0.12318840579710146,
         "previous": null,
         "change": null
       },
@@ -24,7 +24,7 @@
       },
       {
         "label": "Avg duration",
-        "value": 146.73682089552236,
+        "value": 145.3459338235294,
         "previous": null,
         "change": null
       }
