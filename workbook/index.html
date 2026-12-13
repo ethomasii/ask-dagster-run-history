@@ -149,6 +149,24 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 .chartctl select,.chartctl input[type=date]{width:auto;padding:2px 6px;border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--text);font:inherit;font-size:12.5px}
 .chartctl button{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:2px 9px;cursor:pointer;font:inherit;font-size:12.5px}.chartctl button:hover{border-color:var(--accent)}.chartctl [hidden]{display:none}
 .rate{display:inline-flex;gap:4px;margin-left:10px;vertical-align:middle}.rate button{background:transparent;border:1px solid var(--border);border-radius:8px;padding:0 7px;cursor:pointer;font-size:13px;line-height:1.6;opacity:.75}.rate button:hover{opacity:1}.rate button.on{border-color:var(--accent);background:var(--surface);opacity:1}
+.toolwrap{max-width:860px;margin:0 auto;padding:0 22px 50px}.toolwrap .page-head{padding:40px 0 18px}
+.toolform{display:flex;flex-direction:column;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}.toolform[hidden],.toolwrap .lede[hidden]{display:none}
+.backlink{display:inline-block;margin:0 0 12px;font-size:14px}
+.pbar{height:8px;border-radius:99px;background:var(--surface);border:1px solid var(--border);overflow:hidden;margin:10px 0 4px}.pbar>div{height:100%;width:0;background:var(--accent);transition:width .4s}.pbar[hidden]{display:none}
+.tf label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}.tf .help{font-size:12.5px;color:var(--muted);margin-top:5px}
+.tf input[type=text],.tf input[type=url],.tf input[type=password],.tf select,.tf textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+.tf textarea{min-height:90px;resize:vertical}.tf .req{color:#b91c1c;margin-left:3px}
+.drop{border:2px dashed var(--border);border-radius:12px;padding:22px;text-align:center;color:var(--muted);cursor:pointer}.drop.over{border-color:var(--accent);color:var(--text)}.drop b{color:var(--text)}
+.toolnote{font-size:12.5px;color:var(--muted)}.toolerr{color:#b91c1c;font-size:14px}
+.runbox{margin-top:22px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}.runbox[hidden]{display:none}
+.runhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}.runstate{font-weight:650}
+.runstate.ok{color:#17803d}.runstate.bad{color:#b42318}.runlog{margin:14px 0 0;max-height:260px;overflow:auto;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}.count{border:1px solid var(--border);border-radius:12px;padding:8px 14px;font-size:13.5px}.count b{font-size:20px;display:block}
+.count.tone-good b,.tone-good{color:#17803d}.count.tone-warn b,.tone-warn{color:#b45309}.count.tone-bad b,.tone-bad{color:#b42318}
+.checks{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.check{border:1px solid var(--border);border-radius:99px;padding:2px 10px;font-size:13px}.rsummary{margin:6px 0 10px}.rsummary p{margin:0 0 8px}
+.rtable{overflow-x:auto;margin-top:10px}.rtable table{border-collapse:collapse;width:100%;font-size:13.5px}.rtable th,.rtable td{border-bottom:1px solid var(--border);padding:7px 8px;text-align:left;vertical-align:top}
+.rtable td ul{margin:0;padding-left:16px}.rfilter{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.rfilter .chip.on{border-color:var(--accent);color:var(--text)}
+.runactions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px}
 .chatwrap{max-width:820px;margin:0 auto;padding:0 22px 40px;display:flex;flex-direction:column;min-height:calc(100vh - 170px)}
 .chatwrap .page-head{padding:40px 0 18px}.chatlog{flex:1;display:flex;flex-direction:column;gap:14px;padding:6px 0 20px}
 .msg{max-width:88%;padding:12px 16px;border-radius:16px;border:1px solid var(--border);background:var(--card);font-size:15.5px;line-height:1.6;overflow-wrap:anywhere}
@@ -188,7 +206,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
 <div class="dashwrap wbwrap">
   <div class="page-head"><div class="eyebrow">ericthomas-dagster / serverless</div><h1>Run workbook</h1><div class="lede">Every run, as a spreadsheet. Add a column (<strong>+ Column</strong>), group by job or week, filter, and <strong>Copy link to this view</strong> to share what you found.</div></div>
   <div id="wb"></div>
-  <script type="application/json" id="wbcfg">{"columns": ["runId", "jobName", "status", "started_at", "ended_at", "duration_seconds", "minutes", "failed"], "hidden": ["created_at", "is_failure", "mode"], "labels": {"runId": "Run", "jobName": "Job", "status": "Status", "started_at": "Started", "ended_at": "Ended", "duration_seconds": "Seconds"}, "formulas": [{"name": "minutes", "formula": "Round([duration_seconds] / 60, 1)"}, {"name": "failed", "formula": "If([status] = \"FAILURE\", 1, 0)"}], "summarize": {"minutes": "avg", "failed": "sum"}, "sort_by": "started_at", "sort": "desc", "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "profile": true, "rows": 127}</script>
+  <script type="application/json" id="wbcfg">{"columns": ["runId", "jobName", "status", "started_at", "ended_at", "duration_seconds", "minutes", "failed"], "hidden": ["created_at", "is_failure", "mode"], "labels": {"runId": "Run", "jobName": "Job", "status": "Status", "started_at": "Started", "ended_at": "Ended", "duration_seconds": "Seconds"}, "formulas": [{"name": "minutes", "formula": "Round([duration_seconds] / 60, 1)"}, {"name": "failed", "formula": "If([status] = \"FAILURE\", 1, 0)"}], "summarize": {"minutes": "avg", "failed": "sum"}, "sort_by": "started_at", "sort": "desc", "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "profile": true, "rows": 132}</script>
   <script>// static_site workbook: a spreadsheet-style view of one dataset. The rows ship as data.parquet next to the page and every
 // view (formula columns, filters, grouping with subtotals, sorting, the chart) is a SQL query run in the browser by DuckDB-WASM.
 // The whole view lives in the URL (#v=...), so a link is a saved analysis. Nothing is written anywhere.
@@ -1362,6 +1380,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   }
 })();
 </script>
+
 
 
 </body>
