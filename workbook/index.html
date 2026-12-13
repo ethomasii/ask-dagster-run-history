@@ -166,6 +166,12 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 .examples{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .askbar{position:sticky;bottom:0;background:var(--bg);padding:12px 0 6px;display:flex;gap:10px;align-items:flex-end;border-top:1px solid var(--border)}
 .askbar textarea{flex:1;min-height:48px;max-height:180px;resize:vertical;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:inherit;font-size:15.5px}
+.embedlink{display:inline-block;background:none;border:0;padding:0;margin-top:10px;color:var(--muted);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}.embedlink:hover{color:var(--accent)}
+dialog.embeddlg{max-width:640px;width:calc(100% - 32px);border:1px solid var(--border);border-radius:14px;background:var(--card);color:var(--text);padding:20px 22px}dialog.embeddlg::backdrop{background:rgba(15,23,42,.45)}
+.embeddlg h2{font-size:18px;margin:0 0 6px}.embeddlg p{font-size:13.5px;color:var(--muted);margin:6px 0 8px}.embeddlg code{font-size:12.5px}.embeddlg .row{display:flex;gap:8px;margin:6px 0 14px}
+.embeddlg textarea{width:100%;box-sizing:border-box;font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);resize:vertical}
+html.embed header.nav,html.embed .site-foot,html.embed .preview-banner,html.embed .chatwrap .page-head,html.embed .embedlink{display:none}
+html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.embed .chatlog{padding-top:14px}html.embed .msg{font-size:14.5px;max-width:94%}html.embed .askbar textarea{font-size:14.5px;min-height:42px}
 .site-foot{border-top:1px solid var(--border);padding:28px 0 40px;color:var(--muted);font-size:14px}.site-foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 </style>
@@ -182,7 +188,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 <div class="dashwrap wbwrap">
   <div class="page-head"><div class="eyebrow">ericthomas-dagster / serverless</div><h1>Run workbook</h1><div class="lede">Every run, as a spreadsheet. Add a column (<strong>+ Column</strong>), group by job or week, filter, and <strong>Copy link to this view</strong> to share what you found.</div></div>
   <div id="wb"></div>
-  <script type="application/json" id="wbcfg">{"columns": ["runId", "jobName", "status", "started_at", "ended_at", "duration_seconds", "minutes", "failed"], "hidden": ["created_at", "is_failure", "mode"], "labels": {"runId": "Run", "jobName": "Job", "status": "Status", "started_at": "Started", "ended_at": "Ended", "duration_seconds": "Seconds"}, "formulas": [{"name": "minutes", "formula": "Round([duration_seconds] / 60, 1)"}, {"name": "failed", "formula": "If([status] = \"FAILURE\", 1, 0)"}], "summarize": {"minutes": "avg", "failed": "sum"}, "sort_by": "started_at", "sort": "desc", "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "profile": true, "rows": 122}</script>
+  <script type="application/json" id="wbcfg">{"columns": ["runId", "jobName", "status", "started_at", "ended_at", "duration_seconds", "minutes", "failed"], "hidden": ["created_at", "is_failure", "mode"], "labels": {"runId": "Run", "jobName": "Job", "status": "Status", "started_at": "Started", "ended_at": "Ended", "duration_seconds": "Seconds"}, "formulas": [{"name": "minutes", "formula": "Round([duration_seconds] / 60, 1)"}, {"name": "failed", "formula": "If([status] = \"FAILURE\", 1, 0)"}], "summarize": {"minutes": "avg", "failed": "sum"}, "sort_by": "started_at", "sort": "desc", "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "profile": true, "rows": 127}</script>
   <script>// static_site workbook: a spreadsheet-style view of one dataset. The rows ship as data.parquet next to the page and every
 // view (formula columns, filters, grouping with subtotals, sorting, the chart) is a SQL query run in the browser by DuckDB-WASM.
 // The whole view lives in the URL (#v=...), so a link is a saved analysis. Nothing is written anywhere.
@@ -1286,7 +1292,7 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 </div>
 
 </main>
-<footer class="site-foot"><div class="wrap"><div>&copy; Dagster+ Run History</div><div>Updated Dec 12, 2026</div></div></footer>
+<footer class="site-foot"><div class="wrap"><div>&copy; Dagster+ Run History</div><div>Updated Dec 13, 2026</div></div></footer>
 
 
 <script>
