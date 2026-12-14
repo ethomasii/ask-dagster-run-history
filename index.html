@@ -150,6 +150,24 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 .chartctl button{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:2px 9px;cursor:pointer;font:inherit;font-size:12.5px}.chartctl button:hover{border-color:var(--accent)}.chartctl [hidden]{display:none}
 .rate{display:inline-flex;gap:4px;margin-left:10px;vertical-align:middle}.rate button{background:transparent;border:1px solid var(--border);border-radius:8px;padding:0 7px;cursor:pointer;font-size:13px;line-height:1.6;opacity:.75}.rate button:hover{opacity:1}.rate button.on{border-color:var(--accent);background:var(--surface);opacity:1}
 .toolwrap{max-width:860px;margin:0 auto;padding:0 22px 50px}.toolwrap .page-head{padding:40px 0 18px}
+.hitlwrap{max-width:900px;margin:0 auto;padding:0 22px 50px}.hitlwrap .page-head{padding:40px 0 14px}
+.hitlme{margin-top:8px;font-size:13px;color:var(--muted)}
+.hitltabs{display:flex;gap:8px;align-items:center;margin:6px 0 16px;flex-wrap:wrap}.hitltabs .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hcard{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin:0 0 14px}
+.hcard h3{margin:0 0 4px;font-size:17px}.hmeta{font-size:12.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.hmeta .due{color:#b45309}.hmeta .late{color:#b91c1c}.hq{white-space:pre-wrap;margin:12px 0 4px}
+.hcard details{margin-top:10px}.hcard summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.hctx{white-space:pre-wrap;word-break:break-word;max-height:360px;overflow:auto;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:12.5px;margin:8px 0 0}
+.hvotes{margin:10px 0 0;padding:0;list-style:none;font-size:13px}.hvotes li{margin:3px 0}
+.hform{display:flex;flex-direction:column;gap:10px;margin-top:14px;border-top:1px solid var(--border);padding-top:14px}
+.hform label{font-size:13px;font-weight:600}.hform textarea,.hform input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text)}
+.hform textarea{min-height:80px}.hform textarea.hedit{min-height:160px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.hchoices{display:flex;gap:8px;flex-wrap:wrap}.hchoices label{font-weight:400;border:1px solid var(--border);border-radius:999px;padding:5px 12px;cursor:pointer}
+.hchoices input{margin-right:6px}.hbtns{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn.reject{background:transparent;color:#b91c1c;border:1px solid #b91c1c}.herr{color:#b91c1c;font-size:13px}
+.hstatus{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle;background:var(--surface);border:1px solid var(--border)}
+.hstatus.approved{color:#047857;border-color:#047857}.hstatus.rejected{color:#b91c1c;border-color:#b91c1c}
+.htrail{font-size:12.5px;margin:8px 0 0;padding-left:18px}.htrail li{margin:2px 0}
 .toolform{display:flex;flex-direction:column;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}.toolform[hidden],.toolwrap .lede[hidden]{display:none}
 .backlink{display:inline-block;margin:0 0 12px;font-size:14px}
 .pbar{height:8px;border-radius:99px;background:var(--surface);border:1px solid var(--border);overflow:hidden;margin:10px 0 4px}.pbar>div{height:100%;width:0;background:var(--accent);transition:width .4s}.pbar[hidden]{display:none}
@@ -206,14 +224,14 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
 
 <div class="wrap sumwrap">
   <div class="page-head"><div class="eyebrow">ericthomas-dagster / serverless</div><h1>This week in runs</h1>
-    <div class="sumper">Last 7 days vs the 7 days before · to Dec 14, 2026 21:00 UTC</div><div class="lede">How the last 7 days compare with the 7 before. Drill into the <strong>Dashboard</strong> for trends or the <strong>Workbook</strong> for every run.</div></div>
+    <div class="sumper">Last 7 days vs the 7 days before · to Dec 14, 2026 22:01 UTC</div><div class="lede">How the last 7 days compare with the 7 before. Drill into the <strong>Dashboard</strong> for trends or the <strong>Workbook</strong> for every run.</div></div>
   <div class="kpis">
   
-    <div class="kpi tone-good"><div class="kl">Runs</div><div class="kv">255</div>
+    <div class="kpi tone-good"><div class="kl">Runs</div><div class="kv">259</div>
       <div class="kd"><span class="chip">▲ new</span><span class="kp">was 0</span></div>
       <div class="ks"><svg viewBox="0 0 120 30" width="120" height="30" class="spk"><polyline points="0.0,27.0 17.1,27.0 34.3,27.0 51.4,27.0 68.6,27.0 85.7,27.0 102.9,27.0 120.0,3.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="120.0" cy="3.0" r="2.6" fill="currentColor"/></svg></div></div>
   
-    <div class="kpi tone-flat"><div class="kl">Failure rate</div><div class="kv">7.8%</div>
+    <div class="kpi tone-flat"><div class="kl">Failure rate</div><div class="kv">7.7%</div>
       <div class="kd"><span class="chip"> new</span><span class="kp">was –</span></div>
       <div class="ks"></div></div>
   
@@ -221,7 +239,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       <div class="kd"><span class="chip">▲ new</span><span class="kp">was 0</span></div>
       <div class="ks"><svg viewBox="0 0 120 30" width="120" height="30" class="spk"><polyline points="0.0,27.0 17.1,27.0 34.3,27.0 51.4,27.0 68.6,27.0 85.7,27.0 102.9,27.0 120.0,3.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="120.0" cy="3.0" r="2.6" fill="currentColor"/></svg></div></div>
   
-    <div class="kpi tone-flat"><div class="kl">Avg duration</div><div class="kv">2m 17s</div>
+    <div class="kpi tone-flat"><div class="kl">Avg duration</div><div class="kv">2m 15s</div>
       <div class="kd"><span class="chip"> new</span><span class="kp">was –</span></div>
       <div class="ks"></div></div>
   
@@ -232,7 +250,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   
     <div class="topcard"><h3>Jobs with the most failures</h3><table><tr><td class="tn">1</td><td>__ASSET_JOB <span class="tag">new</span></td><td class="tv">17</td><td class="tp">was –</td></tr><tr><td class="tn">2</td><td>docs_weekly_refresh_job <span class="tag">new</span></td><td class="tv">1</td><td class="tp">was –</td></tr><tr><td class="tn">3</td><td>orchestration_pulse_weekly_job <span class="tag">new</span></td><td class="tv">1</td><td class="tp">was –</td></tr><tr><td class="tn">4</td><td>quake_map_hourly_job <span class="tag">new</span></td><td class="tv">1</td><td class="tp">was –</td></tr></table></div>
   
-    <div class="topcard"><h3>Busiest jobs</h3><table><tr><td class="tn">1</td><td>quake_map_hourly_job <span class="tag">new</span></td><td class="tv">86</td><td class="tp">was –</td></tr><tr><td class="tn">2</td><td>__ASSET_JOB <span class="tag">new</span></td><td class="tv">73</td><td class="tp">was –</td></tr><tr><td class="tn">3</td><td>run_history_hourly_job <span class="tag">new</span></td><td class="tv">70</td><td class="tp">was –</td></tr><tr><td class="tn">4</td><td>competitive_intel_daily_job <span class="tag">new</span></td><td class="tv">4</td><td class="tp">was –</td></tr><tr><td class="tn">5</td><td>dagster_changelog_daily_job <span class="tag">new</span></td><td class="tv">3</td><td class="tp">was –</td></tr></table></div>
+    <div class="topcard"><h3>Busiest jobs</h3><table><tr><td class="tn">1</td><td>quake_map_hourly_job <span class="tag">new</span></td><td class="tv">87</td><td class="tp">was –</td></tr><tr><td class="tn">2</td><td>__ASSET_JOB <span class="tag">new</span></td><td class="tv">74</td><td class="tp">was –</td></tr><tr><td class="tn">3</td><td>run_history_hourly_job <span class="tag">new</span></td><td class="tv">71</td><td class="tp">was –</td></tr><tr><td class="tn">4</td><td>competitive_intel_daily_job <span class="tag">new</span></td><td class="tv">4</td><td class="tp">was –</td></tr><tr><td class="tn">5</td><td>dagster_changelog_daily_job <span class="tag">new</span></td><td class="tv">3</td><td class="tp">was –</td></tr></table></div>
   
   </div>
   
@@ -312,6 +330,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   }
 })();
 </script>
+
 
 
 
