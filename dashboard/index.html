@@ -121,6 +121,27 @@ textarea{min-height:96px}.check{display:flex;gap:8px;align-items:center;font-wei
 .dtbody{flex:1 0 auto;position:relative;margin-top:8px}.h-s .dtbody{height:110px}.h-m .dtbody{height:280px}.h-l .dtbody{height:420px}
 .dcanvas{position:absolute;inset:0}.dbig{font-size:38px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.dsub{color:var(--muted);font-size:13px}
 .dspark{height:46px;margin-top:6px;position:relative}.h-m .dspark,.h-l .dspark{height:60%}.dempty{color:var(--muted);font-size:14px;padding:30px 0;text-align:center}
+.ddelta{color:var(--muted);font-size:12.5px;margin-top:2px}.ddelta b{font-weight:700;margin-right:4px}.ddelta.dd-good b{color:#17803d}.ddelta.dd-bad b{color:#b42318}
+.dbig.drule,.dtable td.drule{border-radius:6px}.dbig.drule{display:inline-block;padding:0 8px}
+.ddrill{position:fixed;z-index:50;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:4px;min-width:210px;max-width:300px;max-height:70vh;overflow:auto;font-size:13px}
+.ddrill .ddh{padding:6px 10px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--border);margin-bottom:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ddrill .ddh2{padding:6px 10px 2px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.ddi{display:block;width:100%;text-align:left;background:none;border:0;padding:6px 10px;border-radius:6px;font:inherit;color:var(--text);cursor:pointer}.ddi:hover,.ddi:focus{background:var(--surface);outline:none}.ddi.ddsub{padding-left:18px}
+.dmodal{position:fixed;inset:0;z-index:60;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;padding:24px}
+.dmcard{background:var(--card);color:var(--text);border-radius:12px;width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.dmhead{display:flex;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--border);flex-wrap:wrap}.dmhead h3{margin:0;font-size:15px;flex:1;min-width:200px}
+.dmbody{overflow:auto;padding:0 16px 12px;min-height:120px}.dmbody table{border-collapse:collapse;width:100%;font-size:13px}.dmbody th{position:sticky;top:0;background:var(--surface);text-align:left;padding:6px 8px}.dmbody td{padding:5px 8px;border-top:1px solid var(--border);white-space:nowrap}
+.dcrumb{font-size:12px;color:var(--muted);margin-top:2px}.dcrumb button{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font:inherit}.dcrumb button:hover{text-decoration:underline}.ddopt .ddn{color:var(--muted);font-size:11.5px;margin-left:6px}
+.deditbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px;padding:8px 12px;border:1px dashed var(--accent);border-radius:10px;font-size:13px;color:var(--muted)}.deditbar[hidden],.dedbar[hidden]{display:none}
+.dedbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:-4px -6px 8px;padding:6px;background:var(--surface);border-radius:8px;font-size:12.5px}
+.dedbar input{flex:1;min-width:110px;padding:4px 8px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:13px}
+.dedbar select{padding:4px 6px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:12.5px}.dedbar .dbtn{padding:2px 8px}
+.dhandle{cursor:grab;user-select:none;touch-action:none;padding:0 4px;color:var(--muted);font-size:16px}.dedit .dtile{outline:1px dashed var(--border);outline-offset:2px}
+.dtile.ddragging{opacity:.4}.dtile.ddropto{outline:2px dashed var(--accent);outline-offset:2px}.dedbtn{border-color:var(--accent);color:var(--accent)}
+textarea.dtext{width:100%;min-height:110px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:13px}
+.dask{display:inline-flex;gap:6px;align-items:center;flex:1 1 320px}.dfilters .dask input{flex:1;min-width:200px}.dask .dcount{white-space:normal}.dask .dbad{color:var(--bad,#b42318)}
+.dyaml{width:100%;min-height:50vh;margin-top:12px;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;white-space:pre}
+.dmd{font-size:14px;line-height:1.55}.dmd h4,.dmd h5,.dmd h6{margin:.3em 0 .2em}.dmd p{margin:.3em 0}.dmd ul{margin:.3em 0;padding-left:1.2em}.dmd code{background:var(--surface);padding:1px 4px;border-radius:4px;font-size:.92em}
 .dtable{position:absolute;inset:0;overflow:auto}.dtable table{border-collapse:collapse;width:100%;font-size:13px}.dtable th{position:sticky;top:0;background:var(--surface);text-align:left;font-weight:600}
 .dtable th,.dtable td{border-bottom:1px solid var(--border);padding:5px 8px;white-space:nowrap}.dtable tr.click{cursor:pointer}.dtable tr.click:hover td{background:var(--surface)}.dtable tr.on td{background:var(--accent);color:#fff}
 .dmap{position:absolute;inset:0;border-radius:8px;z-index:1}.dec{position:absolute;inset:0}
@@ -225,7 +246,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
 <div class="dashwrap">
   <div class="page-head"><div class="eyebrow">ericthomas-dagster / serverless</div><h1>Run history</h1></div>
   <div id="dash"></div>
-  <script type="application/json" id="dashcfg">{"tiles": [{"title": "Runs", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "agg": "count", "stacked": false, "trend": true, "width": 1}, {"title": "Failure rate", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "is_failure", "agg": "avg", "stacked": false, "format": "percent", "trend": true, "width": 1}, {"title": "Avg duration", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "duration_seconds", "agg": "avg", "stacked": false, "format": "duration", "trend": true, "width": 1}, {"title": "Runs per day by status", "kind": "bar", "tab": "Overview", "x": "started_at", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "group": "status", "agg": "count", "stacked": true, "trend": false, "width": 4}, {"title": "Runs by weekday and hour", "kind": "heatmap", "tab": "Overview", "x": "started_at", "bucket": "hour_of_day", "y": "started_at", "y_bucket": "weekday", "totals": true, "horizontal": false, "donut": false, "invert": false, "agg": "count", "stacked": false, "trend": false, "width": 4}, {"title": "Job x status", "kind": "pivot", "tab": "Jobs", "bucket": "day", "rows": ["jobName"], "cols": ["status"], "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "runId", "agg": "count", "stacked": false, "trend": false, "width": 4}, {"title": "Duration distribution", "kind": "histogram", "tab": "Jobs", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "bins": 30, "value": "duration_seconds", "stacked": false, "trend": false, "width": 2}, {"title": "Duration by job", "kind": "box", "tab": "Jobs", "x": "jobName", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "duration_seconds", "stacked": false, "trend": false, "width": 2}, {"title": "Failure rate by job", "kind": "bar", "tab": "Failures", "x": "jobName", "bucket": "day", "totals": true, "horizontal": true, "donut": false, "invert": false, "value": "is_failure", "agg": "avg", "stacked": false, "format": "percent", "trend": false, "width": 4}, {"title": "50 most recent failures", "kind": "table", "tab": "Failures", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "where": {"is_failure": 1}, "stacked": false, "limit": 50, "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "sort_by": "started_at", "columns": ["started_at", "jobName", "runId", "duration_seconds"], "trend": false, "width": 4}], "filters": [{"column": "jobName", "type": "multiselect", "label": "Job"}, {"column": "status", "type": "multiselect", "label": "Status"}], "workbook_url": "../workbook/", "time_column": "started_at", "cross_filter": true, "currency": "USD"}</script>
+  <script type="application/json" id="dashcfg">{"tiles": [{"title": "Runs", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "agg": "count", "stacked": false, "trend": true, "width": 1}, {"title": "Failure rate", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "is_failure", "agg": "avg", "stacked": false, "format": "percent", "trend": true, "width": 1}, {"title": "Avg duration", "kind": "number", "tab": "Overview", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "duration_seconds", "agg": "avg", "stacked": false, "format": "duration", "trend": true, "width": 1}, {"title": "Runs per day by status", "kind": "bar", "tab": "Overview", "x": "started_at", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "group": "status", "agg": "count", "stacked": true, "trend": false, "width": 4}, {"title": "Runs by weekday and hour", "kind": "heatmap", "tab": "Overview", "x": "started_at", "bucket": "hour_of_day", "y": "started_at", "y_bucket": "weekday", "totals": true, "horizontal": false, "donut": false, "invert": false, "agg": "count", "stacked": false, "trend": false, "width": 4}, {"title": "Job x status", "kind": "pivot", "tab": "Jobs", "bucket": "day", "rows": ["jobName"], "cols": ["status"], "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "runId", "agg": "count", "stacked": false, "trend": false, "width": 4}, {"title": "Duration distribution", "kind": "histogram", "tab": "Jobs", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "bins": 30, "value": "duration_seconds", "stacked": false, "trend": false, "width": 2}, {"title": "Duration by job", "kind": "box", "tab": "Jobs", "x": "jobName", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "value": "duration_seconds", "stacked": false, "trend": false, "width": 2}, {"title": "Failure rate by job", "kind": "bar", "tab": "Failures", "x": "jobName", "bucket": "day", "totals": true, "horizontal": true, "donut": false, "invert": false, "value": "is_failure", "agg": "avg", "stacked": false, "format": "percent", "trend": false, "width": 4}, {"title": "50 most recent failures", "kind": "table", "tab": "Failures", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "where": {"is_failure": 1}, "stacked": false, "limit": 50, "links": {"runId": "https://ericthomas-dagster.dagster.cloud/serverless/runs/{runId}"}, "sort_by": "started_at", "columns": ["started_at", "jobName", "runId", "duration_seconds"], "trend": false, "width": 4}], "filters": [{"column": "jobName", "type": "multiselect", "label": "Job"}, {"column": "status", "type": "multiselect", "label": "Status"}], "workbook_url": "../workbook/", "time_column": "started_at", "cross_filter": true, "editable": true, "drill": true, "currency": "USD", "tile_keys": ["title", "kind", "tab", "x", "bucket", "y", "y_bucket", "size", "source", "target", "path", "rows", "cols", "totals", "value2", "agg2", "format2", "label2", "horizontal", "donut", "goal", "goal_value", "bands", "min", "max", "invert", "cycle", "sets", "item", "end", "lower", "upper", "bins", "bin_width", "open", "high", "low", "close", "parent", "lat2", "lon2", "facet", "map_style", "region", "geojson", "geo_key", "group", "value", "agg", "where", "stacked", "limit", "sort", "links", "sort_by", "columns", "format", "trend", "subtitle", "lat", "lon", "width", "height", "description", "text", "compare", "compare_window", "good", "format_rules", "top_n"], "tile_kinds": ["line", "bar", "area", "pie", "scatter", "bubble", "heatmap", "number", "table", "pivot", "map", "sankey", "graph", "chord", "tree", "treemap", "sunburst", "rose", "polar", "radar", "gauge", "bullet", "spiral", "windrose", "venn", "gantt", "fan", "histogram", "density", "box", "violin", "candlestick", "stream", "waterfall", "funnel", "waffle", "marimekko", "parallel", "arc", "org", "text", "markdown"], "tile_defaults": {"kind": "bar", "bucket": "day", "totals": true, "horizontal": false, "donut": false, "invert": false, "stacked": false, "trend": false, "width": 2}}</script>
   <script type="application/json" id="dashdata">{"columns": ["runId", "status", "jobName", "started_at", "is_failure", "duration_seconds", "startTime", "endTime", "creationTime", "pipelineName", "mode", "created_at", "ended_at"], "types": {"runId": "text", "status": "text", "jobName": "text", "started_at": "time", "is_failure": "number", "duration_seconds": "number", "startTime": "number", "endTime": "number", "creationTime": "number", "pipelineName": "text", "mode": "text", "created_at": "time", "ended_at": "time"}, "rows": [["f55bee7c-f75f-4edd-b0cd-1d0a5748d945", "STARTED", "run_history_hourly_job", "2026-12-15T02:00:26Z", 0, null, 1797300026.50586, null, 1797300003.204465, "run_history_hourly_job", "default", "2026-12-15T02:00:03Z", null], ["688741de-6d7b-4bf9-8a2e-318759eed47a", "STARTED", "quake_map_hourly_job", "2026-12-15T02:00:31Z", 0, null, 1797300031.576659, null, 1797300002.197061, "quake_map_hourly_job", "default", "2026-12-15T02:00:02Z", null], ["e2067f27-92f5-4ebf-81f1-82d2cda418e1", "SUCCESS", "quake_map_hourly_job", "2026-12-15T01:00:35Z", 0, 63.505, 1797296435.036268, 1797296498.541032, 1797296402.72455, "quake_map_hourly_job", "default", "2026-12-15T01:00:02Z", "2026-12-15T01:01:38Z"], ["4058cefd-28c4-49cc-80d9-835b1edb9897", "SUCCESS", "run_history_hourly_job", "2026-12-15T01:00:32Z", 0, 44.31, 1797296432.07738, 1797296476.38774, 1797296402.221176, "run_history_hourly_job", "default", "2026-12-15T01:00:02Z", "2026-12-15T01:01:16Z"], ["4303b305-093a-4016-8bda-3cb07db91bf6", "SUCCESS", "quake_map_hourly_job", "2026-12-15T00:00:32Z", 0, 66.47, 1797292832.060202, 1797292898.529837, 1797292802.259708, "quake_map_hourly_job", "default", "2026-12-15T00:00:02Z", "2026-12-15T00:01:38Z"], ["1091dd4a-0fb4-4331-b3bb-7d8e8e113b65", "SUCCESS", "run_history_hourly_job", "2026-12-15T00:00:33Z", 0, 45.175, 1797292833.383684, 1797292878.558203, 1797292802.238651, "run_history_hourly_job", "default", "2026-12-15T00:00:02Z", "2026-12-15T00:01:18Z"], ["0d79c2d6-c2e9-4fac-802d-6a71b28f1283", "SUCCESS", "quake_map_hourly_job", "2026-12-14T23:00:28Z", 0, 66.453, 1797289228.230578, 1797289294.683476, 1797289204.700815, "quake_map_hourly_job", "default", "2026-12-14T23:00:04Z", "2026-12-14T23:01:34Z"], ["62d21f8e-8d07-4eaa-83e8-6da2f4d4c219", "SUCCESS", "run_history_hourly_job", "2026-12-14T23:00:31Z", 0, 41.959, 1797289231.193287, 1797289273.152593, 1797289204.665997, "run_history_hourly_job", "default", "2026-12-14T23:00:04Z", "2026-12-14T23:01:13Z"], ["4690f075-96e8-4b3b-82d7-cf6520dbe713", "SUCCESS", "run_history_hourly_job", "2026-12-14T22:00:44Z", 0, 45.576, 1797285644.605051, 1797285690.181282, 1797285603.806129, "run_history_hourly_job", "default", "2026-12-14T22:00:03Z", "2026-12-14T22:01:30Z"], ["5eb1e40a-e44b-476f-b67d-e3097d1d04a7", "SUCCESS", "quake_map_hourly_job", "2026-12-14T22:00:26Z", 0, 63.526, 1797285626.961054, 1797285690.486667, 1797285603.763668, "quake_map_hourly_job", "default", "2026-12-14T22:00:03Z", "2026-12-14T22:01:30Z"], ["f0d3a07c-e994-419f-b38d-6d8f90f49cb6", "SUCCESS", "hitl_digest_daily", "2026-12-14T21:21:34Z", 0, 28.391, 1797283294.338244, 1797283322.729719, 1797283268.183349, "hitl_digest_daily", "default", "2026-12-14T21:21:08Z", "2026-12-14T21:22:02Z"], ["e2c65ef5-5d6b-4376-ad0a-9caaadbaa061", "SUCCESS", "__ASSET_JOB", "2026-12-14T21:19:50Z", 0, 39.434, 1797283190.043968, 1797283229.477897, 1797283151.694153, "__ASSET_JOB", "default", "2026-12-14T21:19:11Z", "2026-12-14T21:20:29Z"], ["a528c3c6-0f99-4ab9-be69-1ea008c8117c", "SUCCESS", "quake_map_hourly_job", "2026-12-14T21:00:28Z", 0, 64.899, 1797282028.18055, 1797282093.07954, 1797282002.426171, "quake_map_hourly_job", "default", "2026-12-14T21:00:02Z", "2026-12-14T21:01:33Z"], ["627fd35b-29fb-45f2-931a-79e6298b5c80", "SUCCESS", "run_history_hourly_job", "2026-12-14T21:00:27Z", 0, 45.785, 1797282027.908596, 1797282073.693944, 1797282002.371653, "run_history_hourly_job", "default", "2026-12-14T21:00:02Z", "2026-12-14T21:01:13Z"], ["ed085154-48f9-4140-99b6-f85f5198ece5", "SUCCESS", "__ASSET_JOB", "2026-12-14T20:40:16Z", 0, 118.361, 1797280816.743811, 1797280935.104618, 1797280789.423285, "__ASSET_JOB", "default", "2026-12-14T20:39:49Z", "2026-12-14T20:42:15Z"], ["84ec76f2-db67-4c5a-a4c4-df3862046578", "SUCCESS", "__ASSET_JOB", "2026-12-14T20:40:17Z", 0, 247.658, 1797280817.181772, 1797281064.840097, 1797280786.121735, "__ASSET_JOB", "default", "2026-12-14T20:39:46Z", "2026-12-14T20:44:24Z"], ["d908ea52-5e88-49c8-8c67-04652bcf7712", "SUCCESS", "__ASSET_JOB", "2026-12-14T20:40:29Z", 0, 43.615, 1797280829.963271, 1797280873.577957, 1797280784.453632, "__ASSET_JOB", "default", "2026-12-14T20:39:44Z", "2026-12-14T20:41:13Z"], ["3f4e6e0e-c444-45b7-8bf5-884291657d4c", "SUCCESS", "quake_map_hourly_job", "2026-12-14T20:00:30Z", 0, 64.648, 1797278430.702198, 1797278495.350069, 1797278402.854443, "quake_map_hourly_job", "default", "2026-12-14T20:00:02Z", "2026-12-14T20:01:35Z"], ["4eb6d05f-c07a-46a5-99a6-111251c23c44", "SUCCESS", "run_history_hourly_job", "2026-12-14T20:00:29Z", 0, 41.747, 1797278429.089344, 1797278470.836453, 1797278402.830794, "run_history_hourly_job", "default", "2026-12-14T20:00:02Z", "2026-12-14T20:01:10Z"], ["ecd5a605-d7ca-4324-b9c3-ad80401efe9b", "SUCCESS", "__ASSET_JOB", "2026-12-14T19:23:35Z", 0, 425.834, 1797276215.279016, 1797276641.112919, 1797276184.099135, "__ASSET_JOB", "default", "2026-12-14T19:23:04Z", "2026-12-14T19:30:41Z"], ["404ddcc1-eabb-417b-b9dc-04f5d5f3aeb2", "SUCCESS", "run_history_hourly_job", "2026-12-14T19:00:43Z", 0, 40.709, 1797274843.46999, 1797274884.178621, 1797274803.321605, "run_history_hourly_job", "default", "2026-12-14T19:00:03Z", "2026-12-14T19:01:24Z"], ["5db0067c-6cb7-413f-bd23-543fdcaabe06", "SUCCESS", "quake_map_hourly_job", "2026-12-14T19:00:25Z", 0, 70.426, 1797274825.290727, 1797274895.716524, 1797274803.31373, "quake_map_hourly_job", "default", "2026-12-14T19:00:03Z", "2026-12-14T19:01:35Z"], ["51ebd334-e61c-4837-a0ab-63d3e595ee35", "FAILURE", "__ASSET_JOB", "2026-12-14T18:44:16Z", 1, 222.564, 1797273856.183885, 1797274078.748222, 1797273825.282946, "__ASSET_JOB", "default", "2026-12-14T18:43:45Z", "2026-12-14T18:47:58Z"], ["d0e0c420-d2c9-4a48-a898-263fa6170c43", "SUCCESS", "__ASSET_JOB", "2026-12-14T18:17:45Z", 0, 289.221, 1797272265.844362, 1797272555.065759, 1797272241.59361, "__ASSET_JOB", "default", "2026-12-14T18:17:21Z", "2026-12-14T18:22:35Z"], ["221ab31c-597b-4df5-9515-ab6ca24fc1f9", "SUCCESS", "__ASSET_JOB", "2026-12-14T18:11:27Z", 0, 37.488, 1797271887.79199, 1797271925.280226, 1797271856.930664, "__ASSET_JOB", "default", "2026-12-14T18:10:56Z", "2026-12-14T18:12:05Z"], ["2c4516ee-6075-489b-b1fb-897154d069d1", "SUCCESS", "run_history_hourly_job", "2026-12-14T18:00:44Z", 0, 41.653, 1797271244.705274, 1797271286.35851, 1797271202.882975, "run_history_hourly_job", "default", "2026-12-14T18:00:02Z", "2026-12-14T18:01:26Z"], ["a96032f2-a48f-496d-881d-ae064e73aced", "SUCCESS", "quake_map_hourly_job", "2026-12-14T18:00:25Z", 0, 68.917, 1797271225.1854, 1797271294.102533, 1797271202.816961, "quake_map_hourly_job", "default", "2026-12-14T18:00:02Z", "2026-12-14T18:01:34Z"], ["ec6ea62a-9df9-4132-8399-4d1cfc2d5c2f", "SUCCESS", "quake_map_hourly_job", "2026-12-14T17:00:28Z", 0, 67.499, 1797267628.41527, 1797267695.914292, 1797267601.685094, "quake_map_hourly_job", "default", "2026-12-14T17:00:01Z", "2026-12-14T17:01:35Z"], ["e9bac3cd-027b-4277-b1dc-47652cabc76c", "SUCCESS", "run_history_hourly_job", "2026-12-14T17:00:31Z", 0, 40.726, 1797267631.699069, 1797267672.424585, 1797267601.670307, "run_history_hourly_job", "default", "2026-12-14T17:00:01Z", "2026-12-14T17:01:12Z"], ["8d437e8b-7959-4db2-b6a6-723d11df8cdd", "FAILURE", "orchestration_pulse_weekly_job", "2026-12-14T16:00:29Z", 1, 9.927, 1797264029.045444, 1797264038.972262, 1797264002.91614, "orchestration_pulse_weekly_job", "default", "2026-12-14T16:00:02Z", "2026-12-14T16:00:38Z"], ["9f7772f7-b217-49d7-b878-7d2991387c73", "SUCCESS", "quake_map_hourly_job", "2026-12-14T16:00:25Z", 0, 68.692, 1797264025.618399, 1797264094.310655, 1797264002.757341, "quake_map_hourly_job", "default", "2026-12-14T16:00:02Z", "2026-12-14T16:01:34Z"], ["8070c294-4765-4b1f-bd1d-86fd73754e76", "SUCCESS", "run_history_hourly_job", "2026-12-14T16:00:26Z", 0, 41.323, 1797264026.342634, 1797264067.66602, 1797264002.358302, "run_history_hourly_job", "default", "2026-12-14T16:00:02Z", "2026-12-14T16:01:07Z"], ["99d160a9-5046-4b71-8c89-d1e677534b0a", "SUCCESS", "__ASSET_JOB", "2026-12-14T15:23:40Z", 0, 5.404, 1797261820.425703, 1797261825.829545, 1797261795.08283, "__ASSET_JOB", "default", "2026-12-14T15:23:15Z", "2026-12-14T15:23:45Z"], ["234e37ee-fd9d-4c60-83f4-d22260fc7342", "SUCCESS", "__ASSET_JOB", "2026-12-14T15:23:31Z", 0, 5.553, 1797261811.590201, 1797261817.143024, 1797261780.864249, "__ASSET_JOB", "default", "2026-12-14T15:23:00Z", "2026-12-14T15:23:37Z"], ["08fbbd24-24db-4954-a3d9-40c7201e4ed3", "SUCCESS", "__ASSET_JOB", "2026-12-14T15:23:13Z", 0, 36.609, 1797261793.422072, 1797261830.030643, 1797261771.466505, "__ASSET_JOB", "default", "2026-12-14T15:22:51Z", "2026-12-14T15:23:50Z"], ["f5eb9203-bb0d-4aca-9272-396262b0c37a", "SUCCESS", "competitive_intel_daily_job", "2026-12-14T15:00:27Z", 0, 225.177, 1797260427.090185, 1797260652.267028, 1797260401.851198, "competitive_intel_daily_job", "default", "2026-12-14T15:00:01Z", "2026-12-14T15:04:12Z"], ["65c22029-ab8f-4817-aba2-015e53343163", "SUCCESS", "quake_map_hourly_job", "2026-12-14T15:00:25Z", 0, 69.991, 1797260425.565574, 1797260495.556355, 1797260401.845251, "quake_map_hourly_job", "default", "2026-12-14T15:00:01Z", "2026-12-14T15:01:35Z"], ["51d76c91-cd55-4e79-9074-fcba12592cb4", "SUCCESS", "run_history_hourly_job", "2026-12-14T15:00:24Z", 0, 40.259, 1797260424.221628, 1797260464.480257, 1797260401.842865, "run_history_hourly_job", "default", "2026-12-14T15:00:01Z", "2026-12-14T15:01:04Z"], ["eceabb72-ce46-46d0-b64a-43209f991908", "SUCCESS", "run_history_hourly_job", "2026-12-14T14:00:31Z", 0, 38.411, 1797256831.974843, 1797256870.386224, 1797256803.764176, "run_history_hourly_job", "default", "2026-12-14T14:00:03Z", "2026-12-14T14:01:10Z"], ["1714b265-de3d-4051-b87c-094c753a0201", "SUCCESS", "quake_map_hourly_job", "2026-12-14T14:00:29Z", 0, 68.224, 1797256829.557417, 1797256897.781134, 1797256803.257999, "quake_map_hourly_job", "default", "2026-12-14T14:00:03Z", "2026-12-14T14:01:37Z"], ["031c386f-ab31-42f3-9f7f-2d013438387d", "SUCCESS", "ecosystem_briefing_weekdays_job", "2026-12-14T13:00:34Z", 0, 194.177, 1797253234.386268, 1797253428.563211, 1797253202.840496, "ecosystem_briefing_weekdays_job", "default", "2026-12-14T13:00:02Z", "2026-12-14T13:03:48Z"], ["3432074e-3da1-4ddf-a9ec-9af02e900a0b", "SUCCESS", "quake_map_hourly_job", "2026-12-14T13:00:26Z", 0, 69.903, 1797253226.271198, 1797253296.174414, 1797253202.703323, "quake_map_hourly_job", "default", "2026-12-14T13:00:02Z", "2026-12-14T13:01:36Z"], ["89f75882-3b43-49af-b490-da0196adc6d0", "SUCCESS", "run_history_hourly_job", "2026-12-14T13:00:29Z", 0, 37.584, 1797253229.355912, 1797253266.939434, 1797253202.703079, "run_history_hourly_job", "default", "2026-12-14T13:00:02Z", "2026-12-14T13:01:06Z"], ["843097a2-f1ed-4df3-8d26-4b1c542b3fdd", "SUCCESS", "run_history_hourly_job", "2026-12-14T12:00:26Z", 0, 38.657, 1797249626.162426, 1797249664.819398, 1797249602.734035, "run_history_hourly_job", "default", "2026-12-14T12:00:02Z", "2026-12-14T12:01:04Z"], ["a04f6e0b-a376-441d-bd28-04c4502bab20", "SUCCESS", "quake_map_hourly_job", "2026-12-14T12:00:28Z", 0, 64.517, 1797249628.980882, 1797249693.49758, 1797249602.720224, "quake_map_hourly_job", "default", "2026-12-14T12:00:02Z", "2026-12-14T12:01:33Z"], ["cd325aab-a59f-404d-991d-3cd87c698b25", "SUCCESS", "run_history_hourly_job", "2026-12-14T11:00:27Z", 0, 38.464, 1797246027.922123, 1797246066.386057, 1797246004.189346, "run_history_hourly_job", "default", "2026-12-14T11:00:04Z", "2026-12-14T11:01:06Z"], ["3c081ae4-77bb-4e35-b873-f02d56a65def", "SUCCESS", "quake_map_hourly_job", "2026-12-14T11:00:31Z", 0, 64.846, 1797246031.566257, 1797246096.412085, 1797246004.168264, "quake_map_hourly_job", "default", "2026-12-14T11:00:04Z", "2026-12-14T11:01:36Z"], ["765aeb54-ac56-48d8-9860-f8d5e8cca8b7", "SUCCESS", "run_history_hourly_job", "2026-12-14T10:00:34Z", 0, 37.94, 1797242434.128592, 1797242472.068621, 1797242403.20025, "run_history_hourly_job", "default", "2026-12-14T10:00:03Z", "2026-12-14T10:01:12Z"], ["77b6770e-a6d3-4fd4-aa2a-0081df869449", "SUCCESS", "quake_map_hourly_job", "2026-12-14T10:00:31Z", 0, 70.056, 1797242431.457013, 1797242501.513289, 1797242403.19017, "quake_map_hourly_job", "default", "2026-12-14T10:00:03Z", "2026-12-14T10:01:41Z"], ["4eb732ea-bcb5-4674-832b-3f2a77ca4491", "SUCCESS", "quake_map_hourly_job", "2026-12-14T09:00:28Z", 0, 66.796, 1797238828.12687, 1797238894.923177, 1797238803.192173, "quake_map_hourly_job", "default", "2026-12-14T09:00:03Z", "2026-12-14T09:01:34Z"], ["b04fd18c-3384-4ecb-8783-c1a5f6feb55d", "SUCCESS", "run_history_hourly_job", "2026-12-14T09:00:31Z", 0, 38.75, 1797238831.642698, 1797238870.392927, 1797238802.690413, "run_history_hourly_job", "default", "2026-12-14T09:00:02Z", "2026-12-14T09:01:10Z"], ["fb9ec80a-5b3f-4071-98c0-49149412ef08", "SUCCESS", "company_drive_weekly_refresh_job", "2026-12-14T09:00:31Z", 0, 436.242, 1797238831.418245, 1797239267.660164, 1797238802.505353, "company_drive_weekly_refresh_job", "default", "2026-12-14T09:00:02Z", "2026-12-14T09:07:47Z"], ["d3344ea5-0ab9-448d-9db4-38226362f676", "SUCCESS", "company_notion_weekly_refresh_job", "2026-12-14T08:30:32Z", 0, 5465.703, 1797237032.391838, 1797242498.095074, 1797237002.853006, "company_notion_weekly_refresh_job", "default", "2026-12-14T08:30:02Z", "2026-12-14T10:01:38Z"], ["4219bc0d-1580-45fd-8e2b-65fdf6f42216", "SUCCESS", "company_website_weekly_refresh_job", "2026-12-14T08:00:26Z", 0, 351.934, 1797235226.511896, 1797235578.445579, 1797235203.012511, "company_website_weekly_refresh_job", "default", "2026-12-14T08:00:03Z", "2026-12-14T08:06:18Z"], ["4721dc57-666b-4ee2-b2f7-f17dfc91f511", "SUCCESS", "data_eng_weekly_monday_job", "2026-12-14T08:00:25Z", 0, 110.057, 1797235225.415003, 1797235335.471649, 1797235203.001464, "data_eng_weekly_monday_job", "default", "2026-12-14T08:00:03Z", "2026-12-14T08:02:15Z"], ["09f64840-c782-4de7-8e90-f6c5f702430c", "SUCCESS", "quake_map_hourly_job", "2026-12-14T08:00:26Z", 0, 68.862, 1797235226.185139, 1797235295.046885, 1797235202.791023, "quake_map_hourly_job", "default", "2026-12-14T08:00:02Z", "2026-12-14T08:01:35Z"], ["51c526ec-6c0d-4dde-8b72-c9c562d878c0", "SUCCESS", "run_history_hourly_job", "2026-12-14T08:00:26Z", 0, 39.31, 1797235226.491284, 1797235265.800893, 1797235202.776725, "run_history_hourly_job", "default", "2026-12-14T08:00:02Z", "2026-12-14T08:01:05Z"], ["ddb9eb99-388b-4161-8309-9fbfc5c23b13", "SUCCESS", "github_weekly_refresh_job", "2026-12-14T07:00:26Z", 0, 677.012, 1797231626.817093, 1797232303.828717, 1797231602.4957, "github_weekly_refresh_job", "default", "2026-12-14T07:00:02Z", "2026-12-14T07:11:43Z"], ["db777c9f-61f1-4d17-b32d-3b9004166f35", "SUCCESS", "run_history_hourly_job", "2026-12-14T07:00:25Z", 0, 41.884, 1797231625.877367, 1797231667.761023, 1797231602.266815, "run_history_hourly_job", "default", "2026-12-14T07:00:02Z", "2026-12-14T07:01:07Z"], ["cdfe3cce-3e86-4ed7-bd05-ceba3a2dc1e7", "SUCCESS", "quake_map_hourly_job", "2026-12-14T07:00:27Z", 0, 69.45, 1797231627.043602, 1797231696.49364, 1797231602.235068, "quake_map_hourly_job", "default", "2026-12-14T07:00:02Z", "2026-12-14T07:01:36Z"], ["bd1d7b30-de49-47a5-9489-e54c14ca2f83", "SUCCESS", "dcc_directory_daily_job", "2026-12-14T06:00:32Z", 0, 48.645, 1797228032.554146, 1797228081.199049, 1797228004.296478, "dcc_directory_daily_job", "default", "2026-12-14T06:00:04Z", "2026-12-14T06:01:21Z"], ["e4aeee13-d658-4bb1-8466-e7fc960cabdf", "SUCCESS", "quake_map_hourly_job", "2026-12-14T06:00:35Z", 0, 65.093, 1797228035.720622, 1797228100.813478, 1797228004.209349, "quake_map_hourly_job", "default", "2026-12-14T06:00:04Z", "2026-12-14T06:01:40Z"], ["a259b13e-1e9c-4943-bcc1-a8fd885ee6cf", "SUCCESS", "run_history_hourly_job", "2026-12-14T06:00:25Z", 0, 44.041, 1797228025.709509, 1797228069.75083, 1797228003.221327, "run_history_hourly_job", "default", "2026-12-14T06:00:03Z", "2026-12-14T06:01:09Z"], ["568c63b8-f405-427b-a2fe-28bbf760bde7", "SUCCESS", "docs_weekly_refresh_job", "2026-12-14T06:00:34Z", 0, 387.231, 1797228034.030678, 1797228421.261568, 1797228002.54322, "docs_weekly_refresh_job", "default", "2026-12-14T06:00:02Z", "2026-12-14T06:07:01Z"], ["5db71429-c3ea-4e6f-abeb-3b2b664693ed", "FAILURE", "docs_weekly_refresh_job", "2026-12-14T06:00:32Z", 1, 285.221, 1797228032.273917, 1797228317.49538, 1797228002.502016, "docs_weekly_refresh_job", "default", "2026-12-14T06:00:02Z", "2026-12-14T06:05:17Z"], ["f7602995-a518-4262-9d35-b53a571b7955", "SUCCESS", "leaderboard_daily_job", "2026-12-14T06:00:27Z", 0, 87.41, 1797228027.205201, 1797228114.614725, 1797228002.43296, "leaderboard_daily_job", "default", "2026-12-14T06:00:02Z", "2026-12-14T06:01:54Z"], ["f87e80a4-5937-4c6e-9f31-3738f622cfb8", "SUCCESS", "dagster_changelog_daily_job", "2026-12-14T06:00:32Z", 0, 83.872, 1797228032.764743, 1797228116.636774, 1797228002.42892, "dagster_changelog_daily_job", "default", "2026-12-14T06:00:02Z", "2026-12-14T06:01:56Z"], ["12571b86-a731-4f13-93bc-3cdf79ed4741", "SUCCESS", "dcc_landing_daily_job", "2026-12-14T06:00:34Z", 0, 59.172, 1797228034.593313, 1797228093.76576, 1797228002.413302, "dcc_landing_daily_job", "default", "2026-12-14T06:00:02Z", "2026-12-14T06:01:33Z"], ["126df01e-129f-434d-a7aa-2bff8beb97b2", "SUCCESS", "run_history_hourly_job", "2026-12-14T05:00:28Z", 0, 39.378, 1797224428.202852, 1797224467.58066, 1797224402.222927, "run_history_hourly_job", "default", "2026-12-14T05:00:02Z", "2026-12-14T05:01:07Z"], ["68a27297-aabc-47d6-8705-e4876f17370c", "SUCCESS", "quake_map_hourly_job", "2026-12-14T05:00:23Z", 0, 65.915, 1797224423.808042, 1797224489.722924, 1797224402.204499, "quake_map_hourly_job", "default", "2026-12-14T05:00:02Z", "2026-12-14T05:01:29Z"], ["16895973-063c-419a-8c78-c872fb64cf02", "SUCCESS", "quake_map_hourly_job", "2026-12-14T04:00:32Z", 0, 67.857, 1797220832.680274, 1797220900.537187, 1797220802.176054, "quake_map_hourly_job", "default", "2026-12-14T04:00:02Z", "2026-12-14T04:01:40Z"], ["21975b73-452c-4325-8eaf-08dcb85b8eb9", "SUCCESS", "run_history_hourly_job", "2026-12-14T04:00:28Z", 0, 39.522, 1797220828.528001, 1797220868.050457, 1797220802.165364, "run_history_hourly_job", "default", "2026-12-14T04:00:02Z", "2026-12-14T04:01:08Z"], ["cac26307-81bb-42a0-a06a-5e9c50c36713", "SUCCESS", "quake_map_hourly_job", "2026-12-14T03:00:30Z", 0, 63.752, 1797217230.46277, 1797217294.214527, 1797217203.213149, "quake_map_hourly_job", "default", "2026-12-14T03:00:03Z", "2026-12-14T03:01:34Z"], ["1604d4ce-9603-4cc5-ad11-d8e2350dda1a", "SUCCESS", "run_history_hourly_job", "2026-12-14T03:00:27Z", 0, 40.202, 1797217227.518189, 1797217267.720438, 1797217202.206791, "run_history_hourly_job", "default", "2026-12-14T03:00:02Z", "2026-12-14T03:01:07Z"], ["3d4bf9d1-2fdc-4200-ad25-cb098459990f", "SUCCESS", "quake_map_hourly_job", "2026-12-14T02:00:27Z", 0, 63.504, 1797213627.368858, 1797213690.873221, 1797213602.677078, "quake_map_hourly_job", "default", "2026-12-14T02:00:02Z", "2026-12-14T02:01:30Z"], ["97fed11a-dd55-4a31-afba-9c0e32d8acda", "SUCCESS", "run_history_hourly_job", "2026-12-14T02:00:26Z", 0, 40.741, 1797213626.540306, 1797213667.281314, 1797213602.271294, "run_history_hourly_job", "default", "2026-12-14T02:00:02Z", "2026-12-14T02:01:07Z"], ["0ac25765-acee-4b17-98fc-5b0ca1d0da95", "SUCCESS", "quake_map_hourly_job", "2026-12-14T01:00:31Z", 0, 62.269, 1797210031.316941, 1797210093.586285, 1797210001.698776, "quake_map_hourly_job", "default", "2026-12-14T01:00:01Z", "2026-12-14T01:01:33Z"], ["b66b1647-f841-4e86-9856-15b30db4a58a", "SUCCESS", "run_history_hourly_job", "2026-12-14T01:00:33Z", 0, 40.241, 1797210033.031238, 1797210073.272092, 1797210001.690321, "run_history_hourly_job", "default", "2026-12-14T01:00:01Z", "2026-12-14T01:01:13Z"], ["3d371ea3-fb04-4161-8fdb-7ff497f7841c", "SUCCESS", "run_history_hourly_job", "2026-12-14T00:00:28Z", 0, 37.351, 1797206428.829911, 1797206466.180567, 1797206403.21047, "run_history_hourly_job", "default", "2026-12-14T00:00:03Z", "2026-12-14T00:01:06Z"], ["2b12da5a-57c7-4e0c-b098-84e00fa27fca", "SUCCESS", "quake_map_hourly_job", "2026-12-14T00:00:26Z", 0, 75.047, 1797206426.18464, 1797206501.23123, 1797206402.701315, "quake_map_hourly_job", "default", "2026-12-14T00:00:02Z", "2026-12-14T00:01:41Z"], ["0d0cbb1b-ea47-44c6-bd16-480ed4a3dadd", "SUCCESS", "run_history_hourly_job", "2026-12-13T23:00:31Z", 0, 37.689, 1797202831.31339, 1797202869.002314, 1797202802.706392, "run_history_hourly_job", "default", "2026-12-13T23:00:02Z", "2026-12-13T23:01:09Z"], ["9226e723-805c-4830-b8f5-3d207f0b055c", "SUCCESS", "quake_map_hourly_job", "2026-12-13T23:00:24Z", 0, 66.344, 1797202824.882471, 1797202891.226086, 1797202802.699189, "quake_map_hourly_job", "default", "2026-12-13T23:00:02Z", "2026-12-13T23:01:31Z"], ["8df06429-42ee-49c6-a419-b5d6d698e880", "SUCCESS", "run_history_hourly_job", "2026-12-13T22:00:28Z", 0, 37.593, 1797199228.778391, 1797199266.371586, 1797199202.683794, "run_history_hourly_job", "default", "2026-12-13T22:00:02Z", "2026-12-13T22:01:06Z"], ["d0e126bb-cc41-4f14-8fba-2df8391a363d", "SUCCESS", "quake_map_hourly_job", "2026-12-13T22:00:27Z", 0, 68.661, 1797199227.988078, 1797199296.649388, 1797199202.176962, "quake_map_hourly_job", "default", "2026-12-13T22:00:02Z", "2026-12-13T22:01:36Z"], ["e88e3eeb-180d-4680-812c-bd1dbf2a61a2", "SUCCESS", "run_history_hourly_job", "2026-12-13T21:00:26Z", 0, 37.798, 1797195626.969319, 1797195664.767605, 1797195601.675671, "run_history_hourly_job", "default", "2026-12-13T21:00:01Z", "2026-12-13T21:01:04Z"], ["ddd3cf3a-9efe-43fa-89fe-17c5fb7b36d4", "SUCCESS", "quake_map_hourly_job", "2026-12-13T21:00:27Z", 0, 61.478, 1797195627.826573, 1797195689.304214, 1797195601.672075, "quake_map_hourly_job", "default", "2026-12-13T21:00:01Z", "2026-12-13T21:01:29Z"], ["d0349bd6-8ffa-4014-82db-c31ce8e24104", "SUCCESS", "run_history_hourly_job", "2026-12-13T20:00:29Z", 0, 38.176, 1797192029.000551, 1797192067.176665, 1797192001.708235, "run_history_hourly_job", "default", "2026-12-13T20:00:01Z", "2026-12-13T20:01:07Z"], ["625b110b-615a-4838-b1be-72809072fcd9", "SUCCESS", "quake_map_hourly_job", "2026-12-13T20:00:24Z", 0, 67.338, 1797192024.80127, 1797192092.139432, 1797192001.703645, "quake_map_hourly_job", "default", "2026-12-13T20:00:01Z", "2026-12-13T20:01:32Z"], ["ebce284c-79d9-4871-80c2-0123502f920b", "SUCCESS", "quake_map_hourly_job", "2026-12-13T19:00:21Z", 0, 66.053, 1797188421.709697, 1797188487.762653, 1797188402.675125, "quake_map_hourly_job", "default", "2026-12-13T19:00:02Z", "2026-12-13T19:01:27Z"], ["fbd9f694-5592-4069-b2b1-0d2971a9f0b6", "SUCCESS", "run_history_hourly_job", "2026-12-13T19:00:39Z", 0, 38.788, 1797188439.147809, 1797188477.936146, 1797188402.667511, "run_history_hourly_job", "default", "2026-12-13T19:00:02Z", "2026-12-13T19:01:17Z"], ["6e729129-9be3-422a-9090-feadaa1d8b24", "SUCCESS", "quake_map_hourly_job", "2026-12-13T18:00:26Z", 0, 63.684, 1797184826.119173, 1797184889.802996, 1797184802.270203, "quake_map_hourly_job", "default", "2026-12-13T18:00:02Z", "2026-12-13T18:01:29Z"], ["bb873f96-340b-40a8-abbd-687158fa2c5f", "SUCCESS", "run_history_hourly_job", "2026-12-13T18:00:31Z", 0, 39.733, 1797184831.024123, 1797184870.75715, 1797184802.267356, "run_history_hourly_job", "default", "2026-12-13T18:00:02Z", "2026-12-13T18:01:10Z"], ["634d121b-7c69-43ee-b809-171aae65bb63", "SUCCESS", "quake_map_hourly_job", "2026-12-13T17:00:30Z", 0, 65.2, 1797181230.644057, 1797181295.844087, 1797181202.663311, "quake_map_hourly_job", "default", "2026-12-13T17:00:02Z", "2026-12-13T17:01:35Z"], ["3c2c5c1a-b5b3-4237-adc0-a16ae8bf6713", "SUCCESS", "run_history_hourly_job", "2026-12-13T17:00:29Z", 0, 42.154, 1797181229.664041, 1797181271.817785, 1797181202.654481, "run_history_hourly_job", "default", "2026-12-13T17:00:02Z", "2026-12-13T17:01:11Z"], ["39331331-3d04-4d65-a00a-2614a95d438e", "SUCCESS", "run_history_hourly_job", "2026-12-13T16:00:25Z", 0, 40.342, 1797177625.906974, 1797177666.249342, 1797177602.224248, "run_history_hourly_job", "default", "2026-12-13T16:00:02Z", "2026-12-13T16:01:06Z"], ["3fbf1dc5-7a17-4456-950f-ffb31934434d", "SUCCESS", "quake_map_hourly_job", "2026-12-13T16:00:26Z", 0, 62.569, 1797177626.808574, 1797177689.377951, 1797177602.216308, "quake_map_hourly_job", "default", "2026-12-13T16:00:02Z", "2026-12-13T16:01:29Z"], ["dda9b213-035b-4bbb-bfd8-1a44b8f1837e", "SUCCESS", "run_history_hourly_job", "2026-12-13T15:00:24Z", 0, 40.99, 1797174024.784266, 1797174065.773967, 1797174003.406952, "run_history_hourly_job", "default", "2026-12-13T15:00:03Z", "2026-12-13T15:01:05Z"], ["5bf90a70-5ac4-46c8-a134-d0c2a9eae05d", "SUCCESS", "quake_map_hourly_job", "2026-12-13T15:00:32Z", 0, 69.096, 1797174032.859017, 1797174101.955069, 1797174002.915415, "quake_map_hourly_job", "default", "2026-12-13T15:00:02Z", "2026-12-13T15:01:41Z"], ["a7428339-0c4c-46ac-a310-308af5c59be3", "SUCCESS", "competitive_intel_daily_job", "2026-12-13T15:00:25Z", 0, 183.061, 1797174025.783351, 1797174208.844828, 1797174002.907911, "competitive_intel_daily_job", "default", "2026-12-13T15:00:02Z", "2026-12-13T15:03:28Z"], ["f6dcb046-35da-477d-a361-6adb9c9860fe", "SUCCESS", "run_history_hourly_job", "2026-12-13T14:00:24Z", 0, 42.492, 1797170424.80526, 1797170467.297194, 1797170402.798883, "run_history_hourly_job", "default", "2026-12-13T14:00:02Z", "2026-12-13T14:01:07Z"], ["8ff484ff-b3c6-4c9e-a817-ff3c2f943b5d", "SUCCESS", "quake_map_hourly_job", "2026-12-13T14:00:23Z", 0, 63.995, 1797170423.592583, 1797170487.587526, 1797170402.776265, "quake_map_hourly_job", "default", "2026-12-13T14:00:02Z", "2026-12-13T14:01:27Z"], ["d20c0b23-d817-4b44-bb94-379f24d5a6d7", "SUCCESS", "__ASSET_JOB", "2026-12-13T13:54:44Z", 0, 14.898, 1797170084.145781, 1797170099.043777, 1797170053.361599, "__ASSET_JOB", "default", "2026-12-13T13:54:13Z", "2026-12-13T13:54:59Z"], ["92bbddf1-45b1-49ef-aaa5-7d257703403c", "SUCCESS", "__ASSET_JOB", "2026-12-13T13:46:15Z", 0, 12.034, 1797169575.276689, 1797169587.310542, 1797169550.141717, "__ASSET_JOB", "default", "2026-12-13T13:45:50Z", "2026-12-13T13:46:27Z"], ["16f3c18c-8c15-4a3e-997c-c8b0534fc6bd", "SUCCESS", "__ASSET_JOB", "2026-12-13T13:44:32Z", 0, 24.107, 1797169472.571629, 1797169496.678133, 1797169447.171376, "__ASSET_JOB", "default", "2026-12-13T13:44:07Z", "2026-12-13T13:44:56Z"], ["82aacc41-41f9-4482-af78-9b1189371a34", "SUCCESS", "__ASSET_JOB", "2026-12-13T13:27:34Z", 0, 36.266, 1797168454.320353, 1797168490.586831, 1797168431.525289, "__ASSET_JOB", "default", "2026-12-13T13:27:11Z", "2026-12-13T13:28:10Z"], ["6198ec76-ff0f-4618-ba49-4f190810bff3", "SUCCESS", "quake_map_hourly_job", "2026-12-13T13:00:32Z", 0, 69.013, 1797166832.557971, 1797166901.571166, 1797166802.699853, "quake_map_hourly_job", "default", "2026-12-13T13:00:02Z", "2026-12-13T13:01:41Z"], ["9221ae5a-9ce5-41de-af8d-4a2ee89cefbd", "SUCCESS", "run_history_hourly_job", "2026-12-13T13:00:34Z", 0, 40.039, 1797166834.86707, 1797166874.906182, 1797166802.69088, "run_history_hourly_job", "default", "2026-12-13T13:00:02Z", "2026-12-13T13:01:14Z"], ["211e7e4a-69e4-4af7-aabc-12246fa1058b", "SUCCESS", "run_history_hourly_job", "2026-12-13T12:00:32Z", 0, 39.982, 1797163232.258091, 1797163272.239594, 1797163203.226699, "run_history_hourly_job", "default", "2026-12-13T12:00:03Z", "2026-12-13T12:01:12Z"], ["25e31eaa-076b-4522-a794-53de0ee89394", "SUCCESS", "quake_map_hourly_job", "2026-12-13T12:00:26Z", 0, 66.003, 1797163226.36941, 1797163292.372121, 1797163203.217917, "quake_map_hourly_job", "default", "2026-12-13T12:00:03Z", "2026-12-13T12:01:32Z"], ["83c84c6d-8cfe-4362-9804-b68eeaf1e13c", "SUCCESS", "run_history_hourly_job", "2026-12-13T11:00:30Z", 0, 38.19, 1797159630.005074, 1797159668.194715, 1797159602.22015, "run_history_hourly_job", "default", "2026-12-13T11:00:02Z", "2026-12-13T11:01:08Z"], ["35bffb4f-6e8c-4428-9b8d-3b9bee4076ee", "SUCCESS", "quake_map_hourly_job", "2026-12-13T11:00:27Z", 0, 65.271, 1797159627.257474, 1797159692.528393, 1797159602.20552, "quake_map_hourly_job", "default", "2026-12-13T11:00:02Z", "2026-12-13T11:01:32Z"], ["ae9ffea5-16ed-412d-884e-3dc1ba49fae4", "SUCCESS", "run_history_hourly_job", "2026-12-13T10:00:27Z", 0, 37.813, 1797156027.018327, 1797156064.831547, 1797156002.678058, "run_history_hourly_job", "default", "2026-12-13T10:00:02Z", "2026-12-13T10:01:04Z"], ["a5f018aa-aabc-4a50-b36b-0d751209c0d8", "SUCCESS", "quake_map_hourly_job", "2026-12-13T10:00:23Z", 0, 67.215, 1797156023.844737, 1797156091.059587, 1797156002.669907, "quake_map_hourly_job", "default", "2026-12-13T10:00:02Z", "2026-12-13T10:01:31Z"], ["fba9bcff-970f-4c5e-89b4-bfed01185120", "SUCCESS", "run_history_hourly_job", "2026-12-13T09:00:28Z", 0, 37.197, 1797152428.370366, 1797152465.567855, 1797152402.739004, "run_history_hourly_job", "default", "2026-12-13T09:00:02Z", "2026-12-13T09:01:05Z"], ["1121f3a9-6285-420d-9852-fc4efb5ded3c", "SUCCESS", "quake_map_hourly_job", "2026-12-13T09:00:30Z", 0, 64.26, 1797152430.830119, 1797152495.089732, 1797152402.658819, "quake_map_hourly_job", "default", "2026-12-13T09:00:02Z", "2026-12-13T09:01:35Z"], ["a3810554-38cf-434c-9556-4471f0e78e9b", "SUCCESS", "quake_map_hourly_job", "2026-12-13T08:00:31Z", 0, 63.894, 1797148831.342133, 1797148895.236144, 1797148802.690369, "quake_map_hourly_job", "default", "2026-12-13T08:00:02Z", "2026-12-13T08:01:35Z"], ["07b4f6c6-d95d-4aab-ad07-18ed6778f96d", "SUCCESS", "run_history_hourly_job", "2026-12-13T08:00:35Z", 0, 37.181, 1797148835.012584, 1797148872.194015, 1797148802.678953, "run_history_hourly_job", "default", "2026-12-13T08:00:02Z", "2026-12-13T08:01:12Z"], ["12ad1bcf-9e53-4492-a596-c22249735962", "SUCCESS", "quake_map_hourly_job", "2026-12-13T07:00:26Z", 0, 64.214, 1797145226.338031, 1797145290.552253, 1797145202.698158, "quake_map_hourly_job", "default", "2026-12-13T07:00:02Z", "2026-12-13T07:01:30Z"], ["899eae00-b669-4725-a65f-ef7beefa4864", "SUCCESS", "run_history_hourly_job", "2026-12-13T07:00:31Z", 0, 38.331, 1797145231.175547, 1797145269.506637, 1797145202.687548, "run_history_hourly_job", "default", "2026-12-13T07:00:02Z", "2026-12-13T07:01:09Z"], ["c4da81d9-a7c5-418a-8a11-5980c58f0bc0", "SUCCESS", "run_history_hourly_job", "2026-12-13T06:00:24Z", 0, 42.324, 1797141624.690027, 1797141667.01357, 1797141602.736771, "run_history_hourly_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:07Z"], ["66ac70b3-2b3a-4a75-8501-a017bb0a1929", "SUCCESS", "quake_map_hourly_job", "2026-12-13T06:00:25Z", 0, 72.64, 1797141625.392406, 1797141698.032361, 1797141602.719364, "quake_map_hourly_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:38Z"], ["d544276c-948e-41c2-b5b8-f7dfa0ebbb2d", "SUCCESS", "dcc_landing_daily_job", "2026-12-13T06:00:35Z", 0, 53.397, 1797141635.803164, 1797141689.200397, 1797141602.429392, "dcc_landing_daily_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:29Z"], ["33bb7f33-853b-4573-bb9a-0a636bef1a48", "SUCCESS", "dcc_directory_daily_job", "2026-12-13T06:00:25Z", 0, 46.259, 1797141625.731362, 1797141671.990072, 1797141602.420096, "dcc_directory_daily_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:11Z"], ["a2f7e1ec-3193-407b-9a68-692588da7f62", "SUCCESS", "leaderboard_daily_job", "2026-12-13T06:00:27Z", 0, 88.416, 1797141627.879206, 1797141716.295158, 1797141602.386696, "leaderboard_daily_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:56Z"], ["82042198-1906-4898-b22d-e82c868edef4", "SUCCESS", "dagster_changelog_daily_job", "2026-12-13T06:00:23Z", 0, 87.305, 1797141623.780229, 1797141711.085206, 1797141602.381905, "dagster_changelog_daily_job", "default", "2026-12-13T06:00:02Z", "2026-12-13T06:01:51Z"], ["3f5a1828-53ee-4d82-8eb5-d6921c831f18", "SUCCESS", "quake_map_hourly_job", "2026-12-13T05:00:24Z", 0, 65.083, 1797138024.399436, 1797138089.482527, 1797138002.172606, "quake_map_hourly_job", "default", "2026-12-13T05:00:02Z", "2026-12-13T05:01:29Z"], ["dd929275-4488-4088-9e85-ac65b1ba6128", "SUCCESS", "run_history_hourly_job", "2026-12-13T05:00:22Z", 0, 40.218, 1797138022.77157, 1797138062.989099, 1797138002.165053, "run_history_hourly_job", "default", "2026-12-13T05:00:02Z", "2026-12-13T05:01:02Z"], ["e1b56df9-b8e3-40bc-b4c2-86e78a3a4fa9", "SUCCESS", "run_history_hourly_job", "2026-12-13T04:00:32Z", 0, 38.767, 1797134432.749773, 1797134471.516655, 1797134406.199626, "run_history_hourly_job", "default", "2026-12-13T04:00:06Z", "2026-12-13T04:01:11Z"], ["fece4c58-a4db-430a-8260-7008ca510fda", "SUCCESS", "quake_map_hourly_job", "2026-12-13T04:00:26Z", 0, 65.331, 1797134426.236612, 1797134491.567199, 1797134406.188791, "quake_map_hourly_job", "default", "2026-12-13T04:00:06Z", "2026-12-13T04:01:31Z"], ["95ce3f91-dcdf-4dfe-9981-b16bafaa1862", "SUCCESS", "run_history_hourly_job", "2026-12-13T03:00:32Z", 0, 39.729, 1797130832.405113, 1797130872.133632, 1797130802.666157, "run_history_hourly_job", "default", "2026-12-13T03:00:02Z", "2026-12-13T03:01:12Z"], ["725dcb7f-3034-4225-8603-9e37191d3551", "SUCCESS", "quake_map_hourly_job", "2026-12-13T03:00:29Z", 0, 67.434, 1797130829.133759, 1797130896.568229, 1797130802.162161, "quake_map_hourly_job", "default", "2026-12-13T03:00:02Z", "2026-12-13T03:01:36Z"], ["0b50ad33-4353-4cfd-880f-f63b3dda5f46", "SUCCESS", "quake_map_hourly_job", "2026-12-13T02:00:28Z", 0, 64.587, 1797127228.734117, 1797127293.320916, 1797127202.354406, "quake_map_hourly_job", "default", "2026-12-13T02:00:02Z", "2026-12-13T02:01:33Z"], ["e5e274e4-5795-4c7c-a906-f902b35f42d9", "SUCCESS", "run_history_hourly_job", "2026-12-13T02:00:41Z", 0, 39.726, 1797127241.64205, 1797127281.368201, 1797127202.336531, "run_history_hourly_job", "default", "2026-12-13T02:00:02Z", "2026-12-13T02:01:21Z"], ["d38da6da-dbe3-4aa7-b4b9-3c57460ed049", "SUCCESS", "__ASSET_JOB", "2026-12-13T01:19:12Z", 0, 114.037, 1797124752.672006, 1797124866.709367, 1797124730.69636, "__ASSET_JOB", "default", "2026-12-13T01:18:50Z", "2026-12-13T01:21:06Z"], ["c7c3a8f5-6666-4d9e-aaac-22c52e59c614", "FAILURE", "__ASSET_JOB", "2026-12-13T01:05:06Z", 1, 144.102, 1797123906.078988, 1797124050.18117, 1797123880.681526, "__ASSET_JOB", "default", "2026-12-13T01:04:40Z", "2026-12-13T01:07:30Z"], ["e11950fd-1646-4286-a1c1-b1d114e9f1a6", "SUCCESS", "run_history_hourly_job", "2026-12-13T01:00:28Z", 0, 38.291, 1797123628.39923, 1797123666.690434, 1797123602.392081, "run_history_hourly_job", "default", "2026-12-13T01:00:02Z", "2026-12-13T01:01:06Z"], ["0f42152a-1808-475d-a8f5-054a5753080d", "SUCCESS", "quake_map_hourly_job", "2026-12-13T01:00:26Z", 0, 64.665, 1797123626.977832, 1797123691.642762, 1797123602.366311, "quake_map_hourly_job", "default", "2026-12-13T01:00:02Z", "2026-12-13T01:01:31Z"], ["3fbbf8c6-834a-422f-97d9-31b81f7dac9d", "FAILURE", "__ASSET_JOB", "2026-12-13T00:56:36Z", 1, 14.701, 1797123396.256212, 1797123410.95693, 1797123376.379821, "__ASSET_JOB", "default", "2026-12-13T00:56:16Z", "2026-12-13T00:56:50Z"], ["4c8697e6-00b0-4cf8-b0b2-4bc30e6fa403", "FAILURE", "__ASSET_JOB", "2026-12-13T00:45:52Z", 1, 11.548, 1797122752.608884, 1797122764.156823, 1797122728.798397, "__ASSET_JOB", "default", "2026-12-13T00:45:28Z", "2026-12-13T00:46:04Z"], ["177d5949-3399-423d-af6d-02289f594368", "SUCCESS", "__ASSET_JOB", "2026-12-13T00:43:18Z", 0, 35.625, 1797122598.522918, 1797122634.147672, 1797122572.411049, "__ASSET_JOB", "default", "2026-12-13T00:42:52Z", "2026-12-13T00:43:54Z"], ["b558aced-1c37-4ca0-b7f9-df2b7d4e083b", "SUCCESS", "quake_map_hourly_job", "2026-12-13T00:00:43Z", 0, 64.544, 1797120043.281497, 1797120107.82587, 1797120002.92856, "quake_map_hourly_job", "default", "2026-12-13T00:00:02Z", "2026-12-13T00:01:47Z"], ["0d9c5e20-d469-4a99-9b8b-c2289e88c36b", "SUCCESS", "run_history_hourly_job", "2026-12-13T00:00:27Z", 0, 42.583, 1797120027.722516, 1797120070.305177, 1797120002.89067, "run_history_hourly_job", "default", "2026-12-13T00:00:02Z", "2026-12-13T00:01:10Z"], ["8a7be471-dd0f-4752-b98a-97d702e172f6", "SUCCESS", "__ASSET_JOB", "2026-12-12T23:33:47Z", 0, 35.512, 1797118427.301502, 1797118462.813654, 1797118411.191507, "__ASSET_JOB", "default", "2026-12-12T23:33:31Z", "2026-12-12T23:34:22Z"], ["aa486166-eb52-4965-a88b-e6743d228bd3", "SUCCESS", "__ASSET_JOB", "2026-12-12T23:15:53Z", 0, 35.822, 1797117353.785156, 1797117389.607469, 1797117332.158448, "__ASSET_JOB", "default", "2026-12-12T23:15:32Z", "2026-12-12T23:16:29Z"], ["96ed6c94-b37d-4c0f-8cee-ec3df6135096", "SUCCESS", "__ASSET_JOB", "2026-12-12T23:07:54Z", 0, 40.068, 1797116874.477413, 1797116914.545496, 1797116852.625006, "__ASSET_JOB", "default", "2026-12-12T23:07:32Z", "2026-12-12T23:08:34Z"], ["8d6d8639-8d48-41c1-8afd-de685cb1edd1", "SUCCESS", "run_history_hourly_job", "2026-12-12T23:00:40Z", 0, 36.501, 1797116440.614874, 1797116477.115508, 1797116402.372496, "run_history_hourly_job", "default", "2026-12-12T23:00:02Z", "2026-12-12T23:01:17Z"], ["485c3406-2e5b-45a9-919a-43c7e9176637", "SUCCESS", "quake_map_hourly_job", "2026-12-12T23:00:31Z", 0, 64.542, 1797116431.443864, 1797116495.985982, 1797116402.340928, "quake_map_hourly_job", "default", "2026-12-12T23:00:02Z", "2026-12-12T23:01:35Z"], ["6468ed3f-3a00-4f45-9ccd-c1cf01c4db78", "SUCCESS", "__ASSET_JOB", "2026-12-12T22:58:48Z", 0, 25.535, 1797116328.835774, 1797116354.370442, 1797116308.723513, "__ASSET_JOB", "default", "2026-12-12T22:58:28Z", "2026-12-12T22:59:14Z"], ["7e5c3442-01d4-4c82-94db-095d5aeb84a2", "SUCCESS", "__ASSET_JOB", "2026-12-12T22:55:50Z", 0, 24.429, 1797116150.262087, 1797116174.690611, 1797116133.106976, "__ASSET_JOB", "default", "2026-12-12T22:55:33Z", "2026-12-12T22:56:14Z"], ["b379cf4b-5c83-41ff-86b5-d39cc310b583", "SUCCESS", "__ASSET_JOB", "2026-12-12T22:33:53Z", 0, 24.256, 1797114833.534575, 1797114857.790499, 1797114811.564249, "__ASSET_JOB", "default", "2026-12-12T22:33:31Z", "2026-12-12T22:34:17Z"], ["05afdf91-95a0-4703-8d3e-1469c30c1ab9", "SUCCESS", "__ASSET_JOB", "2026-12-12T22:21:48Z", 0, 24.283, 1797114108.524762, 1797114132.807727, 1797114091.549436, "__ASSET_JOB", "default", "2026-12-12T22:21:31Z", "2026-12-12T22:22:12Z"], ["c9cd34c0-be93-431f-9584-1875228c6ab5", "SUCCESS", "run_history_hourly_job", "2026-12-12T22:00:25Z", 0, 37.322, 1797112825.796965, 1797112863.119455, 1797112802.699052, "run_history_hourly_job", "default", "2026-12-12T22:00:02Z", "2026-12-12T22:01:03Z"], ["428c1d0b-b83a-4d48-86ce-430aaf313faf", "SUCCESS", "quake_map_hourly_job", "2026-12-12T22:00:24Z", 0, 68.546, 1797112824.536314, 1797112893.082546, 1797112802.689481, "quake_map_hourly_job", "default", "2026-12-12T22:00:02Z", "2026-12-12T22:01:33Z"], ["11524d00-6e0d-44ef-b226-a8e12226e4da", "SUCCESS", "run_history_hourly_job", "2026-12-12T21:00:24Z", 0, 38.303, 1797109224.876307, 1797109263.179533, 1797109202.336688, "run_history_hourly_job", "default", "2026-12-12T21:00:02Z", "2026-12-12T21:01:03Z"], ["58ddb291-42f8-434b-98d0-8d88f4f0388e", "SUCCESS", "quake_map_hourly_job", "2026-12-12T21:00:25Z", 0, 62.759, 1797109225.982383, 1797109288.741815, 1797109202.322418, "quake_map_hourly_job", "default", "2026-12-12T21:00:02Z", "2026-12-12T21:01:28Z"], ["aaef918f-5cce-4487-af56-07a8d614cbd3", "SUCCESS", "__ASSET_JOB", "2026-12-12T20:33:51Z", 0, 24.782, 1797107631.044426, 1797107655.826052, 1797107606.983697, "__ASSET_JOB", "default", "2026-12-12T20:33:26Z", "2026-12-12T20:34:15Z"], ["25b1ce60-3f4a-4580-87bb-218952259787", "SUCCESS", "run_history_hourly_job", "2026-12-12T20:00:26Z", 0, 38.625, 1797105626.72121, 1797105665.345941, 1797105602.32482, "run_history_hourly_job", "default", "2026-12-12T20:00:02Z", "2026-12-12T20:01:05Z"], ["0c30d397-68f0-4e7a-904c-1817adc7b771", "SUCCESS", "quake_map_hourly_job", "2026-12-12T20:00:25Z", 0, 65.0, 1797105625.538039, 1797105690.538239, 1797105602.295611, "quake_map_hourly_job", "default", "2026-12-12T20:00:02Z", "2026-12-12T20:01:30Z"], ["7c022a75-856a-4a84-abf0-4d2339e5a648", "SUCCESS", "__ASSET_JOB", "2026-12-12T19:54:10Z", 0, 43.421, 1797105250.094853, 1797105293.51634, 1797105211.273082, "__ASSET_JOB", "default", "2026-12-12T19:53:31Z", "2026-12-12T19:54:53Z"], ["3af6695e-8d36-4687-8b1c-3ebec3812589", "SUCCESS", "__ASSET_JOB", "2026-12-12T19:29:32Z", 0, 44.923, 1797103772.164426, 1797103817.087336, 1797103729.74613, "__ASSET_JOB", "default", "2026-12-12T19:28:49Z", "2026-12-12T19:30:17Z"], ["379096c4-8798-4657-bb1c-fc6baaccedeb", "SUCCESS", "__ASSET_JOB", "2026-12-12T19:09:15Z", 0, 11.613, 1797102555.562066, 1797102567.174853, 1797102530.523474, "__ASSET_JOB", "default", "2026-12-12T19:08:50Z", "2026-12-12T19:09:27Z"], ["386869ba-1ccc-4af6-8b1f-6884a3bfd8da", "SUCCESS", "__ASSET_JOB", "2026-12-12T19:07:13Z", 0, 45.454, 1797102433.72579, 1797102479.179818, 1797102395.617425, "__ASSET_JOB", "default", "2026-12-12T19:06:35Z", "2026-12-12T19:07:59Z"], ["82f8265b-caaf-4d7b-9e13-968072cce057", "SUCCESS", "__ASSET_JOB", "2026-12-12T19:01:47Z", 0, 44.493, 1797102107.590945, 1797102152.083446, 1797102085.189825, "__ASSET_JOB", "default", "2026-12-12T19:01:25Z", "2026-12-12T19:02:32Z"], ["16c0fe66-6d28-4e38-9284-ec5ce9ce64d1", "SUCCESS", "quake_map_hourly_job", "2026-12-12T19:00:25Z", 0, 64.704, 1797102025.622715, 1797102090.32638, 1797102003.835623, "quake_map_hourly_job", "default", "2026-12-12T19:00:03Z", "2026-12-12T19:01:30Z"], ["e60b5dab-2733-4463-bd84-b8dce7953211", "SUCCESS", "run_history_hourly_job", "2026-12-12T19:00:25Z", 0, 37.412, 1797102025.791195, 1797102063.203186, 1797102003.791361, "run_history_hourly_job", "default", "2026-12-12T19:00:03Z", "2026-12-12T19:01:03Z"], ["982f736d-fe59-4e20-856f-ef7e41d37878", "SUCCESS", "__ASSET_JOB", "2026-12-12T18:58:05Z", 0, 45.252, 1797101885.405867, 1797101930.657843, 1797101848.204509, "__ASSET_JOB", "default", "2026-12-12T18:57:28Z", "2026-12-12T18:58:50Z"], ["85a6c997-4012-4c87-8def-35a6ffc2f371", "SUCCESS", "__ASSET_JOB", "2026-12-12T18:51:56Z", 0, 43.942, 1797101516.253114, 1797101560.194928, 1797101485.680792, "__ASSET_JOB", "default", "2026-12-12T18:51:25Z", "2026-12-12T18:52:40Z"], ["20bd7a6b-5bf5-4f17-a059-5e6975841d86", "SUCCESS", "__ASSET_JOB", "2026-12-12T18:51:05Z", 0, 11.173, 1797101465.81786, 1797101476.99132, 1797101435.335707, "__ASSET_JOB", "default", "2026-12-12T18:50:35Z", "2026-12-12T18:51:16Z"], ["bacbd7da-94b2-48e6-b87d-3456f5ddc80d", "SUCCESS", "__ASSET_JOB", "2026-12-12T18:45:58Z", 0, 45.151, 1797101158.606744, 1797101203.757408, 1797101120.877308, "__ASSET_JOB", "default", "2026-12-12T18:45:20Z", "2026-12-12T18:46:43Z"], ["b417e72c-ee7b-414f-9c38-960e13565983", "SUCCESS", "__ASSET_JOB", "2026-12-12T18:01:46Z", 0, 95.83, 1797098506.288009, 1797098602.117539, 1797098486.079803, "__ASSET_JOB", "default", "2026-12-12T18:01:26Z", "2026-12-12T18:03:22Z"], ["2f6c7339-40d0-4388-abf1-4b8cb4d476b3", "SUCCESS", "run_history_hourly_job", "2026-12-12T18:00:38Z", 0, 39.963, 1797098438.667145, 1797098478.629752, 1797098402.833402, "run_history_hourly_job", "default", "2026-12-12T18:00:02Z", "2026-12-12T18:01:18Z"], ["85f674e5-1c85-4280-bdb8-e55a703ab416", "SUCCESS", "quake_map_hourly_job", "2026-12-12T18:00:26Z", 0, 68.591, 1797098426.896835, 1797098495.487415, 1797098402.804358, "quake_map_hourly_job", "default", "2026-12-12T18:00:02Z", "2026-12-12T18:01:35Z"], ["4c4b8fc9-b4f3-4685-a6f1-097a345f64ec", "SUCCESS", "__ASSET_JOB", "2026-12-12T17:40:45Z", 0, 92.528, 1797097245.231359, 1797097337.759836, 1797097226.03828, "__ASSET_JOB", "default", "2026-12-12T17:40:26Z", "2026-12-12T17:42:17Z"], ["cd2000da-63fc-46bc-a33c-1f17cadcfc53", "SUCCESS", "__ASSET_JOB", "2026-12-12T17:35:27Z", 0, 96.303, 1797096927.120378, 1797097023.423062, 1797096900.224743, "__ASSET_JOB", "default", "2026-12-12T17:35:00Z", "2026-12-12T17:37:03Z"], ["924bb3f5-d34e-4b2a-bcd0-ec6d18b616e7", "SUCCESS", "__ASSET_JOB", "2026-12-12T17:35:26Z", 0, 50.755, 1797096926.053338, 1797096976.808768, 1797096900.095422, "__ASSET_JOB", "default", "2026-12-12T17:35:00Z", "2026-12-12T17:36:16Z"], ["539edb42-abca-4f71-8044-3d9fd25ad7ba", "SUCCESS", "__ASSET_JOB", "2026-12-12T17:17:32Z", 0, 23.378, 1797095852.579035, 1797095875.957154, 1797095813.707737, "__ASSET_JOB", "default", "2026-12-12T17:16:53Z", "2026-12-12T17:17:55Z"], ["a01df29f-a1f7-4a77-a003-5300fa56b6f2", "SUCCESS", "run_history_hourly_job", "2026-12-12T17:00:32Z", 0, 40.16, 1797094832.339735, 1797094872.499843, 1797094802.843067, "run_history_hourly_job", "default", "2026-12-12T17:00:02Z", "2026-12-12T17:01:12Z"], ["1347f17f-5a1c-476f-97ba-24544713e17d", "SUCCESS", "quake_map_hourly_job", "2026-12-12T17:00:33Z", 0, 66.862, 1797094833.584265, 1797094900.446586, 1797094802.837687, "quake_map_hourly_job", "default", "2026-12-12T17:00:02Z", "2026-12-12T17:01:40Z"], ["c4ddadcc-f3b7-4a4b-8945-f5890b386ff1", "CANCELED", "__ASSET_JOB", "2026-12-12T16:40:27Z", 0, 2183.087, 1797093627.746215, 1797095810.833377, 1797093594.159416, "__ASSET_JOB", "default", "2026-12-12T16:39:54Z", "2026-12-12T17:16:50Z"], ["a828e57f-f8b1-4e1b-9c2e-bec3e5e80689", "FAILURE", "__ASSET_JOB", "2026-12-12T16:13:49Z", 1, 1041.092, 1797092029.451165, 1797093070.542986, 1797091990.859795, "__ASSET_JOB", "default", "2026-12-12T16:13:10Z", "2026-12-12T16:31:10Z"], ["1f057cd4-b67d-4906-a844-cefa0b6cdc42", "FAILURE", "__ASSET_JOB", "2026-12-12T16:01:23Z", 1, 30.677, 1797091283.566654, 1797091314.243983, 1797091252.632725, "__ASSET_JOB", "default", "2026-12-12T16:00:52Z", "2026-12-12T16:01:54Z"], ["4fe25d67-58e4-4c53-94f1-6c60b0c567e4", "SUCCESS", "run_history_hourly_job", "2026-12-12T16:00:42Z", 0, 36.273, 1797091242.262243, 1797091278.535232, 1797091202.915716, "run_history_hourly_job", "default", "2026-12-12T16:00:02Z", "2026-12-12T16:01:18Z"], ["73b84c63-f801-46f1-a9cb-c6f7a179440f", "SUCCESS", "quake_map_hourly_job", "2026-12-12T16:00:33Z", 0, 72.11, 1797091233.039314, 1797091305.149384, 1797091202.860518, "quake_map_hourly_job", "default", "2026-12-12T16:00:02Z", "2026-12-12T16:01:45Z"], ["2a93ccf7-1687-4626-b7e9-db6232a0998f", "FAILURE", "__ASSET_JOB", "2026-12-12T15:20:22Z", 1, 1422.362, 1797088822.769884, 1797090245.132139, 1797088794.637504, "__ASSET_JOB", "default", "2026-12-12T15:19:54Z", "2026-12-12T15:44:05Z"], ["996088b5-7f6a-4101-a283-fe9de7a3e6ae", "SUCCESS", "__ASSET_JOB", "2026-12-12T15:15:57Z", 0, 39.631, 1797088557.983589, 1797088597.61492, 1797088535.677709, "__ASSET_JOB", "default", "2026-12-12T15:15:35Z", "2026-12-12T15:16:37Z"], ["d61a42d5-bd3f-4e7f-bb2b-d007a115346e", "FAILURE", "__ASSET_JOB", "2026-12-12T15:11:01Z", 1, 34.119, 1797088261.086488, 1797088295.205157, 1797088226.736862, "__ASSET_JOB", "default", "2026-12-12T15:10:26Z", "2026-12-12T15:11:35Z"], ["2724d601-27ea-4503-98cc-f802ec4c9ff1", "SUCCESS", "run_history_hourly_job", "2026-12-12T15:00:30Z", 0, 35.12, 1797087630.409141, 1797087665.529531, 1797087602.39593, "run_history_hourly_job", "default", "2026-12-12T15:00:02Z", "2026-12-12T15:01:05Z"], ["d32f7057-94cb-4592-93aa-1fcb171cf299", "SUCCESS", "competitive_intel_daily_job", "2026-12-12T15:00:31Z", 0, 191.881, 1797087631.900103, 1797087823.781306, 1797087602.375149, "competitive_intel_daily_job", "default", "2026-12-12T15:00:02Z", "2026-12-12T15:03:43Z"], ["322b43ec-ba8e-498f-bf7c-3faafe782275", "SUCCESS", "quake_map_hourly_job", "2026-12-12T15:00:28Z", 0, 66.412, 1797087628.992744, 1797087695.404552, 1797087602.371555, "quake_map_hourly_job", "default", "2026-12-12T15:00:02Z", "2026-12-12T15:01:35Z"], ["7ed3920d-63d5-4f48-a095-b04ccad81225", "SUCCESS", "run_history_hourly_job", "2026-12-12T14:00:28Z", 0, 33.992, 1797084028.966721, 1797084062.958303, 1797084003.21489, "run_history_hourly_job", "default", "2026-12-12T14:00:03Z", "2026-12-12T14:01:02Z"], ["971b11c8-4d7d-457c-804e-e9d71e2f918b", "SUCCESS", "quake_map_hourly_job", "2026-12-12T14:00:28Z", 0, 62.984, 1797084028.47736, 1797084091.461117, 1797084003.1494, "quake_map_hourly_job", "default", "2026-12-12T14:00:03Z", "2026-12-12T14:01:31Z"], ["aa713ddd-bec0-4d16-8092-2c37c60f8dd4", "SUCCESS", "quake_map_hourly_job", "2026-12-12T13:00:28Z", 0, 66.727, 1797080428.326595, 1797080495.053375, 1797080403.187428, "quake_map_hourly_job", "default", "2026-12-12T13:00:03Z", "2026-12-12T13:01:35Z"], ["843d7dd7-da76-49a0-a9f3-f3755302c990", "SUCCESS", "run_history_hourly_job", "2026-12-12T13:00:29Z", 0, 33.967, 1797080429.280805, 1797080463.247567, 1797080403.173265, "run_history_hourly_job", "default", "2026-12-12T13:00:03Z", "2026-12-12T13:01:03Z"], ["b687a4d7-6e00-4634-b9f1-d79b3db6baff", "SUCCESS", "quake_map_hourly_job", "2026-12-12T12:00:27Z", 0, 65.384, 1797076827.365489, 1797076892.749353, 1797076802.701956, "quake_map_hourly_job", "default", "2026-12-12T12:00:02Z", "2026-12-12T12:01:32Z"], ["d5f81770-df83-4393-ae72-bc3681729d80", "SUCCESS", "run_history_hourly_job", "2026-12-12T12:00:28Z", 0, 33.807, 1797076828.659701, 1797076862.466403, 1797076802.689062, "run_history_hourly_job", "default", "2026-12-12T12:00:02Z", "2026-12-12T12:01:02Z"], ["c7861ca0-b747-40a2-a512-09983dda20f0", "SUCCESS", "run_history_hourly_job", "2026-12-12T11:00:25Z", 0, 34.596, 1797073225.10279, 1797073259.698578, 1797073202.227276, "run_history_hourly_job", "default", "2026-12-12T11:00:02Z", "2026-12-12T11:00:59Z"], ["518243cc-089d-40db-9e05-5b4ca8805493", "SUCCESS", "quake_map_hourly_job", "2026-12-12T11:00:29Z", 0, 72.936, 1797073229.655641, 1797073302.591254, 1797073202.203728, "quake_map_hourly_job", "default", "2026-12-12T11:00:02Z", "2026-12-12T11:01:42Z"], ["59424395-ab01-42f4-b634-8a16f3858415", "SUCCESS", "quake_map_hourly_job", "2026-12-12T10:00:29Z", 0, 64.845, 1797069629.113377, 1797069693.958262, 1797069603.238283, "quake_map_hourly_job", "default", "2026-12-12T10:00:03Z", "2026-12-12T10:01:33Z"], ["a6bb4d35-a574-4512-a5c6-946dff9ff6fe", "SUCCESS", "run_history_hourly_job", "2026-12-12T10:00:23Z", 0, 34.016, 1797069623.766788, 1797069657.782952, 1797069602.731091, "run_history_hourly_job", "default", "2026-12-12T10:00:02Z", "2026-12-12T10:00:57Z"], ["31cb5d80-0107-4cac-ae59-5291b10cb390", "SUCCESS", "quake_map_hourly_job", "2026-12-12T09:00:30Z", 0, 72.002, 1797066030.640775, 1797066102.642803, 1797066002.731462, "quake_map_hourly_job", "default", "2026-12-12T09:00:02Z", "2026-12-12T09:01:42Z"], ["a5dbb445-8291-47b0-b3db-6491638e6202", "SUCCESS", "run_history_hourly_job", "2026-12-12T09:00:30Z", 0, 33.476, 1797066030.782619, 1797066064.258761, 1797066002.719471, "run_history_hourly_job", "default", "2026-12-12T09:00:02Z", "2026-12-12T09:01:04Z"], ["99f572d5-bc92-4faf-bc6c-578fdd179a7b", "SUCCESS", "quake_map_hourly_job", "2026-12-12T08:00:25Z", 0, 64.452, 1797062425.83022, 1797062490.282324, 1797062402.754848, "quake_map_hourly_job", "default", "2026-12-12T08:00:02Z", "2026-12-12T08:01:30Z"], ["fc9e224a-b3b7-4d80-90d7-aaf4610c87fe", "SUCCESS", "run_history_hourly_job", "2026-12-12T08:00:29Z", 0, 33.931, 1797062429.811557, 1797062463.742933, 1797062402.733031, "run_history_hourly_job", "default", "2026-12-12T08:00:02Z", "2026-12-12T08:01:03Z"], ["81e35c0c-2135-468e-8552-a401dd2577f9", "SUCCESS", "run_history_hourly_job", "2026-12-12T07:00:25Z", 0, 33.778, 1797058825.229333, 1797058859.00759, 1797058802.685489, "run_history_hourly_job", "default", "2026-12-12T07:00:02Z", "2026-12-12T07:00:59Z"], ["f3e77184-01e0-4606-8bf7-b7e5eb94cffe", "SUCCESS", "quake_map_hourly_job", "2026-12-12T07:00:33Z", 0, 66.143, 1797058833.808942, 1797058899.952033, 1797058802.680724, "quake_map_hourly_job", "default", "2026-12-12T07:00:02Z", "2026-12-12T07:01:39Z"], ["fc8b2093-8927-4718-a17e-8ec0e5da51a3", "SUCCESS", "dcc_directory_daily_job", "2026-12-12T06:00:25Z", 0, 44.042, 1797055225.910434, 1797055269.951997, 1797055202.487542, "dcc_directory_daily_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:09Z"], ["ff6d05da-f689-416a-91b6-3cfbff12bb8c", "SUCCESS", "leaderboard_daily_job", "2026-12-12T06:00:27Z", 0, 85.705, 1797055227.393142, 1797055313.098154, 1797055202.447037, "leaderboard_daily_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:53Z"], ["f728a326-f7f7-4391-ad4d-e6b730d5aa26", "SUCCESS", "dcc_landing_daily_job", "2026-12-12T06:00:25Z", 0, 57.159, 1797055225.725628, 1797055282.884853, 1797055202.442221, "dcc_landing_daily_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:22Z"], ["1f324724-2930-4bfa-988b-986747a0571f", "SUCCESS", "dagster_changelog_daily_job", "2026-12-12T06:00:30Z", 0, 76.828, 1797055230.988071, 1797055307.815846, 1797055202.417571, "dagster_changelog_daily_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:47Z"], ["f83cdd8f-d983-4bfc-be5e-07e6b56b14d6", "SUCCESS", "quake_map_hourly_job", "2026-12-12T06:00:31Z", 0, 65.66, 1797055231.294746, 1797055296.955177, 1797055202.211277, "quake_map_hourly_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:36Z"], ["b3f107cb-8084-4947-87b4-3975e3947a35", "SUCCESS", "run_history_hourly_job", "2026-12-12T06:00:27Z", 0, 40.871, 1797055227.772912, 1797055268.643771, 1797055202.197711, "run_history_hourly_job", "default", "2026-12-12T06:00:02Z", "2026-12-12T06:01:08Z"], ["4ea82854-e464-4a33-938d-e6ab9b016b00", "SUCCESS", "run_history_hourly_job", "2026-12-12T05:00:30Z", 0, 34.828, 1797051630.617033, 1797051665.445467, 1797051602.235728, "run_history_hourly_job", "default", "2026-12-12T05:00:02Z", "2026-12-12T05:01:05Z"], ["950ce8c0-c406-4651-9e6b-5b369dcd8767", "SUCCESS", "quake_map_hourly_job", "2026-12-12T05:00:32Z", 0, 68.549, 1797051632.277811, 1797051700.826741, 1797051602.223564, "quake_map_hourly_job", "default", "2026-12-12T05:00:02Z", "2026-12-12T05:01:40Z"], ["0203eb97-afe4-4c6a-81b8-5802e5f2fddf", "SUCCESS", "run_history_hourly_job", "2026-12-12T04:00:23Z", 0, 33.638, 1797048023.108462, 1797048056.74652, 1797048003.296386, "run_history_hourly_job", "default", "2026-12-12T04:00:03Z", "2026-12-12T04:00:56Z"], ["8a4828f0-f320-42f4-be3e-340ef7297240", "SUCCESS", "quake_map_hourly_job", "2026-12-12T04:00:24Z", 0, 66.26, 1797048024.19148, 1797048090.451828, 1797048003.276671, "quake_map_hourly_job", "default", "2026-12-12T04:00:03Z", "2026-12-12T04:01:30Z"], ["58236131-3b92-417f-a222-db5bcaecee05", "SUCCESS", "quake_map_hourly_job", "2026-12-12T03:00:28Z", 0, 65.649, 1797044428.612479, 1797044494.261851, 1797044402.714225, "quake_map_hourly_job", "default", "2026-12-12T03:00:02Z", "2026-12-12T03:01:34Z"], ["d991a55d-2e2e-4e32-ab48-edd2ba7913b9", "SUCCESS", "run_history_hourly_job", "2026-12-12T03:00:30Z", 0, 33.789, 1797044430.678238, 1797044464.466912, 1797044402.70686, "run_history_hourly_job", "default", "2026-12-12T03:00:02Z", "2026-12-12T03:01:04Z"], ["d3152aa4-5e69-4c5a-922a-69c7caf393d3", "SUCCESS", "run_history_hourly_job", "2026-12-12T02:00:29Z", 0, 33.89, 1797040829.451853, 1797040863.341984, 1797040802.695727, "run_history_hourly_job", "default", "2026-12-12T02:00:02Z", "2026-12-12T02:01:03Z"], ["ee38daad-20c9-4cd7-84c7-41da70403d65", "SUCCESS", "quake_map_hourly_job", "2026-12-12T02:00:31Z", 0, 63.283, 1797040831.178772, 1797040894.462195, 1797040802.195653, "quake_map_hourly_job", "default", "2026-12-12T02:00:02Z", "2026-12-12T02:01:34Z"], ["008eec72-aa57-4412-a72f-b4320971c82b", "SUCCESS", "run_history_hourly_job", "2026-12-12T01:00:38Z", 0, 34.725, 1797037238.566008, 1797037273.291441, 1797037202.489447, "run_history_hourly_job", "default", "2026-12-12T01:00:02Z", "2026-12-12T01:01:13Z"], ["01ca4fa0-cc32-4486-be84-6f5eaee8b9c5", "SUCCESS", "quake_map_hourly_job", "2026-12-12T01:00:26Z", 0, 65.852, 1797037226.064981, 1797037291.916654, 1797037202.397652, "quake_map_hourly_job", "default", "2026-12-12T01:00:02Z", "2026-12-12T01:01:31Z"], ["00306534-b7f1-4459-919f-d4c50850604c", "FAILURE", "quake_map_hourly_job", "2026-12-12T00:00:25Z", 1, 40.531, 1797033625.698846, 1797033666.229853, 1797033603.895924, "quake_map_hourly_job", "default", "2026-12-12T00:00:03Z", "2026-12-12T00:01:06Z"], ["6859d29e-f4da-4752-bdab-6063fa587a36", "SUCCESS", "run_history_hourly_job", "2026-12-12T00:00:38Z", 0, 33.25, 1797033638.59904, 1797033671.849225, 1797033602.916177, "run_history_hourly_job", "default", "2026-12-12T00:00:02Z", "2026-12-12T00:01:11Z"], ["7769e435-3bdb-4c00-b4bb-4f757a0d1577", "SUCCESS", "__ASSET_JOB", "2026-12-11T23:24:00Z", 0, 34.694, 1797031440.451604, 1797031475.145128, 1797031406.855498, "__ASSET_JOB", "default", "2026-12-11T23:23:26Z", "2026-12-11T23:24:35Z"], ["61ee6d58-85f8-46c0-b2b1-117dbe14f384", "SUCCESS", "quake_map_hourly_job", "2026-12-11T23:00:24Z", 0, 63.985, 1797030024.349345, 1797030088.333957, 1797030002.37029, "quake_map_hourly_job", "default", "2026-12-11T23:00:02Z", "2026-12-11T23:01:28Z"], ["4c466e11-1117-47af-8dd1-06bdb595e8a0", "SUCCESS", "quake_map_hourly_job", "2026-12-11T22:00:25Z", 0, 65.427, 1797026425.441784, 1797026490.868899, 1797026403.822025, "quake_map_hourly_job", "default", "2026-12-11T22:00:03Z", "2026-12-11T22:01:30Z"], ["51d6a428-bd50-4b30-8f2a-79b9e2353b61", "SUCCESS", "quake_map_hourly_job", "2026-12-11T21:00:28Z", 0, 66.598, 1797022828.826699, 1797022895.424734, 1797022802.256663, "quake_map_hourly_job", "default", "2026-12-11T21:00:02Z", "2026-12-11T21:01:35Z"], ["dd584f75-1358-4a70-8c19-0d18343181e6", "SUCCESS", "quake_map_hourly_job", "2026-12-11T20:00:26Z", 0, 68.811, 1797019226.646886, 1797019295.457406, 1797019201.808398, "quake_map_hourly_job", "default", "2026-12-11T20:00:01Z", "2026-12-11T20:01:35Z"], ["70c37379-cf67-4329-aaee-694979e0e980", "FAILURE", "__ASSET_JOB", "2026-12-11T19:55:06Z", 1, 1247.13, 1797018906.4534, 1797020153.583348, 1797018869.201857, "__ASSET_JOB", "default", "2026-12-11T19:54:29Z", "2026-12-11T20:15:53Z"], ["c6580e72-3147-4e87-a1ec-ec7aa099debd", "SUCCESS", "__ASSET_JOB", "2026-12-11T19:54:50Z", 0, 24.946, 1797018890.650484, 1797018915.596795, 1797018851.412133, "__ASSET_JOB", "default", "2026-12-11T19:54:11Z", "2026-12-11T19:55:15Z"], ["8a7dcc5c-b2c9-4d75-94b4-5521a6dcedef", "SUCCESS", "__ASSET_JOB", "2026-12-11T19:04:35Z", 0, 5620.85, 1797015875.58471, 1797021496.43441, 1797015855.820528, "__ASSET_JOB", "default", "2026-12-11T19:04:15Z", "2026-12-11T20:38:16Z"], ["196fd7d0-6298-42e1-b649-77987c784eb9", "SUCCESS", "__ASSET_JOB", "2026-12-11T19:04:39Z", 0, 23.772, 1797015879.805394, 1797015903.577528, 1797015840.585683, "__ASSET_JOB", "default", "2026-12-11T19:04:00Z", "2026-12-11T19:05:03Z"], ["d53fdbbf-00c9-4e93-b115-c2ca75d6d545", "SUCCESS", "quake_map_hourly_job", "2026-12-11T19:00:24Z", 0, 66.016, 1797015624.714995, 1797015690.730675, 1797015602.301707, "quake_map_hourly_job", "default", "2026-12-11T19:00:02Z", "2026-12-11T19:01:30Z"], ["a83e18ff-8b69-4323-a126-ed25ea3bba92", "SUCCESS", "__ASSET_JOB", "2026-12-11T18:55:14Z", 0, 23.442, 1797015314.994644, 1797015338.436884, 1797015290.617391, "__ASSET_JOB", "default", "2026-12-11T18:54:50Z", "2026-12-11T18:55:38Z"], ["31001693-44e0-425f-950a-d03948e276fe", "FAILURE", "__ASSET_JOB", "2026-12-11T18:54:23Z", 1, 95.777, 1797015263.043422, 1797015358.819937, 1797015232.644651, "__ASSET_JOB", "default", "2026-12-11T18:53:52Z", "2026-12-11T18:55:58Z"], ["13b30377-112a-409c-9545-fb998e8f5efa", "SUCCESS", "__ASSET_JOB", "2026-12-11T18:22:07Z", 0, 24.501, 1797013327.330882, 1797013351.831518, 1797013307.233489, "__ASSET_JOB", "default", "2026-12-11T18:21:47Z", "2026-12-11T18:22:31Z"], ["27eb330b-b7e3-4437-b67e-3b3a2f47ea0c", "FAILURE", "__ASSET_JOB", "2026-12-11T18:22:08Z", 1, 166.922, 1797013328.977597, 1797013495.899749, 1797013292.617855, "__ASSET_JOB", "default", "2026-12-11T18:21:32Z", "2026-12-11T18:24:55Z"], ["43537ba7-13ed-4caf-8fac-8887bba19c95", "FAILURE", "__ASSET_JOB", "2026-12-11T18:02:44Z", 1, 148.426, 1797012164.626353, 1797012313.052624, 1797012132.330485, "__ASSET_JOB", "default", "2026-12-11T18:02:12Z", "2026-12-11T18:05:13Z"], ["2bbde0b0-6967-4ab4-825b-02b879ad728d", "SUCCESS", "quake_map_hourly_job", "2026-12-11T18:00:22Z", 0, 66.079, 1797012022.772063, 1797012088.850679, 1797012002.854074, "quake_map_hourly_job", "default", "2026-12-11T18:00:02Z", "2026-12-11T18:01:28Z"], ["b1fe2e37-5400-4607-9b46-5bcfbb802d0b", "FAILURE", "__ASSET_JOB", "2026-12-11T17:43:34Z", 1, 571.693, 1797011014.080986, 1797011585.773692, 1797010979.360818, "__ASSET_JOB", "default", "2026-12-11T17:42:59Z", "2026-12-11T17:53:05Z"], ["6005cb6c-55b1-4265-a4ff-4e6790ee510b", "FAILURE", "__ASSET_JOB", "2026-12-11T17:27:43Z", 1, 11.096, 1797010063.671671, 1797010074.767499, 1797010038.123853, "__ASSET_JOB", "default", "2026-12-11T17:27:18Z", "2026-12-11T17:27:54Z"], ["c71738c6-90f4-4fde-a81f-143f4f9bb6e8", "FAILURE", "__ASSET_JOB", "2026-12-11T17:26:57Z", 1, 308.655, 1797010017.323483, 1797010325.978714, 1797009978.953051, "__ASSET_JOB", "default", "2026-12-11T17:26:18Z", "2026-12-11T17:32:05Z"], ["3fac05e8-e25c-4917-8dba-806db040f8fb", "SUCCESS", "quake_map_hourly_job", "2026-12-11T17:00:30Z", 0, 65.967, 1797008430.443065, 1797008496.409568, 1797008402.307389, "quake_map_hourly_job", "default", "2026-12-11T17:00:02Z", "2026-12-11T17:01:36Z"], ["66e669e6-e6f5-4b45-8466-a5edbfe4f8b9", "SUCCESS", "quake_map_hourly_job", "2026-12-11T16:00:28Z", 0, 66.21, 1797004828.999358, 1797004895.209129, 1797004802.28014, "quake_map_hourly_job", "default", "2026-12-11T16:00:02Z", "2026-12-11T16:01:35Z"], ["303a0a7c-e987-44af-8ee8-c542856ee0a6", "SUCCESS", "competitive_intel_daily_job", "2026-12-11T15:00:51Z", 0, 218.726, 1797001251.67571, 1797001470.401572, 1797001206.409486, "competitive_intel_daily_job", "default", "2026-12-11T15:00:06Z", "2026-12-11T15:04:30Z"], ["07a95e57-f2d6-4d87-a13c-693d59f30788", "SUCCESS", "quake_map_hourly_job", "2026-12-11T15:00:33Z", 0, 68.146, 1797001233.718233, 1797001301.864004, 1797001205.398497, "quake_map_hourly_job", "default", "2026-12-11T15:00:05Z", "2026-12-11T15:01:41Z"], ["1e32eef7-d953-4e80-95d8-36b582678449", "SUCCESS", "quake_map_hourly_job", "2026-12-11T14:00:29Z", 0, 62.538, 1796997629.052707, 1796997691.591088, 1796997602.399078, "quake_map_hourly_job", "default", "2026-12-11T14:00:02Z", "2026-12-11T14:01:31Z"], ["d8c417ed-2b8d-4024-9714-3d1008ffca1a", "SUCCESS", "__ASSET_JOB", "2026-12-11T13:51:45Z", 0, 22.186, 1796997105.984696, 1796997128.170481, 1796997075.082433, "__ASSET_JOB", "default", "2026-12-11T13:51:15Z", "2026-12-11T13:52:08Z"], ["5763a80d-7713-4faf-a332-7fddfd4e9d5b", "SUCCESS", "__ASSET_JOB", "2026-12-11T13:47:25Z", 0, 26.615, 1796996845.633468, 1796996872.248355, 1796996823.15551, "__ASSET_JOB", "default", "2026-12-11T13:47:03Z", "2026-12-11T13:47:52Z"], ["56279d78-72bd-4a76-abb9-385c0bfa5c75", "SUCCESS", "ecosystem_briefing_weekdays_job", "2026-12-11T13:00:44Z", 0, 178.612, 1796994044.21848, 1796994222.8303, 1796994002.841196, "ecosystem_briefing_weekdays_job", "default", "2026-12-11T13:00:02Z", "2026-12-11T13:03:42Z"], ["d4040d01-72ec-4d1a-8f16-f1cd177357a4", "SUCCESS", "quake_map_hourly_job", "2026-12-11T13:00:29Z", 0, 65.246, 1796994029.19001, 1796994094.436079, 1796994002.646345, "quake_map_hourly_job", "default", "2026-12-11T13:00:02Z", "2026-12-11T13:01:34Z"], ["1641417d-a4b8-44b0-929c-95aad7f8160c", "SUCCESS", "quake_map_hourly_job", "2026-12-11T12:00:24Z", 0, 66.217, 1796990424.887515, 1796990491.104398, 1796990402.256971, "quake_map_hourly_job", "default", "2026-12-11T12:00:02Z", "2026-12-11T12:01:31Z"], ["be1fd158-0f70-4578-b430-48698bfb8275", "SUCCESS", "quake_map_hourly_job", "2026-12-11T11:00:33Z", 0, 64.028, 1796986833.980563, 1796986898.008931, 1796986802.193895, "quake_map_hourly_job", "default", "2026-12-11T11:00:02Z", "2026-12-11T11:01:38Z"], ["6542e9fa-ca73-493a-a619-3f86fc984642", "SUCCESS", "quake_map_hourly_job", "2026-12-11T10:00:32Z", 0, 72.04, 1796983232.360285, 1796983304.400088, 1796983202.671264, "quake_map_hourly_job", "default", "2026-12-11T10:00:02Z", "2026-12-11T10:01:44Z"], ["00819feb-bc66-4a49-ae93-d110cb57ad42", "SUCCESS", "quake_map_hourly_job", "2026-12-11T09:00:46Z", 0, 61.069, 1796979646.017827, 1796979707.086661, 1796979604.456713, "quake_map_hourly_job", "default", "2026-12-11T09:00:04Z", "2026-12-11T09:01:47Z"], ["eedf15b7-7db5-44ef-9997-b33d9944f3a2", "SUCCESS", "quake_map_hourly_job", "2026-12-11T08:00:24Z", 0, 60.987, 1796976024.814521, 1796976085.801686, 1796976002.871897, "quake_map_hourly_job", "default", "2026-12-11T08:00:02Z", "2026-12-11T08:01:25Z"], ["0f3e30d1-d940-4af5-931f-3f3a18753dcb", "SUCCESS", "__ASSET_JOB", "2026-12-11T06:04:58Z", 0, 30.055, 1796969098.718635, 1796969128.774122, 1796969081.047255, "__ASSET_JOB", "default", "2026-12-11T06:04:41Z", "2026-12-11T06:05:28Z"], ["1f7b2015-5c49-4e2a-91c1-4658cd058d22", "SUCCESS", "__ASSET_JOB", "2026-12-11T06:01:56Z", 0, 29.5, 1796968916.803395, 1796968946.303619, 1796968893.896425, "__ASSET_JOB", "default", "2026-12-11T06:01:33Z", "2026-12-11T06:02:26Z"], ["65b53704-97f5-4710-9907-05bedaef285f", "SUCCESS", "__ASSET_JOB", "2026-12-11T05:57:33Z", 0, 28.655, 1796968653.091126, 1796968681.7461, 1796968634.887852, "__ASSET_JOB", "default", "2026-12-11T05:57:14Z", "2026-12-11T05:58:01Z"], ["d96e9739-fc9b-4ee8-9215-60d72f4423c1", "SUCCESS", "__ASSET_JOB", "2026-12-11T05:54:55Z", 0, 27.116, 1796968495.928946, 1796968523.044915, 1796968476.089433, "__ASSET_JOB", "default", "2026-12-11T05:54:36Z", "2026-12-11T05:55:23Z"], ["e7834c0e-7300-4de4-b439-d5774f40c131", "SUCCESS", "__ASSET_JOB", "2026-12-11T05:53:40Z", 0, 22.255, 1796968420.895482, 1796968443.150097, 1796968385.426282, "__ASSET_JOB", "default", "2026-12-11T05:53:05Z", "2026-12-11T05:54:03Z"], ["61f05d03-189a-4615-979c-9fea20b423f7", "SUCCESS", "__ASSET_JOB", "2026-12-11T04:33:22Z", 0, 53.08, 1796963602.830573, 1796963655.910467, 1796963585.004183, "__ASSET_JOB", "default", "2026-12-11T04:33:05Z", "2026-12-11T04:34:15Z"], ["86e93743-6a33-4bd4-9353-b62f96269819", "SUCCESS", "__ASSET_JOB", "2026-12-11T04:27:04Z", 0, 47.412, 1796963224.734841, 1796963272.147196, 1796963204.48685, "__ASSET_JOB", "default", "2026-12-11T04:26:44Z", "2026-12-11T04:27:52Z"], ["c1f57b67-019c-4d52-9e6e-d9fd7a41134e", "SUCCESS", "__ASSET_JOB", "2026-12-11T04:15:12Z", 0, 51.898, 1796962512.011128, 1796962563.908738, 1796962489.987163, "__ASSET_JOB", "default", "2026-12-11T04:14:49Z", "2026-12-11T04:16:03Z"], ["bae30915-328e-469f-bdc9-234bec549f40", "FAILURE", "__ASSET_JOB", "2026-12-11T03:57:19Z", 1, 22.455, 1796961439.627999, 1796961462.082814, 1796961418.9248, "__ASSET_JOB", "default", "2026-12-11T03:56:58Z", "2026-12-11T03:57:42Z"], ["c1a22bc0-11e6-4b56-8e0c-7871ab6225a7", "FAILURE", "__ASSET_JOB", "2026-12-11T03:48:34Z", 1, 4.963, 1796960914.656197, 1796960919.619039, 1796960894.594774, "__ASSET_JOB", "default", "2026-12-11T03:48:14Z", "2026-12-11T03:48:39Z"], ["ddf82e7d-6c16-4c04-9ab8-b3d8e3721890", "SUCCESS", "__ASSET_JOB", "2026-12-11T02:23:11Z", 0, 455.34, 1796955791.485117, 1796956246.825047, 1796955765.301624, "__ASSET_JOB", "default", "2026-12-11T02:22:45Z", "2026-12-11T02:30:46Z"]]}</script>
   <script>// static_site dashboard: tiles over one dataset, a filter bar, cross-filtering (click a bar, slice or table row),
 // per-tile controls, CSV/PNG, and every setting kept in the URL so a link reopens the same view.
@@ -234,6 +255,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   var C = JSON.parse(document.getElementById("dashcfg").textContent);
   var D = JSON.parse(document.getElementById("dashdata").textContent);
   var root = document.getElementById("dash");
+  var CLICK = C.cross_filter !== false || !!C.drill;  // chart clicks do something: cross-filter, or open the drill menu
   var PALETTE = ["#4f43dd", "#e2603f", "#1f9d8b", "#d4a017", "#8e44ad", "#2c7be5", "#c0392b", "#16a085", "#e67e22", "#34495e", "#7f8c8d", "#95a5a6"];
   var col, T, N, times, dataEpoch = 0;
   function setData(d) {  // the rows embedded in the page, or (live mode) the rows api/dash just returned
@@ -266,7 +288,21 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       else { var m = /^t(\d+)\.(\w+)$/.exec(k); if (m) { (S.tiles[m[1]] = S.tiles[m[1]] || {})[m[2]] = v; } }
     });
     if (!p.has("from") && !p.has("to") && C.default_range) S.from = presetFrom(C.default_range);
+    if (C.editable && p.get("L")) {  // an edited layout (edit mode): the whole tiles list, base64url JSON
+      var t = null; try { t = JSON.parse(decodeURIComponent(escape(atob(p.get("L").replace(/-/g, "+").replace(/_/g, "/"))))); } catch (e) {}
+      if (Array.isArray(t)) { C.tiles = t.map(cleanTile).filter(Boolean); S.layout = p.get("L"); }
+    }
+    S.edit = !!C.editable && p.get("edit") === "1";
   })();
+  // a tile that didn't come from YAML (a URL layout, edit mode, Ask): only known settings, a known kind
+  function cleanTile(t) {
+    if (!t || typeof t !== "object" || Array.isArray(t)) return null;
+    var out = {title: String(t.title == null ? "" : t.title)};
+    Object.keys(t).forEach(function (k) { if ((C.tile_keys || []).indexOf(k) >= 0 && k !== "title" && t[k] != null && t[k] !== "") out[k] = t[k]; });
+    if ((C.tile_kinds || []).indexOf(out.kind) < 0) out.kind = "bar";
+    out.width = Math.max(1, Math.min(4, Number(out.width) || 2));
+    return out;
+  }
   function save() {
     var p = new URLSearchParams();
     Object.keys(S.f).forEach(function (c) { if (S.f[c].length) p.set("f." + c, S.f[c].join("|")); });
@@ -275,6 +311,8 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
     if (S.from) p.set("from", S.from);
     if (S.to) p.set("to", S.to);
     if (S.tab && S.tab !== TABS[0]) p.set("tab", S.tab);
+    if (S.layout) p.set("L", S.layout);
+    if (S.edit) p.set("edit", "1");
     if (!S.from && !S.to && C.default_range) p.set("from", "");
     Object.keys(S.tiles).forEach(function (i) { var o = S.tiles[i]; Object.keys(o).forEach(function (k) { if (o[k] !== undefined && o[k] !== null) p.set("t" + i + "." + k, o[k]); }); });
     var qs = p.toString();
@@ -282,13 +320,14 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   }
   // A link into the workbook page (site_type pages / dashboard.workbook_url) that opens the rows these filters (and a
   // tile's where) select. The workbook reads its view from #v=<base64 JSON>; q holds its filters.
-  function workbookHref(where) {
+  function workbookHref(where, ranges) {
     var q = {};
     Object.keys(S.f).forEach(function (c) { if (S.f[c] && S.f[c].length) q[c] = {v: S.f[c].map(function (v) { return v === "(empty)" ? null : v; })}; });
     Object.keys(S.q).forEach(function (c) { if (S.q[c]) q[c] = {s: S.q[c]}; });
     Object.keys(S.r).forEach(function (c) { var r = S.r[c]; if (r && (r[0] != null || r[1] != null)) q[c] = {lo: r[0] == null ? "" : r[0], hi: r[1] == null ? "" : r[1]}; });
     if (C.time_column && (S.from || S.to)) q[C.time_column] = {from: S.from || "", to: S.to || ""};
-    Object.keys(where || {}).forEach(function (c) { var v = where[c]; q[c] = {v: (Array.isArray(v) ? v : [v]).map(function (x) { return x == null ? null : String(x); })}; });
+    Object.keys(where || {}).forEach(function (c) { if (col[c] === undefined) return; var v = where[c]; q[c] = {v: (Array.isArray(v) ? v : [v]).map(function (x) { return x == null ? null : String(x); })}; });
+    Object.keys(ranges || {}).forEach(function (c) { q[c] = {from: ranges[c][0], to: ranges[c][1]}; });
     var v = btoa(unescape(encodeURIComponent(JSON.stringify({q: q})))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
     return String(C.workbook_url).replace(/#.*$/, "") + "#v=" + v;
   }
@@ -301,9 +340,9 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   }
 
   // ---- filtering. A tile ignores value filters on its own x column, so the bars you clicked stay visible (highlighted).
-  function rowsFor(skipCol) {
+  function rowsFor(skipCol, win) {  // win [lo, hi] (ms) replaces the date range: period-over-period reads an earlier window
     var skip = [].concat(skipCol || []);
-    var tc = C.time_column, lo = S.from ? Date.parse(S.from) : null, hi = S.to ? Date.parse(S.to) + 86399999 : null;
+    var tc = C.time_column, lo = win ? win[0] : S.from ? Date.parse(S.from) : null, hi = win ? win[1] : S.to ? Date.parse(S.to) + 86399999 : null;
     var fcols = Object.keys(S.f).filter(function (c) { return skip.indexOf(c) < 0 && S.f[c].length && col[c] !== undefined; });
     var fsets = fcols.map(function (c) { var s = {}; S.f[c].forEach(function (v) { s[v] = 1; }); return s; });
     var qcols = Object.keys(S.q).filter(function (c) { return S.q[c] && col[c] !== undefined; });
@@ -319,6 +358,73 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       if (ok) out.push(i);
     }
     return out;
+  }
+
+  // ---- period over period (tile compare): the window a tile shows and the same window earlier, either the period of the same
+  // length just before (previous_period) or an offset (7d, 4w, 1m, 1y). On 'All time' a number compares its last compare_window
+  // (7 days by default, ending at the newest row) with the one before, like the summary page.
+  var DAY = 86400e3, UNIT = {d: "day", w: "week", m: "month", y: "year"};
+  function shiftT(t, n, u) { if (u === "d") return t + n * DAY; if (u === "w") return t + 7 * n * DAY; var d = new Date(t); if (u === "m") d.setUTCMonth(d.getUTCMonth() + n); else d.setUTCFullYear(d.getUTCFullYear() + n); return d.getTime(); }
+  function timeSpan(c) { var lo = Infinity, hi = -Infinity, ts = times[c] || []; for (var i = 0; i < ts.length; i++) { if (ts[i] < lo) lo = ts[i]; if (ts[i] > hi) hi = ts[i]; } return lo === Infinity ? null : [lo, hi]; }
+  var WINDOWS = {day: [1, "last day"], week: [7, "last 7 days"], month: [30, "last 30 days"], quarter: [90, "last 90 days"]};
+  function compareOf(s, chart) {
+    var tc = C.time_column;
+    if (!s.compare || s.compare === "off" || !tc || !times[tc]) return null;
+    var span = timeSpan(tc); if (!span) return null;
+    var cur, label = "", windowed = !S.from && !S.to && !chart;
+    if (windowed) { var w = WINDOWS[s.compare_window] || WINDOWS.week; cur = [span[1] + 1 - w[0] * DAY, span[1]]; label = w[1]; }
+    else cur = [S.from ? Date.parse(S.from) : span[0], S.to ? Date.parse(S.to) + DAY - 1 : Math.max(span[1], Date.now())];
+    var m = /^(\d+)([dwmy])$/.exec(s.compare), back, fwd, what;
+    if (m) { var n = Number(m[1]); back = function (t) { return shiftT(t, -n, m[2]); }; fwd = function (t) { return shiftT(t, n, m[2]); }; what = (n === 1 ? "a " + UNIT[m[2]] : n + " " + UNIT[m[2]] + "s") + " earlier"; }
+    else { var len = cur[1] - cur[0] + 1; back = function (t) { return t - len; }; fwd = function (t) { return t + len; }; what = "previous period"; }
+    return {cur: cur, prev: [back(cur[0]), back(cur[1])], fwd: fwd, windowed: windowed, label: label, what: what};
+  }
+  // the change from prev to cur, as the summary page writes it: +12% (or +1.5 pts for a percent), colored by which way is good
+  function changeOf(cur, prev, s) {
+    if (cur == null) return {text: "–", tone: "flat"};
+    var change = prev == null || prev === 0 ? null : (cur - prev) / Math.abs(prev), moved = prev != null && cur !== prev, text;
+    if (s.format === "percent" && prev != null) { var d = (cur - prev) * 100; text = (d >= 0 ? "+" : "−") + Math.abs(d).toFixed(1) + " pts"; }
+    else if (change !== null) text = (change >= 0 ? "+" : "−") + (Math.abs(change) * 100).toFixed(Math.abs(change) < 0.1 ? 1 : 0) + "%";
+    else text = cur && !prev ? "new" : "±0%";
+    if (change !== null && Math.abs(change) < 0.0005) { moved = false; if (s.format !== "percent") text = "±0%"; }
+    var good = s.good || "up", tone = !moved || good === "none" ? "flat" : (cur > prev) === (good === "up") ? "good" : "bad";
+    return {text: (moved ? (cur > prev ? "▲ " : "▼ ") : "") + text, tone: tone};
+  }
+  // ---- conditional formatting (tile format_rules): the first rule a value matches gives its text and background color
+  var TONE = {good: "#17803d", bad: "#b42318", warn: "#b45309", muted: "#6b7280"}, TONEBG = {good: "#dcf5e3", bad: "#fde2e1", warn: "#fef3c7", muted: "rgba(127,127,127,.15)"};
+  function cssColor(v, names) { return names[v] || (/^#[0-9a-f]{3,8}$/i.test(v || "") ? v : ""); }
+  function ruleFor(s, c, v) {
+    var rules = Array.isArray(s.format_rules) ? s.format_rules : [];
+    if (!rules.length || v == null || v === "") return "";
+    for (var n = 0; n < rules.length; n++) {
+      var r = rules[n] || {}, x = Number(v), t = Number(r.value), ok;
+      if (r.column ? r.column !== c : typeof v !== "number") continue;
+      if (r.op === "=" || r.op === "!=") { ok = typeof r.value === "number" ? x === t : String(v) === String(r.value); if (r.op === "!=") ok = !ok; }
+      else { if (isNaN(x) || isNaN(t)) continue; var op = r.op || ">"; ok = op === ">" ? x > t : op === ">=" ? x >= t : op === "<" ? x < t : op === "<=" ? x <= t : x >= t && x <= Number(r.value2); }
+      if (ok) { var fg = cssColor(r.color, TONE), bg = cssColor(r.background, TONEBG); return (fg ? "color:" + fg + ";" : "") + (bg ? "background:" + bg + ";" : ""); }
+    }
+    return "";
+  }
+  // ---- top N + Other: the categories past top_n fold into one "Other (n)" entry, which clicks don't filter by
+  var OTHERS = {};
+  function otherLabel(n) { var l = "Other (" + n + ")"; OTHERS[l] = 1; return l; }
+  // ---- text tiles: a small markdown (headings, paragraphs, - lists, **bold**, *italic*, `code`, [links](https://...)), escaped first
+  function mdInline(t) {
+    return esc(t).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, "<i>$1</i>")
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a class="dlink" href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  }
+  function mdHtml(src) {
+    var out = [], list = null, para = [];
+    function flushPara() { if (para.length) { out.push("<p>" + mdInline(para.join(" ")) + "</p>"); para = []; } }
+    function flush() { flushPara(); if (list) { out.push("<ul>" + list.join("") + "</ul>"); list = null; } }
+    String(src || "").split(/\r?\n/).forEach(function (line) {
+      var h = /^(#{1,3})\s+(.*)$/.exec(line), li = /^\s*[-*]\s+(.*)$/.exec(line);
+      if (h) { flush(); var lv = h[1].length + 3; out.push("<h" + lv + ">" + mdInline(h[2]) + "</h" + lv + ">"); }
+      else if (li) { flushPara(); (list = list || []).push("<li>" + mdInline(li[1]) + "</li>"); }
+      else if (!line.trim()) flush();
+      else { if (list) flush(); para.push(line.trim()); }
+    });
+    flush(); return out.join("");
   }
 
   // ---- aggregation: count, count_distinct, sum, avg, min, max
@@ -365,21 +471,42 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   }
   function fmtT(t, b) { var s = new Date(t).toISOString(); return b === "hour" ? s.slice(0, 13).replace("T", " ") + ":00" : b === "month" ? s.slice(0, 7) : s.slice(0, 10); }
 
-  // A tile's spec with its URL overrides applied.
+  // A tile's spec with its URL overrides applied (and its drill-by steps: each narrows to what was clicked and re-splits by a column).
   function spec(i) { var t = C.tiles[i], o = S.tiles[i] || {}, s = {}; for (var k in t) s[k] = t[k]; for (var k2 in o) s[k2] = o[k2] === "" ? null : o[k2];
     for (var l in LISTS) if (o[l] !== undefined) s[l] = listOf(o[l]);
+    delete s.drill; if (o.drill) applyDrill(s, drillSteps(o.drill));
     return s; }
+  function drillSteps(v) { try { var st = typeof v === "string" ? JSON.parse(v) : v; return Array.isArray(st) ? st : []; } catch (e) { return []; } }
+  function pairKey(p) { return p[2] ? p[0] + "@" + p[2] : p[0]; }  // a time bucket matches by its label: "ordered_at@month" = "2026-10"
+  function applyDrill(s, steps) {
+    steps.forEach(function (st) {
+      if (!st || !st.x || col[st.x] === undefined) return;
+      var w = {}, k; for (k in s.where || {}) w[k] = s.where[k];
+      (st.where || []).forEach(function (p) { w[pairKey(p)] = p[1]; if (p[0] === s.group) s.group = null; });
+      s.where = w; s.x = st.x; s.compare = null; s.facet = null;
+      if ((s.kind === "line" || s.kind === "area") && T[st.x] !== "time") s.kind = "bar";
+    });
+  }
+  // rows whose column equals a value or one of a list ({status: FAILURE}); a "col@bucket" key matches a time bucket's label
+  function whereFilter(idx, where) {
+    Object.keys(where || {}).forEach(function (c) {
+      var at = c.lastIndexOf("@"), bk = col[c] === undefined && at > 0 && col[c.slice(0, at)] !== undefined ? c.slice(at + 1) : null, cc = bk ? c.slice(0, at) : c;
+      var want = [].concat(where[c]).map(function (v) { return v === true ? "true" : v === false ? "false" : String(v); });
+      idx = idx.filter(function (n) { return want.indexOf(bk ? axisKey(n, cc, bk) : key(cell(n, cc))) >= 0; });
+    });
+    return idx;
+  }
   function measureOf(s, i, c) { return s.value ? cell(i, s.value) : (aggOf(s) === "count_distinct" ? cell(i, c) : 1); }
   function aggOf(s) { return s.agg || (s.value ? "sum" : "count"); }
 
   // {labels, keys, series[{name, values}]} for a chart tile; keys are the raw x values (for clicks).
-  function series(s, idx) {
+  function series(s, idx, shift) {  // shift(t): move each row's time first (an earlier period laid over this one)
     var b = s.bucket || "day", derived = s.x && T[s.x] === "time" && DERIVED[b];
     var agg = aggOf(s), isTime = s.x && T[s.x] === "time" && !derived;
     var groups = {}, totals = {}, xs = {}, lo = Infinity, hi = -Infinity;
     for (var n = 0; n < idx.length; n++) {
       var i = idx[n], x;
-      if (isTime) { var t = times[s.x][i]; if (isNaN(t)) continue; x = floorT(t, b); if (x < lo) lo = x; if (x > hi) hi = x; }
+      if (isTime) { var t = times[s.x][i]; if (isNaN(t)) continue; x = floorT(shift ? shift(t) : t, b); if (x < lo) lo = x; if (x > hi) hi = x; }
       else { x = axisKey(i, s.x, b); if (x == null) continue; }
       var g = s.group ? key(cell(i, s.group)) : (s.value ? s.value : "count");
       var gm = groups[g] || (groups[g] = {}), a = gm[x] || (gm[x] = acc());
@@ -400,7 +527,11 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       keys = Object.keys(xs);
       if (T[s.x] === "number" && !s.sort) keys.sort(function (a, c) { return Number(a) - Number(c); });
       else keys.sort(function (a, c) { var d = (result(tot[c], agg) || 0) - (result(tot[a], agg) || 0); return s.sort === "asc" ? -d : d; });
-      keys = keys.slice(0, Number(s.limit) || 25);
+      var topN = Number(s.top_n) || 0;
+      if (topN && keys.length > topN) {
+        var rest = keys.slice(topN), ol = otherLabel(rest.length); keys = keys.slice(0, topN).concat([ol]);
+        Object.keys(groups).forEach(function (g) { var o = null; rest.forEach(function (x) { if (groups[g][x]) o = merge(o || acc(), groups[g][x]); }); if (o) groups[g][ol] = o; });
+      } else keys = keys.slice(0, Number(s.limit) || 25);
     }
     var names = Object.keys(groups);
     names.forEach(function (g) { totals[g] = 0; keys.forEach(function (x) { totals[g] += Math.abs(result(groups[g][x], agg) || 0); }); });
@@ -463,10 +594,20 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       tabBar.appendChild(b);
     });
   }
+  var editBar = el("div", "deditbar"); editBar.hidden = true; if (C.editable) root.appendChild(editBar);
   var grid = el("div", "dgrid"); root.appendChild(grid);
   function distinct(c) {
     var cnt = {}; for (var i = 0; i < N; i++) { var k = key(cell(i, c)); cnt[k] = (cnt[k] || 0) + 1; }
     return Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || (a < b ? -1 : 1); }).slice(0, 500);
+  }
+  // a cascading filter (depends_on) lists the values left by the filters it depends on, with counts; picked values stay listed
+  function cascadeValues(c, deps) {
+    var skip = Object.keys(S.f).concat(Object.keys(S.q), Object.keys(S.r)).filter(function (k) { return deps.indexOf(k) < 0; }).concat([c]);
+    var idx = rowsFor(skip, deps.indexOf(C.time_column) >= 0 ? null : [null, null]), cnt = {};
+    idx.forEach(function (n) { var k = key(cell(n, c)); cnt[k] = (cnt[k] || 0) + 1; });
+    var out = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || (a < b ? -1 : 1); }).slice(0, 500);
+    (S.f[c] || []).forEach(function (v) { if (!cnt[v]) { out.unshift(v); cnt[v] = 0; } });
+    return {vals: out, cnt: cnt};
   }
   function filterType(f) { if (f.type) return f.type; var t = T[f.column]; return t === "time" ? "date_range" : t === "number" ? "range" : "multiselect"; }
   var filterUi = [];
@@ -503,9 +644,10 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       } else {  // multiselect / select: a dropdown of values, most common first
         var dd = el("details", "ddrop"), sum = el("summary"), panel = el("div", "ddpanel"), find = el("input"), list = el("div", "ddlist");
         find.type = "search"; find.placeholder = "Find…"; panel.appendChild(find); panel.appendChild(list); dd.appendChild(sum); dd.appendChild(panel); lab.appendChild(dd);
-        var vals = null, valsEpoch = -1, single = type === "select";
+        var vals = null, valsEpoch = -1, single = type === "select", deps = listOf(f.depends_on), counts = null;
         var draw = function () {
-          if (valsEpoch !== dataEpoch) { vals = distinct(f.column); valsEpoch = dataEpoch; }
+          if (deps.length) { var cv = cascadeValues(f.column, deps); vals = cv.vals; counts = cv.cnt; }
+          else if (valsEpoch !== dataEpoch) { vals = distinct(f.column); valsEpoch = dataEpoch; }
           var sel = S.f[f.column] || [], needle = find.value.toLowerCase();
           list.innerHTML = "";
           vals.filter(function (v) { return !needle || v.toLowerCase().indexOf(needle) >= 0; }).slice(0, 200).forEach(function (v) {
@@ -515,7 +657,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
               if (single) cur = box.checked ? [v] : []; else if (box.checked) cur.push(v); else cur = cur.filter(function (x) { return x !== v; });
               S.f[f.column] = cur; refresh();
             });
-            row.appendChild(box); row.appendChild(document.createTextNode(" " + v)); list.appendChild(row);
+            row.appendChild(box); row.appendChild(document.createTextNode(" " + v)); if (counts) row.appendChild(el("span", "ddn", counts[v].toLocaleString())); list.appendChild(row);
           });
         };
         dd.addEventListener("toggle", function () { if (dd.open) { draw(); find.focus(); } });
@@ -529,8 +671,34 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       ["mouseenter", "focus", "mousedown", "click"].forEach(function (e) { wbl.addEventListener(e, function () { wbl.href = workbookHref(); }); });  // hover, middle-click and Copy link address get the filtered view too
       bar.appendChild(wbl);
     }
+    if (C.editable) {
+      var edit = el("button", "dbtn dedbtn", S.edit ? "Done editing" : "Edit"); edit.type = "button";
+      edit.addEventListener("click", function () { setEditing(!S.edit); edit.textContent = S.edit ? "Done editing" : "Edit"; });
+      bar.appendChild(edit);
+    }
+    if (C.ask) {  // a question in plain English -> a tile, written by api/dash_ask (Claude, with the host's key) and added in edit mode
+      var askF = el("form", "dask"), askIn = el("input"), askGo = el("button", "dbtn", "Ask"), askSay = el("span", "dcount");
+      askIn.type = "text"; askIn.placeholder = C.ask.placeholder || "Ask for a chart"; askIn.maxLength = C.ask.max_question_chars || 500;
+      askIn.setAttribute("aria-label", "Ask for a tile"); askGo.type = "submit";
+      askF.appendChild(askIn); askF.appendChild(askGo); askF.appendChild(askSay);
+      askF.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var q = askIn.value.trim(); if (!q || askGo.disabled) return;
+        askGo.disabled = askIn.disabled = true; askSay.className = "dcount"; askSay.textContent = "Thinking…";
+        fetch(C.ask.endpoint || "api/dash_ask", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({question: q})})
+          .then(function (r) { return r.json().catch(function () { return {error: "HTTP " + r.status}; }).then(function (j) { if (!r.ok || !j.tile) throw new Error(j.error || "HTTP " + r.status); return j.tile; }); })
+          .then(function (t) {
+            var tile = cleanTile(t); if (!tile) throw new Error("No tile came back");
+            if (!S.edit) { setEditing(true); if (edit) edit.textContent = "Done editing"; }
+            addTile(tile); askIn.value = ""; askSay.textContent = "Added “" + tile.title + "”: adjust it with ⋯, or Export YAML to keep it.";
+          })
+          .catch(function (e) { askSay.className = "dcount dbad"; askSay.textContent = "Couldn't make a tile: " + e.message; })
+          .then(function () { askGo.disabled = askIn.disabled = false; askIn.focus(); });
+      });
+      bar.appendChild(askF);
+    }
     var reset = el("button", "dbtn", "Reset"); reset.type = "button";
-    reset.addEventListener("click", function () { S = {f: {}, q: {}, r: {}, from: C.default_range ? presetFrom(C.default_range) : "", to: "", tiles: {}, tab: S.tab}; tiles.forEach(function (t) { t.rebuild(); }); refresh(); });
+    reset.addEventListener("click", function () { S = {f: {}, q: {}, r: {}, from: C.default_range ? presetFrom(C.default_range) : "", to: "", tiles: {}, tab: S.tab, layout: S.layout, edit: S.edit}; tiles.forEach(function (t) { t.rebuild(); }); refresh(); });
     var count = el("span", "dcount"); bar.appendChild(reset); bar.appendChild(count);
     filterUi.push(function () {
       var n = rowsFor(null).length; count.textContent = n.toLocaleString() + " of " + N.toLocaleString() + " rows";
@@ -555,6 +723,12 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   // ---- tiles
   var tiles = [];
   function toggleValue(c, v) {
+    if (OTHERS[v]) return;
+    if (C.drill && clickTile >= 0) return drillMenu(clickTile, [[c, v]], function () { applyToggle(c, v); });
+    applyToggle(c, v);
+  }
+  function applyToggle(c, v) {
+    if (C.cross_filter === false) return;
     var cur = (S.f[c] || []).slice(), at = cur.indexOf(v);
     if (at >= 0) cur.splice(at, 1); else cur.push(v);
     S.f[c] = cur; refresh();
@@ -564,6 +738,78 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
     return [head].concat(rows).map(function (r) { return r.map(q).join(","); }).join("\n") + "\n";
   }
   function download(name, href) { var a = document.createElement("a"); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
+  // ---- drill (dashboard.drill): a click on a bar, slice, point or row opens a menu: filter by it, Show rows, or Drill by a column
+  var lastXY = [0, 0], clickTile = -1, menu = null, modal = null;
+  var DRILLABLE = {line: 1, bar: 1, area: 1, pie: 1, table: 1, rose: 1, polar: 1, funnel: 1, waffle: 1, waterfall: 1};
+  document.addEventListener("pointerdown", function (e) {
+    lastXY = [e.clientX, e.clientY];
+    if (menu && !menu.contains(e.target)) closeMenu();
+    var b = e.target.closest ? e.target.closest(".dtile") : null; clickTile = -1;
+    tiles.forEach(function (t, n) { if (t.box === b) clickTile = n; });
+  }, true);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (menu) closeMenu(); else closeModal(); } });
+  function closeMenu() { if (menu) { menu.remove(); menu = null; } }
+  function closeModal() { if (modal) { modal.remove(); modal = null; } }
+  function pairText(pairs) { return pairs.map(function (p) { return p[0] + ": " + p[1]; }).join(" · "); }
+  function drillMenu(n, pairs, apply) {
+    closeMenu();
+    pairs = pairs.filter(function (p) { return p[0] && p[1] != null && !OTHERS[p[1]]; });
+    if (!pairs.length) return;
+    menu = el("div", "ddrill"); menu.setAttribute("role", "menu");
+    menu.appendChild(el("div", "ddh", pairText(pairs)));
+    var item = function (label, fn, cls) {
+      var b = el("button", "ddi" + (cls ? " " + cls : ""), label); b.type = "button"; b.setAttribute("role", "menuitem");
+      b.addEventListener("click", function () { closeMenu(); fn(); }); menu.appendChild(b); return b;
+    };
+    if (apply && C.cross_filter !== false) item("Filter the dashboard by this", apply);
+    item("Show rows", function () { showRows(n, pairs); });
+    var s = spec(n), used = pairs.map(function (p) { return p[0]; }).concat([s.x]);
+    var by = DRILLABLE[s.kind] ? D.columns.filter(function (c) { return used.indexOf(c) < 0 && T[c] !== "number"; }) : [];
+    if (by.length) { menu.appendChild(el("div", "ddh2", "Drill by")); by.slice(0, 12).forEach(function (c) { item(c + (T[c] === "time" ? " (time)" : ""), function () { drillBy(n, pairs, c); }, "ddsub"); }); }
+    document.body.appendChild(menu);
+    menu.style.left = Math.max(4, Math.min(lastXY[0], innerWidth - menu.offsetWidth - 8)) + "px";
+    menu.style.top = Math.max(4, Math.min(lastXY[1], innerHeight - menu.offsetHeight - 8)) + "px";
+    menu.querySelector("button").focus();
+  }
+  function drillBy(n, pairs, c) {
+    var o = S.tiles[n] = S.tiles[n] || {}, st = drillSteps(o.drill);
+    st.push({where: pairs, x: c}); o.drill = JSON.stringify(st);
+    tiles[n].rebuild(); refresh();
+  }
+  function popDrill(n, depth) {
+    var o = S.tiles[n] || {}, st = drillSteps(o.drill).slice(0, depth);
+    if (st.length) o.drill = JSON.stringify(st); else delete o.drill;
+    tiles[n].rebuild(); refresh();
+  }
+  // the rows behind a click: every filter (not just the ones the tile doesn't skip), the tile's where and drill steps, and the click
+  function drillRows(n, pairs) {
+    var w = {}, s = spec(n), k; for (k in s.where || {}) w[k] = s.where[k];
+    pairs.forEach(function (p) { w[pairKey(p)] = p[1]; });
+    return {idx: whereFilter(rowsFor(null), w), where: w};
+  }
+  function showRows(n, pairs) {
+    closeModal();
+    var r = drillRows(n, pairs), idx = r.idx, cols = D.columns, MAXR = 500, s = spec(n);
+    modal = el("div", "dmodal"); modal.setAttribute("role", "dialog"); modal.setAttribute("aria-modal", "true");
+    var card = el("div", "dmcard"), head = el("div", "dmhead"), h = el("h3", null, (s.title ? s.title + " · " : "") + pairText(pairs));
+    head.appendChild(h); head.appendChild(el("span", "dcount", idx.length.toLocaleString() + " rows" + (idx.length > MAXR ? " (first " + MAXR + " shown)" : "")));
+    var csv = el("button", "dbtn", "CSV"); csv.type = "button"; head.appendChild(csv);
+    csv.addEventListener("click", function () { download(fileName({title: (s.title || "rows") + " rows"}, "csv"), URL.createObjectURL(new Blob([csvOf(cols, idx.map(function (n2) { return cols.map(function (c) { return cell(n2, c); }); }))], {type: "text/csv"}))); });
+    if (C.workbook_url) {  // the same rows in the workbook: value filters, plus a time bucket as a date range
+      var ranges = {}, all = drillSteps((S.tiles[n] || {}).drill).reduce(function (a, st) { return a.concat(st.where || []); }, []).concat(pairs);
+      all.forEach(function (p) { if (p[2] && p[3] != null && !DERIVED[p[2]]) ranges[p[0]] = [new Date(p[3]).toISOString().slice(0, 10), new Date(nextT(p[3], p[2]) - 1).toISOString().slice(0, 10)]; });
+      var wb = el("a", "dbtn", "Open in workbook ↗"); wb.href = workbookHref(r.where, ranges); wb.target = "_blank"; wb.rel = "noopener"; head.appendChild(wb);
+    }
+    var x = el("button", "dbtn", "Close"); x.type = "button"; x.addEventListener("click", closeModal); head.appendChild(x);
+    var bodyEl = el("div", "dmbody");
+    var fmt = function (v, c) { return v == null ? "" : typeof v === "number" ? v.toLocaleString(undefined, {maximumFractionDigits: 2}) : T[c] === "time" && typeof v === "string" ? v.replace("T", " ").replace(/(:\d\d)?(\.\d+)?Z$/, "") : String(v); };
+    bodyEl.innerHTML = idx.length ? "<table><thead><tr>" + cols.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      idx.slice(0, MAXR).map(function (n2) { return "<tr>" + cols.map(function (c) { return "<td>" + esc(fmt(cell(n2, c), c)) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>"
+      : '<div class="dempty">No rows.</div>';
+    card.appendChild(head); card.appendChild(bodyEl); modal.appendChild(card);
+    modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+    document.body.appendChild(modal); x.focus();
+  }
   function fileName(s, ext) { return ((s.title || "tile").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "tile") + "." + ext; }
 
   // one tooltip look for every library: Chart.js, ECharts and Leaflet (the .leaflet-tooltip CSS matches it)
@@ -587,17 +833,22 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
                ["parallel", "parallel coordinates"], ["arc", "arc diagram"], ["org", "org chart"]];
   var CHARTJS = {line: 1, bar: 1, area: 1, pie: 1, scatter: 1, bubble: 1, gantt: 1, fan: 1, histogram: 1, density: 1};
   var ECH = {heatmap: 1, sankey: 1, graph: 1, chord: 1, tree: 1, treemap: 1, sunburst: 1, rose: 1, polar: 1, radar: 1, gauge: 1, bullet: 1, spiral: 1, windrose: 1, box: 1, violin: 1, candlestick: 1, stream: 1, waterfall: 1, funnel: 1, marimekko: 1, parallel: 1, arc: 1, org: 1};
+  function isText(k) { return k === "text" || k === "markdown"; }
   function family(kind) { return CHARTJS[kind] ? "chartjs" : ECH[kind] ? "ec" : kind === "map" ? "map" : "html"; }
   function pathOf(s) { var p = listOf(s.path); return p.length ? p : s.source && s.target ? [s.source, s.target] : []; }
   // a color between the surface and the accent, for heat shading (t in 0..1)
   function shade(t) { return "rgba(79,67,221," + (0.08 + 0.82 * Math.max(0, Math.min(1, t))).toFixed(3) + ")"; }
 
   function makeTile(i) {
-    var box = el("section", "dtile w" + (C.tiles[i].width || 2) + " h-" + (C.tiles[i].height || (C.tiles[i].kind === "number" ? "s" : "m")));
+    var box = el("section", "dtile w" + (C.tiles[i].width || 2) + " h-" + (C.tiles[i].height || (C.tiles[i].kind === "number" ? "s" : isText(C.tiles[i].kind) ? "auto" : "m")));
     var head = el("div", "dthead"), title = el("h3"), menuBtn = el("button", "dbtn dmenu", "⋯"), desc = el("p", "dtdesc");
     menuBtn.type = "button"; menuBtn.title = "Tile settings and downloads"; menuBtn.setAttribute("aria-label", "Tile settings");
-    head.appendChild(title); head.appendChild(menuBtn); box.appendChild(head);
+    head.appendChild(title); head.appendChild(menuBtn);
+    var edbar = null;
+    if (C.editable) { edbar = el("div", "dedbar"); edbar.hidden = true; box.appendChild(edbar); }
+    box.appendChild(head);
     if (C.tiles[i].description) { desc.textContent = C.tiles[i].description; box.appendChild(desc); }
+    var crumb = el("div", "dcrumb"); crumb.hidden = true; box.appendChild(crumb);  // drill-by steps, each a link back
     var ctl = el("div", "dctl"); ctl.hidden = true; box.appendChild(ctl);
     var body = el("div", "dtbody"); box.appendChild(body); grid.appendChild(box);
     menuBtn.addEventListener("click", function () { ctl.hidden = !ctl.hidden; });
@@ -665,12 +916,18 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
     function rebuild() {
       ctl.innerHTML = "";
       var s = spec(i), k = s.kind, isNum = function (c) { return T[c] === "number"; };
-      sel("Type", "kind", KINDS.concat(C.tiles[i].kind === "map" ? [["map", "map"]] : []), k);
+      if (!isText(k)) sel("Type", "kind", KINDS.concat(C.tiles[i].kind === "map" ? [["map", "map"]] : []), k);
+      else if (C.editable) {  // edit a note's markdown in place
+        var ta = el("textarea", "dtext"); ta.value = s.text || ""; ta.setAttribute("aria-label", "Note text (markdown)");
+        ta.addEventListener("change", function () { setOpt("text", ta.value); }); ctl.appendChild(ta);
+      }
       if (k === "line" || k === "bar" || k === "area" || k === "pie" || k === "table") {
         sel("X", "x", colOpts(null, "(none)"), s.x);
         if (s.x && T[s.x] === "time") sel("Per", "bucket", BUCKETS, s.bucket || "day");
         sel("Split by", "group", colOpts(function (c) { return T[c] !== "time" && c !== s.x; }, "nothing"), s.group);
         measure(s);
+        topSel(s);
+        if (k !== "pie" && k !== "table" && C.time_column && s.x === C.time_column) compareSel(s);
       } else if (k === "scatter" || k === "bubble") {
         sel("X", "x", colOpts(function (c) { return T[c] !== "text"; }, "(pick)"), s.x);
         sel("Y", "y", colOpts(isNum, "(pick)"), s.y);
@@ -697,6 +954,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         sel("X", "x", colOpts(null, k === "bullet" ? "(one bar)" : "(pick)"), s.x);
         if (s.x && T[s.x] === "time") sel("Per", "bucket", BUCKETS, s.bucket || "day");
         measure(s);
+        if (k !== "bullet") topSel(s);
       } else if (k === "radar") {
         sel("Spokes", "x", colOpts(null, "(columns)"), s.x);
         sel("Series", "group", colOpts(function (c) { return T[c] === "text"; }, "one"), s.group);
@@ -731,13 +989,14 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         if (s.x && T[s.x] === "time") sel("Per", "bucket", BUCKETS, s.bucket || "day");
         if (k === "marimekko") sel("Split by", "group", colOpts(function (c) { return T[c] !== "time" && c !== s.x; }, "(pick)"), s.group);
         measure(s);
+        if (k === "funnel" || k === "waffle") topSel(s);
       } else if (k === "parallel") {
         var ax = listOf(s.columns); palette(); zone("Axes", "columns", ax, {columns: ax}); sel("Color by", "group", colOpts(function (c) { return T[c] === "text"; }, "nothing"), s.group);
       } else if (k === "arc") {
         sel("Source", "source", colOpts(null, "(pick)"), s.source); sel("Target", "target", colOpts(null, "(pick)"), s.target); measure(s);
       } else if (k === "org") {
         sel("Item", "item", colOpts(null, "(pick)"), s.item); sel("Parent", "parent", colOpts(null, "(pick)"), s.parent); sel("Subtitle", "y", colOpts(null, "nothing"), s.y);
-      } else if (k === "number" || k === "gauge") { measure(s); if (k === "gauge") sel("One dial per", "group", colOpts(function (c) { return T[c] === "text"; }, "nothing"), s.group); }
+      } else if (k === "number" || k === "gauge") { measure(s); if (k === "number" && C.time_column) compareSel(s); if (k === "gauge") sel("One dial per", "group", colOpts(function (c) { return T[c] === "text"; }, "nothing"), s.group); }
       else if (k === "map") {
         sel("Style", "map_style", [["points", "points"], ["cluster", "clustered points"], ["heat", "heat"]].concat(s.region ? [["choropleth", "shaded regions"]] : []).concat(s.lat2 ? [["flows", "flows"]] : []), mapStyle(s));
         if (mapStyle(s) !== "choropleth") sel("Color by", "group", colOpts(function (c) { return T[c] === "text"; }, "nothing"), s.group);
@@ -759,15 +1018,26 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         var g = out.getContext("2d"); g.fillStyle = bg; g.fillRect(0, 0, out.width, out.height); g.drawImage(cv, 0, 0);
         download(fileName(spec(i), "png"), out.toDataURL("image/png"));
       });
-      png.hidden = family(k) === "html" || k === "map";
+      png.hidden = family(k) === "html" || k === "map"; csv.hidden = isText(k);
       undo.addEventListener("click", function () { delete S.tiles[i]; rebuild(); refresh(); });
+    }
+    function topSel(s) {  // top N + Other, for a category x
+      if (!s.x || T[s.x] === "time") return;
+      var o = [["", "all"], ["5", "top 5 + Other"], ["10", "top 10 + Other"], ["20", "top 20 + Other"]];
+      if (s.top_n && !o.some(function (x) { return x[0] === String(s.top_n); })) o.push([String(s.top_n), "top " + s.top_n + " + Other"]);
+      sel("Show", "top_n", o, s.top_n);
+    }
+    function compareSel(s) {
+      var o = [["", "off"], ["previous_period", "previous period"], ["7d", "a week earlier"], ["1m", "a month earlier"], ["1y", "a year earlier"]];
+      if (s.compare && !o.some(function (x) { return x[0] === s.compare; })) o.push([s.compare, s.compare + " earlier"]);
+      sel("Compare to", "compare", o, s.compare);
     }
     function mapStyle(s) { return s.map_style || (s.region && !(s.lat && s.lon) ? "choropleth" : "points"); }
 
     // ---- render
     function skipCols(s) {  // the tile's own columns: filters on them highlight instead of hiding
       var k = s.kind;
-      if (k === "number" || k === "gauge" || k === "spiral" || k === "windrose" || k === "venn" || k === "fan") return [];
+      if (k === "number" || k === "gauge" || k === "spiral" || k === "windrose" || k === "venn" || k === "fan" || isText(k)) return [];
       if (k === "radar" || k === "gantt" || k === "stream" || k === "parallel") return [s.group];
       if (k === "histogram" || k === "density") return [];
       if (k === "arc") return [s.source, s.target];
@@ -780,17 +1050,27 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       if (k === "sankey" || k === "tree" || k === "treemap" || k === "sunburst") return pathOf(s);
       return [s.x];
     }
-    function render() {
-      var s = spec(i), idx = rowsFor(skipCols(s));
-      if (s.where) Object.keys(s.where).forEach(function (c) {  // the tile's own filter
-        var want = [].concat(s.where[c]).map(function (v) { return v === true ? "true" : v === false ? "false" : String(v); });
-        idx = idx.filter(function (n) { return want.indexOf(key(cell(n, c))) >= 0; });
+    function tileRows(s, win) {  // the rows a tile draws: the filters (win replaces the date range) and its own where
+      return whereFilter(rowsFor(skipCols(s), win), s.where);
+    }
+    function drawCrumb() {
+      var st = drillSteps((S.tiles[i] || {}).drill);
+      crumb.hidden = !st.length; crumb.innerHTML = ""; if (!st.length) return;
+      var back = function (label, depth) { var b = el("button", null, label); b.type = "button"; b.addEventListener("click", function () { popDrill(i, depth); }); crumb.appendChild(b); };
+      back(C.tiles[i].x ? "by " + C.tiles[i].x : "All", 0);
+      st.forEach(function (x, n) {
+        crumb.appendChild(document.createTextNode(" › " + (x.where || []).map(function (p) { return p[1]; }).join(", ") + " › "));
+        if (n < st.length - 1) back("by " + x.x, n + 1); else crumb.appendChild(el("b", null, "by " + x.x));
       });
-      title.textContent = s.title || "";
+    }
+    function render() {
+      var s = spec(i), idx = tileRows(s);
+      title.textContent = s.title || ""; drawCrumb(); drawEdbar();
       var fam = family(s.kind);
       if (fam !== mode) { teardown(); mode = fam; }
       drawId++;
       var k = s.kind;
+      if (isText(k)) { body.innerHTML = '<div class="dmd">' + mdHtml(s.text) + "</div>"; last = null; return; }
       if (k === "number") return number(s, idx);
       if (k === "table") return table(s, idx);
       if (k === "pivot") return pivot(s, idx);
@@ -827,10 +1107,17 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
     function number(s, idx) {
       var agg = aggOf(s), a = acc();
       idx.forEach(function (r) { add(a, measureOf(s, r, s.x), agg); });
-      var v = result(a, agg);
+      var v = result(a, agg), cmp = compareOf(s, false), delta = "";
       if (chart) { chart.destroy(); chart = null; }
-      body.innerHTML = '<div class="dbig">' + esc(fmtNum(v, s.format)) + '</div>' + (s.subtitle ? '<div class="dsub">' + esc(s.subtitle) + "</div>" : "");
       last = {head: [s.title || "value"], rows: [[v]]};
+      if (cmp) {  // the change against the earlier period
+        var val = function (win) { var a2 = acc(); tileRows(s, win).forEach(function (r) { add(a2, measureOf(s, r, s.x), agg); }); return result(a2, agg); };
+        var now = cmp.windowed ? val(cmp.cur) : v, pv = val(cmp.prev), ch = changeOf(now, pv, s);
+        delta = '<div class="ddelta dd-' + ch.tone + '"><b>' + esc(ch.text) + "</b> " + esc((cmp.windowed ? cmp.label + " " + fmtNum(now, s.format) + " " : "") + "vs " + fmtNum(pv, s.format) + " " + cmp.what) + "</div>";
+        last.head.push(cmp.what); last.rows[0].push(pv);
+      }
+      var rs = ruleFor(s, null, v);
+      body.innerHTML = '<div class="dbig' + (rs ? " drule" : "") + '"' + (rs ? ' style="' + esc(rs) + '"' : "") + ">" + esc(fmtNum(v, s.format)) + "</div>" + delta + (s.subtitle ? '<div class="dsub">' + esc(s.subtitle) + "</div>" : "");
       if (s.trend && C.time_column) {
         var tr = series({x: C.time_column, bucket: s.bucket && !DERIVED[s.bucket] ? s.bucket : "day", value: s.value, agg: agg}, idx);
         var cv = el("canvas"); var w = el("div", "dspark"); w.appendChild(cv); body.appendChild(w);
@@ -880,16 +1167,21 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         rows.map(function (r, i) {
           return '<tr' + (clickCol ? ' class="click' + (sel.indexOf(String(r[0])) >= 0 ? " on" : "") + '" data-v="' + esc(r[0]) + '"' : "") + ">" +
             r.map(function (v, k) {
-              var txt = esc(cellText(v, s, head[k])), href = linkFor(head[k], i, r);
-              return "<td>" + (href ? '<a class="dlink" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + txt + "</a>" : txt) + "</td>";
+              var txt = esc(cellText(v, s, head[k])), href = linkFor(head[k], i, r), rs = ruleFor(s, head[k], v);
+              return "<td" + (rs ? ' class="drule" style="' + esc(rs) + '"' : "") + ">" + (href ? '<a class="dlink" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + txt + "</a>" : txt) + "</td>";
             }).join("") + "</tr>";
         }).join("") + "</tbody></table></div>";
-      if (clickCol && C.cross_filter !== false) body.querySelectorAll("tr.click").forEach(function (tr) { tr.addEventListener("click", function (e) { if (e.target.closest("a")) return; toggleValue(clickCol, tr.getAttribute("data-v")); }); });
+      if (clickCol && CLICK) body.querySelectorAll("tr.click").forEach(function (tr) { tr.addEventListener("click", function (e) { if (e.target.closest("a")) return; toggleValue(clickCol, tr.getAttribute("data-v")); }); });
     }
     // Set several column filters at once (a heatmap cell, a pivot cell, a treemap block); the same click again clears them.
     function pickAll(pairs) {
-      pairs = pairs.filter(function (p) { return p[0] && T[p[0]] !== "time" && p[1] != null; });
-      if (!pairs.length || C.cross_filter === false) return;
+      pairs = pairs.filter(function (p) { return p[0] && T[p[0]] !== "time" && p[1] != null && !OTHERS[p[1]]; });
+      if (!pairs.length || !CLICK) return;
+      if (C.drill && clickTile >= 0) return drillMenu(clickTile, pairs, function () { applyPairs(pairs); });
+      applyPairs(pairs);
+    }
+    function applyPairs(pairs) {
+      if (C.cross_filter === false) return;
       var on = pairs.every(function (p) { var f = S.f[p[0]] || []; return f.length === 1 && f[0] === String(p[1]); });
       pairs.forEach(function (p) { if (on) delete S.f[p[0]]; else S.f[p[0]] = [String(p[1])]; });
       refresh();
@@ -982,7 +1274,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
           pickAll(pairs);
         });
       });
-      body.querySelectorAll("th.prh[data-c]").forEach(function (th) { th.addEventListener("click", function () { if (T[th.getAttribute("data-c")] !== "time" && C.cross_filter !== false) toggleValue(th.getAttribute("data-c"), th.getAttribute("data-v")); }); });
+      body.querySelectorAll("th.prh[data-c]").forEach(function (th) { th.addEventListener("click", function () { if (T[th.getAttribute("data-c")] !== "time" && CLICK) toggleValue(th.getAttribute("data-c"), th.getAttribute("data-v")); }); });
     }
 
     // ---- Chart.js: line, bar, area, pie, scatter, bubble
@@ -1002,7 +1294,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       });
     }
     // The group value a dataset stands for (not the merged "other", empty values or the value2 line).
-    function groupOf(ds) { return ds && !ds.yAxisID && ds.label !== "other" && ds.label !== "(empty)" ? String(ds.label) : null; }
+    function groupOf(ds) { return ds && !ds.yAxisID && !ds.__prev && ds.label !== "other" && ds.label !== "(empty)" ? String(ds.label) : null; }
     function drawChart(s, idx) {
       if (!s.x) return empty("Pick an X column in this tile's settings (⋯).");
       if (s.facet && s.kind !== "pie") return facets(s, idx);
@@ -1026,6 +1318,14 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
                             borderColor: c2, backgroundColor: c2, pointRadius: r.labels.length > 60 ? 0 : 2, tension: 0.25, spanGaps: true, order: -1});
         last.head.push(s.label2 || s.value2); last.rows.forEach(function (row, n) { row.push(at[r.keys[n]]); });
       }
+      var cmp = !pie && !s.horizontal && isTime && s.x === C.time_column && (!s.group || s.stacked) ? compareOf(s, true) : null;
+      if (cmp) {  // the earlier period, moved forward onto this one's time axis, as a dashed line (the total when split)
+        var rp = series(Object.assign({}, s, {group: null}), tileRows(s, cmp.prev), cmp.fwd), pat = {};
+        rp.keys.forEach(function (k, n) { pat[k] = rp.series[0] ? rp.series[0].values[n] : null; });
+        data.datasets.push({label: cmp.what, data: r.keys.map(function (k) { return pat[k] === undefined ? null : pat[k]; }), type: "line", stack: "__prev", __prev: true,
+                            borderColor: "#9ca3af", backgroundColor: "#9ca3af", borderDash: [5, 4], borderWidth: 1.5, pointRadius: 0, tension: 0.25, spanGaps: true, fill: false, order: -2});
+        last.head.push(cmp.what); last.rows.forEach(function (row, n) { row.push(pat[r.keys[n]]); });
+      }
       var scales = pie ? {} : {x: {stacked: !!s.stacked, ticks: {maxRotation: isTime ? 0 : 45, autoSkip: isTime || r.labels.length > 30}}, y: {stacked: !!s.stacked, beginAtZero: true, ticks: {callback: function (v) { return fmtNum(v, s.format); }}}};
       if (s.value2 && !pie) scales.y2 = {position: "right", beginAtZero: true, grid: {drawOnChartArea: false}, ticks: {callback: function (v) { return fmtNum(v, s.format2); }}};
       if (s.horizontal && s.kind === "bar") { scales = {y: scales.x, x: scales.y}; scales.y.ticks = {autoSkip: r.labels.length > 40}; }
@@ -1034,12 +1334,12 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         plugins: {legend: {display: pie || data.datasets.length > 1, position: "bottom", labels: {boxWidth: 12},
           onClick: function (e, item, legend) {  // with a group, a legend entry filters to it (like clicking its bars); else show/hide
             var cur = spec(i), ds = legend.chart.data.datasets[item.datasetIndex], g = !pie && cur.group && ds && groupOf(ds);
-            if (g && C.cross_filter !== false) toggleValue(cur.group, g);
+            if (g && CLICK) toggleValue(cur.group, g);
             else window.Chart.defaults.plugins.legend.onClick.call(this, e, item, legend);
           }}, tooltip: {}},
         scales: scales,
         onClick: function (evt, els) {
-          var cur = spec(i); if (C.cross_filter === false || !chart) return;
+          var cur = spec(i); if (!CLICK || !chart) return;
           if (cur.group && !pie) {  // a stacked / grouped bar segment (or a line's point) filters to its group, e.g. status FAILURE
             var hit = chart.getElementsAtEventForMode(evt, "nearest", {intersect: true}, false), g = hit.length && groupOf(chart.data.datasets[hit[0].datasetIndex]);
             if (g) return toggleValue(cur.group, g);
@@ -1048,13 +1348,16 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
           var k = chart.__keys[els[0].index];
           if (T[cur.x] === "time") {  // a time bucket narrows the date range to it
             var b = cur.bucket || "day";
-            if (cur.x !== C.time_column || DERIVED[b]) return;
-            S.from = new Date(k).toISOString().slice(0, 10); S.to = new Date(nextT(k, b) - 86400000).toISOString().slice(0, 10);
-            if (b === "hour") S.to = S.from;
-            refresh();
+            var narrow = cur.x !== C.time_column || DERIVED[b] ? null : function () {
+              S.from = new Date(k).toISOString().slice(0, 10); S.to = new Date(nextT(k, b) - 86400000).toISOString().slice(0, 10);
+              if (b === "hour") S.to = S.from;
+              refresh();
+            };
+            if (C.drill && clickTile >= 0) return drillMenu(clickTile, [[cur.x, chart.data.labels[els[0].index], b, DERIVED[b] ? null : k]], narrow);
+            if (narrow && C.cross_filter !== false) narrow();
           } else toggleValue(cur.x, String(k));
         },
-        onHover: function (evt, els) { evt.native.target.style.cursor = els.length && C.cross_filter !== false && !derived ? "pointer" : "default"; }}, r.keys);
+        onHover: function (evt, els) { evt.native.target.style.cursor = els.length && CLICK && !derived ? "pointer" : "default"; }}, r.keys);
     }
     // small multiples: one mini chart per value of facet (12 at most), sharing the x categories and the y scale
     function facets(s, idx) {
@@ -1074,7 +1377,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         vals.forEach(function (v, f) {
           var cellBox = el("div", "dfacet" + (sel.length && sel.indexOf(v) < 0 ? " dim" : "")), h = el("div", "dfh", v + " (" + cnt[v].toLocaleString() + ")"), cw = el("div", "dfc"), cv = el("canvas");
           cw.appendChild(cv); cellBox.appendChild(h); cellBox.appendChild(cw); wrap.appendChild(cellBox);
-          h.addEventListener("click", function () { if (C.cross_filter !== false && T[s.facet] !== "time") toggleValue(s.facet, v); });
+          h.addEventListener("click", function () { if (CLICK && T[s.facet] !== "time") toggleValue(s.facet, v); });
           minis.push(new window.Chart(cv, {type: s.kind === "area" ? "line" : s.kind, data: {labels: all.labels, datasets: names.map(function (nm, n) {
               var x = per[f].filter(function (y) { return y.name === nm; })[0], c = PALETTE[n % PALETTE.length];
               return {label: nm, data: x ? x.values : [], borderColor: c, backgroundColor: s.kind === "area" ? c + "55" : c, fill: s.kind === "area", pointRadius: 0, borderWidth: s.kind === "bar" ? 0 : 1.5, tension: 0.25, spanGaps: true, stack: s.stacked ? "s" : undefined};
@@ -1112,8 +1415,8 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         plugins: {legend: {display: names.length > 1, position: "bottom", labels: {boxWidth: 12}},
                   tooltip: {callbacks: {label: function (c) { var p = c.raw; return (names.length > 1 ? c.dataset.label + ": " : "") + s.x + " " + fx(p.x) + ", " + s.y + " " + fmtNum(p.y, s.format) + (bubble ? ", " + s.size + " " + fmtNum(p.z) : ""); }}}},
         scales: {x: {type: "linear", title: {display: true, text: s.x}, ticks: {callback: fx}}, y: {title: {display: true, text: s.y}, ticks: {callback: function (v) { return fmtNum(v, s.format); }}}},
-        onClick: function (evt, els) { var cur = spec(i); if (els.length && cur.group && C.cross_filter !== false && chart) toggleValue(cur.group, chart.data.datasets[els[0].datasetIndex].label); },
-        onHover: function (evt, els) { evt.native.target.style.cursor = els.length && s.group && C.cross_filter !== false ? "pointer" : "default"; }}, null);
+        onClick: function (evt, els) { var cur = spec(i); if (els.length && cur.group && CLICK && chart) toggleValue(cur.group, chart.data.datasets[els[0].datasetIndex].label); },
+        onHover: function (evt, els) { evt.native.target.style.cursor = els.length && s.group && CLICK ? "pointer" : "default"; }}, null);
     }
 
     // ---- ECharts: heatmap, sankey, network graph, chord, tree, treemap, sunburst
@@ -1193,7 +1496,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
           links: list, lineStyle: {color: "gradient", opacity: 0.35}, label: {formatter: function (q) { return name(q.name); }, fontSize: 11}}]
       }, function (q) {
         if (q.dataType === "edge") pickAll([[p[level(q.data.source)], name(q.data.source)], [p[level(q.data.target)], name(q.data.target)]]);
-        else if (C.cross_filter !== false && T[p[level(q.name)]] !== "time") toggleValue(p[level(q.name)], name(q.name));
+        else if (CLICK && T[p[level(q.name)]] !== "time") toggleValue(p[level(q.name)], name(q.name));
       });
     }
     function network(s, idx) {
@@ -1227,7 +1530,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
                     force: {repulsion: 160, edgeLength: [40, 140], gravity: 0.08}, label: {show: names.length <= 40, position: "right", fontSize: 11},
                     lineStyle: {opacity: 0.5, curveness: 0.12, color: "source"}, emphasis: {focus: "adjacency"}}]};
       echart(opt, function (q) {
-        if (C.cross_filter === false) return;
+        if (!CLICK) return;
         if (q.dataType === "edge") pickAll([[s.source, q.data.source], [s.target, q.data.target]]);
         else if (q.dataType === "node" || q.name) toggleValue(colOf(q.name), q.name);
       });
@@ -1282,8 +1585,10 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       var m = {}, b = s.bucket || "day";
       idx.forEach(function (n) { var k = s.x ? axisKey(n, s.x, b) : "all"; if (k == null) return; add(m[k] = m[k] || acc(), valueCol ? cell(n, valueCol) : (agg === "count_distinct" ? cell(n, s.x) : 1), agg); });
       var tot = {}; for (var k in m) tot[k] = result(m[k], agg) || 0;
-      var keys = s.x ? axisOrder(s.x, b, Object.keys(m), tot) : Object.keys(m);
-      return keys.slice(0, Number(s.limit) || 25).map(function (k) { return {k: k, v: result(m[k], agg)}; });
+      var keys = s.x ? axisOrder(s.x, b, Object.keys(m), tot) : Object.keys(m), topN = Number(s.top_n) || 0;
+      if (topN && s.x && keys.length > topN) { var rest = keys.slice(topN), o = acc(), ol = otherLabel(rest.length); rest.forEach(function (k) { merge(o, m[k]); }); m[ol] = o; keys = keys.slice(0, topN).concat([ol]); }
+      else keys = keys.slice(0, Number(s.limit) || 25);
+      return keys.map(function (k) { return {k: k, v: result(m[k], agg)}; });
     }
     function rose(s, idx) {
       if (!s.x) return empty("Pick an X column in this tile's settings (⋯).");
@@ -1294,7 +1599,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         legend: {bottom: 0, type: "scroll"},
         series: [{type: "pie", roseType: "area", radius: ["12%", "78%"], center: ["50%", "46%"], itemStyle: {borderRadius: 4},
           label: {fontSize: 11}, data: r.map(function (d) { return {name: d.k, value: d.v, itemStyle: sel.length && sel.indexOf(d.k) < 0 ? {opacity: 0.3} : undefined}; })}]},
-        function (q) { if (C.cross_filter !== false && T[s.x] !== "time") toggleValue(s.x, q.name); });
+        function (q) { if (CLICK && T[s.x] !== "time") toggleValue(s.x, q.name); });
     }
     function polarBar(s, idx) {
       if (!s.x) return empty("Pick an X column in this tile's settings (⋯).");
@@ -1306,7 +1611,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         radiusAxis: {axisLabel: {formatter: tipFmt(s), fontSize: 9}, splitLine: {lineStyle: {opacity: 0.25}}},
         series: [{type: "bar", coordinateSystem: "polar", barWidth: "80%",
           data: r.map(function (d, n) { return {value: d.v, name: d.k, itemStyle: {color: PALETTE[n % PALETTE.length], opacity: sel.length && sel.indexOf(d.k) < 0 ? 0.3 : 1}}; })}]},
-        function (q) { if (C.cross_filter !== false && T[s.x] !== "time") toggleValue(s.x, q.name); });
+        function (q) { if (CLICK && T[s.x] !== "time") toggleValue(s.x, q.name); });
     }
     function radar(s, idx) {
       var agg = aggOf(s), axes = listOf(s.columns), byCol = axes.length > 0;
@@ -1328,7 +1633,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         radar: {indicator: axes.map(function (c, j) { return {name: c, max: mx[j]}; }), radius: "64%", center: ["50%", "48%"], axisName: {fontSize: 11}},
         series: [{type: "radar", areaStyle: {opacity: 0.15}, symbolSize: 4,
           data: names.map(function (g, n) { return {name: g, value: vals[n], lineStyle: {opacity: s.group && (S.f[s.group] || []).length && S.f[s.group].indexOf(g) < 0 ? 0.25 : 1}}; })}]},
-        function (q) { if (s.group && C.cross_filter !== false) toggleValue(s.group, q.name); });
+        function (q) { if (s.group && CLICK) toggleValue(s.group, q.name); });
     }
     function gauge(s, idx) {
       if (s.group) return multiGauge(s, idx);
@@ -1372,7 +1677,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       echart({grid: {left: 8, right: 24, top: 8, bottom: 8, containLabel: true}, tooltip: {trigger: "axis", axisPointer: {type: "shadow"},
           formatter: function (ps) { var d = r[ps[0].dataIndex]; return esc(d.k) + "<br>actual <b>" + esc(fmtNum(d.v, s.format)) + "</b>" + (d.g != null ? "<br>goal " + esc(fmtNum(d.g, s.format)) : ""); }},
         xAxis: {type: "value", max: mx, axisLabel: {formatter: tipFmt(s)}, splitLine: {show: false}}, yAxis: {type: "category", data: labels, inverse: true, axisTick: {show: false}},
-        series: series}, function (q) { if (s.x && T[s.x] !== "time" && C.cross_filter !== false && q.seriesName === "actual") toggleValue(s.x, labels[q.dataIndex]); });
+        series: series}, function (q) { if (s.x && T[s.x] !== "time" && CLICK && q.seriesName === "actual") toggleValue(s.x, labels[q.dataIndex]); });
     }
     function spiral(s, idx) {
       var tc = s.x || C.time_column; if (!tc || T[tc] !== "time") return empty("A spiral needs a time column as X.");
@@ -1471,7 +1776,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
                    tooltip: {callbacks: {label: function (c) { var p = c.raw; return (names.length > 1 ? c.dataset.label + ": " : "") + fx(p.x[0]) + " → " + fx(p.x[1]) + (xt ? " (" + fmtNum((p.x[1] - p.x[0]) / 1000, "duration") + ")" : ""); }}}},
          scales: {x: {type: "linear", min: Math.min.apply(null, sorted.map(function (n) { return tv(n, s.x); })), ticks: {callback: fx, maxRotation: 0, autoSkip: true}},
                   y: {type: "category", ticks: {autoSkip: ylabels.length > 40}}},
-         onClick: function (evt, els) { if (els.length && s.group && C.cross_filter !== false && chart) toggleValue(s.group, chart.data.datasets[els[0].datasetIndex].label); }}, null);
+         onClick: function (evt, els) { if (els.length && s.group && CLICK && chart) toggleValue(s.group, chart.data.datasets[els[0].datasetIndex].label); }}, null);
     }
     function quantile(sorted, q) { if (!sorted.length) return null; var p = (sorted.length - 1) * q, lo = Math.floor(p), hi = Math.ceil(p); return sorted[lo] + (sorted[hi] - sorted[lo]) * (p - lo); }
     // Fan: per time bucket, the median with 25-75% and 10-90% bands of value (or given lower/upper columns around value)
@@ -1534,7 +1839,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
          plugins: {legend: {display: g.names.length > 1, position: "bottom", labels: {boxWidth: 12}}, tooltip: {}},
          scales: {x: {stacked: true, ticks: {maxRotation: 0, autoSkip: true}}, y: {stacked: true, beginAtZero: true, title: {display: true, text: "rows"}}},
          onClick: function (evt, els) {  // a bin sets a range filter on the column
-           if (!els.length || C.cross_filter === false) return; var j = els[0].index, cur = S.r[c];
+           if (!els.length || !CLICK) return; var j = els[0].index, cur = S.r[c];
            S.r[c] = cur && cur[0] === edges[j] && cur[1] === edges[j + 1] ? [null, null] : [edges[j], edges[j + 1]]; refresh();
          }}, null);
     }
@@ -1583,7 +1888,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       if (!violin) series.push({type: "scatter", name: "outliers", symbolSize: 4, itemStyle: {color: PALETTE[1], opacity: 0.6}, data: [].concat.apply([], st.map(function (x, n) { return sample(x.out, 200).map(function (v) { return [n, v]; }); }))});
       echart({tooltip: {trigger: "item"}, grid: {left: 8, right: 12, top: 12, bottom: 8, containLabel: true},
         xAxis: {type: "category", data: g.names, axisLabel: {interval: 0, rotate: g.names.length > 6 ? 30 : 0}}, yAxis: {type: "value", scale: true, axisLabel: {formatter: tipFmt(s)}, splitLine: {lineStyle: {opacity: 0.3}}},
-        series: series}, function (q) { var k = g.names[q.dataIndex]; if (s.x && T[s.x] !== "time" && C.cross_filter !== false && k != null && q.seriesType === "boxplot") toggleValue(s.x, k); });
+        series: series}, function (q) { var k = g.names[q.dataIndex]; if (s.x && T[s.x] !== "time" && CLICK && k != null && q.seriesType === "boxplot") toggleValue(s.x, k); });
     }
     // ---- time: candlestick, stream graph
     function candlestick(s, idx) {
@@ -1615,7 +1920,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       var data = []; r.series.forEach(function (x) { r.labels.forEach(function (l, n) { data.push([l, x.values[n] || 0, x.name]); }); });
       echart({tooltip: {trigger: "axis", axisPointer: {type: "line"}}, legend: {bottom: 0, type: "scroll", data: r.series.map(function (x) { return x.name; })},
         singleAxis: {type: "time", top: 10, bottom: 50, axisLabel: {hideOverlap: true}}, series: [{type: "themeRiver", data: data, label: {show: false}, emphasis: {focus: "self"}}]},
-        function (q) { if (q.data && C.cross_filter !== false) toggleValue(s.group, q.data[2]); });
+        function (q) { if (q.data && CLICK) toggleValue(s.group, q.data[2]); });
     }
     // ---- parts of a whole: waterfall, funnel, waffle, marimekko
     function waterfall(s, idx) {
@@ -1633,7 +1938,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         series: [{type: "bar", stack: "w", silent: true, itemStyle: {color: "transparent"}, data: base},
                  {type: "bar", stack: "w", name: "increase", data: up.map(function (v, n) { return {value: v, itemStyle: {color: n === tot ? PALETTE[0] : "#1f9d8b", opacity: sel.length && n < tot && sel.indexOf(labels[n]) < 0 ? 0.3 : 1}}; })},
                  {type: "bar", stack: "w", name: "decrease", data: down.map(function (v, n) { return {value: v, itemStyle: {color: n === tot ? PALETTE[0] : "#e2603f", opacity: sel.length && n < tot && sel.indexOf(labels[n]) < 0 ? 0.3 : 1}}; })}]},
-        function (q) { if (q.dataIndex < tot && T[s.x] !== "time" && C.cross_filter !== false) toggleValue(s.x, labels[q.dataIndex]); });
+        function (q) { if (q.dataIndex < tot && T[s.x] !== "time" && CLICK) toggleValue(s.x, labels[q.dataIndex]); });
     }
     function funnel(s, idx) {
       if (!s.x) return empty("Pick the stage column as X in this tile's settings (⋯).");
@@ -1645,7 +1950,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         series: [{type: "funnel", sort: order.length ? "none" : "descending", left: "8%", width: "84%", top: 8, bottom: 8, gap: 2, minSize: "8%",
           label: {position: "inside", formatter: function (q) { return q.name + "  " + fmtNum(q.value, s.format === "percent" ? "percent" : "compact"); }, fontSize: 11},
           data: r.map(function (d) { return {name: d.k, value: d.v, itemStyle: sel.length && sel.indexOf(d.k) < 0 ? {opacity: 0.3} : undefined}; })}]},
-        function (q) { if (T[s.x] !== "time" && C.cross_filter !== false) toggleValue(s.x, q.name); });
+        function (q) { if (T[s.x] !== "time" && CLICK) toggleValue(s.x, q.name); });
     }
     function waffle(s, idx) {
       if (!s.x) return empty("Pick an X column in this tile's settings (⋯).");
@@ -1657,7 +1962,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       r.forEach(function (d, n) { for (var j = 0; j < cellsN[n]; j++) sq.push('<i title="' + esc(d.k) + ": " + esc(fmtNum(d.v, s.format)) + '" data-v="' + esc(d.k) + '" style="background:' + PALETTE[n % PALETTE.length] + (sel.length && sel.indexOf(d.k) < 0 ? "40" : "") + '"></i>'); });
       body.innerHTML = '<div class="dwaffle"><div class="dwgrid">' + sq.join("") + '</div><div class="dwleg">' + r.map(function (d, n) { return '<span data-v="' + esc(d.k) + '"><i style="background:' + PALETTE[n % PALETTE.length] + '"></i>' + esc(d.k) + " <b>" + cellsN[n] + "%</b></span>"; }).join("") + "</div></div>";
       last = {head: [s.x, s.value ? agg + " of " + s.value : agg, "squares (of 100)"], rows: r.map(function (d, n) { return [d.k, d.v, cellsN[n]]; })};
-      if (T[s.x] !== "time" && C.cross_filter !== false) body.querySelectorAll("[data-v]").forEach(function (e) { e.addEventListener("click", function () { if (e.getAttribute("data-v") !== "other") toggleValue(s.x, e.getAttribute("data-v")); }); });
+      if (T[s.x] !== "time" && CLICK) body.querySelectorAll("[data-v]").forEach(function (e) { e.addEventListener("click", function () { if (e.getAttribute("data-v") !== "other") toggleValue(s.x, e.getAttribute("data-v")); }); });
     }
     function marimekko(s, idx) {
       if (!s.x || !s.group) return empty("Pick X (column widths) and Split by (segments) in this tile's settings (⋯).");
@@ -1682,7 +1987,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
             return {type: "rect", shape: {x: a[0] + 1, y: a[1] + 1, width: Math.max(0, w - 2), height: Math.max(0, h - 2)},
                     style: {fill: PALETTE[n % PALETTE.length], opacity: sel.length && sel.indexOf(String(r.keys[j])) < 0 ? 0.3 : 0.9, text: n === 0 ? lab : "", textFill: "#fff", fontSize: 10}};
           }}; })},
-        function (q) { var j = q.value && q.value[5]; if (j != null && T[s.x] !== "time" && C.cross_filter !== false) toggleValue(s.x, String(r.keys[j])); });
+        function (q) { var j = q.value && q.value[5]; if (j != null && T[s.x] !== "time" && CLICK) toggleValue(s.x, String(r.keys[j])); });
     }
     // ---- relations: parallel coordinates, arc diagram, org chart
     function parallel(s, idx) {
@@ -1711,7 +2016,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
             label: {show: true, position: "bottom", rotate: names.length > 8 ? 45 : 0, fontSize: 10, align: names.length > 8 ? "right" : "center"}}; }),
           links: list.map(function (e) { var i = names.indexOf(e.source), j = names.indexOf(e.target); return {source: e.source, target: e.target, value: e.value, lineStyle: {width: 1 + 6 * e.value / emax, curveness: i < j ? 0.6 : -0.6}}; }),
           lineStyle: {color: "source", opacity: 0.45}, emphasis: {focus: "adjacency"}, edgeSymbol: ["none", "arrow"], edgeSymbolSize: 5}]},
-        function (q) { if (C.cross_filter === false) return; if (q.dataType === "edge") pickAll([[s.source, q.data.source], [s.target, q.data.target]]); else toggleValue(s.source, q.name); });
+        function (q) { if (!CLICK) return; if (q.dataType === "edge") pickAll([[s.source, q.data.source], [s.target, q.data.target]]); else toggleValue(s.source, q.name); });
     }
     function org(s, idx) {
       if (!s.item || !s.parent) return empty("Pick the Item (each box) and its Parent column in this tile's settings (⋯).");
@@ -1822,7 +2127,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
           onEachFeature: function (f, lyr) {
             var k = regionOf(f);
             lyr.bindTooltip(esc(nameOf(f)) + (k ? ": <b>" + esc(fmtNum(vals[k], s.format)) + "</b>" : ": no data"), {sticky: true});
-            if (k) lyr.on("click", function () { if (C.cross_filter !== false) toggleValue(s.region, raw[k]); });
+            if (k) lyr.on("click", function () { if (CLICK) toggleValue(s.region, raw[k]); });
           }
         }).addTo(map);
         var hit = L.featureGroup(); layer.eachLayer(function (l) { if (regionOf(l.feature)) hit.addLayer(L.geoJSON(l.feature)); });
@@ -1839,8 +2144,46 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
         legend.addTo(map); mapExtras.push(legend);
       }).catch(function (e) { if (my === drawId) empty("Couldn't load the region shapes (" + e.message + ")."); });
     }
+    // the edit bar: drag handle, title, width, height, tab, move, remove (edit mode only)
+    function drawEdbar() {
+      if (!edbar) return;
+      edbar.hidden = !S.edit; if (!S.edit) { edbar.innerHTML = ""; return; }
+      if (edbar.childNodes.length) return;
+      var t = bake(i), mk = function (tag, cls, text) { var e = el(tag, cls, text); edbar.appendChild(e); return e; };
+      var h = mk("span", "dhandle", "⠿"); h.title = "Drag to reorder";
+      h.addEventListener("pointerdown", function (e) {  // pointer events, so it works with a mouse, a pen or a finger
+        e.preventDefault(); box.classList.add("ddragging");
+        var over = null;
+        var move = function (ev) {
+          var t = document.elementFromPoint(ev.clientX, ev.clientY), b = t && t.closest ? t.closest(".dtile") : null;
+          if (over && over !== b) over.classList.remove("ddropto");
+          over = b && b !== box ? b : null; if (over) over.classList.add("ddropto");
+        };
+        var up = function () {
+          document.removeEventListener("pointermove", move); document.removeEventListener("pointerup", up); box.classList.remove("ddragging");
+          if (!over) return; over.classList.remove("ddropto");
+          var to = -1; tiles.forEach(function (t, n) { if (t.box === over) to = n; }); if (to >= 0) moveTile(i, to);
+        };
+        document.addEventListener("pointermove", move); document.addEventListener("pointerup", up);
+      });
+      var ti = mk("input"); ti.value = t.title || ""; ti.setAttribute("aria-label", "Tile title");
+      ti.addEventListener("change", function () { editTile(i, {title: ti.value}); });
+      var pick = function (label, k, opts, cur) {
+        var s = el("select"); s.setAttribute("aria-label", label); s.title = label;
+        opts.forEach(function (o) { var op = el("option", null, o[1]); op.value = o[0]; if (String(cur) === o[0]) op.selected = true; s.appendChild(op); });
+        s.addEventListener("change", function () { var o = {}; o[k] = k === "width" ? Number(s.value) : s.value || null; editTile(i, o); });
+        edbar.appendChild(s);
+      };
+      pick("Width", "width", [["1", "¼ width"], ["2", "½ width"], ["3", "¾ width"], ["4", "full width"]], t.width || 2);
+      pick("Height", "height", [["", "default height"], ["s", "small"], ["m", "medium"], ["l", "large"]], t.height || "");
+      if (TABS.length) pick("Tab", "tab", [["", "every tab"]].concat(TABS.map(function (x) { return [x, x]; })), t.tab || "");
+      var mv = function (label, aria, fn) { var b = mk("button", "dbtn", label); b.type = "button"; b.setAttribute("aria-label", aria); b.addEventListener("click", fn); };
+      mv("◀", "Move earlier", function () { moveTile(i, i - 1); }); mv("▶", "Move later", function () { moveTile(i, i + 1); });
+      mv("✕", "Remove tile", function () { removeTile(i); });
+    }
+    function destroy() { teardown(); box.remove(); }
     rebuild();
-    return {render: render, rebuild: rebuild, box: box};
+    return {render: render, rebuild: rebuild, box: box, destroy: destroy, drawEdbar: drawEdbar, openMenu: function () { ctl.hidden = false; }};
   }
 
   // charts take their text and grid colors from the theme: redraw them when it changes
@@ -1869,6 +2212,98 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
       else console.warn("live refresh failed:", e.message);
     });
   }
+  // ---- edit mode (dashboard.editable): add, remove, resize, reorder and re-configure tiles. Each change "bakes" the tile menu
+  // settings into the tiles list, which goes into the URL (L=); Export YAML writes that list as the dashboard's tiles block.
+  function bake(n) {  // tile n as YAML would say it: its settings plus the menu's, without drill steps or empty values
+    var t = C.tiles[n], o = S.tiles[n] || {}, s = {title: t.title, kind: t.kind}, k;
+    for (k in t) s[k] = t[k];
+    for (k in o) if (k !== "drill") s[k] = o[k] === "" ? null : (LISTS[k] ? listOf(o[k]) : o[k]);
+    ["width", "top_n", "bins", "limit"].forEach(function (f) { if (s[f] != null && !isNaN(Number(s[f]))) s[f] = Number(s[f]); });
+    for (k in s) if (s[k] == null || (Array.isArray(s[k]) && !s[k].length)) delete s[k];
+    return s;
+  }
+  function bakeAll() { return C.tiles.map(function (_, n) { return bake(n); }); }
+  function b64(o) { return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function commitLayout(list) {
+    C.tiles = list.map(cleanTile).filter(Boolean); S.tiles = {}; S.layout = b64(C.tiles);
+    rebuildGrid(); refresh();
+  }
+  function rebuildGrid() {
+    closeMenu(); tiles.forEach(function (t) { t.destroy(); }); tiles = [];
+    TABS.length = 0; C.tiles.forEach(function (t) { if (t.tab && TABS.indexOf(t.tab) < 0) TABS.push(t.tab); });
+    if (TABS.length && !tabBar.parentNode) root.insertBefore(tabBar, C.editable ? editBar : grid);
+    if (!TABS.length && tabBar.parentNode) tabBar.remove();
+    C.tiles.forEach(function (_, n) { tiles.push(makeTile(n)); });
+  }
+  function editTile(n, o) { var list = bakeAll(); for (var k in o) { if (o[k] == null) delete list[n][k]; else list[n][k] = o[k]; } commitLayout(list); }
+  function moveTile(from, to) { if (to < 0 || to >= C.tiles.length || from === to) return; var list = bakeAll(), t = list.splice(from, 1)[0]; list.splice(to, 0, t); commitLayout(list); }
+  function removeTile(n) { var list = bakeAll(); list.splice(n, 1); commitLayout(list); }
+  function addTile(t) {
+    if (TABS.length && !t.tab) t.tab = activeTab();
+    var list = bakeAll(); list.push(t); commitLayout(list);
+    var last = tiles[tiles.length - 1]; if (last) { last.openMenu(); last.box.scrollIntoView({behavior: "smooth", block: "center"}); }
+  }
+  function firstCol(test) { return D.columns.filter(test)[0] || null; }
+  function setEditing(on) {
+    S.edit = !!on; root.classList.toggle("dedit", S.edit); editBar.hidden = !S.edit;
+    if (S.edit && !editBar.childNodes.length) {
+      editBar.appendChild(el("span", null, "Editing: drag ⠿ to reorder, size and remove from each tile's bar, configure with ⋯."));
+      var btn = function (label, fn, cls) { var b = el("button", "dbtn" + (cls ? " " + cls : ""), label); b.type = "button"; b.addEventListener("click", fn); editBar.appendChild(b); return b; };
+      btn("+ Chart", function () { var x = firstCol(function (c) { return T[c] === "text"; }) || D.columns[0]; addTile({title: "New chart", kind: "bar", x: x, width: 2}); });
+      btn("+ Number", function () { addTile({title: "New number", kind: "number", width: 1}); });
+      btn("+ Text", function () { addTile({title: "Notes", kind: "text", text: "Write **markdown** here.", width: 2}); });
+      btn("Export YAML", exportYaml);
+      if (S.layout) btn("Discard edits", function () { S.layout = ""; S.tiles = {}; save(); location.reload(); });
+    }
+    if (!S.edit) editBar.innerHTML = "";
+    save(); tiles.forEach(function (t) { t.drawEdbar(); });
+  }
+  // ---- Export YAML: the tiles block, ready to paste under dashboard: in the component's YAML
+  function yScalar(v) {
+    if (v === null || v === undefined) return "null";
+    if (typeof v === "number" || typeof v === "boolean") return String(v);
+    var s = String(v);
+    return /^[A-Za-z_][\w .\/()-]*$/.test(s) && !/^(true|false|yes|no|on|off|null|y|n)$/i.test(s) && !/\s$/.test(s) ? s : JSON.stringify(s);
+  }
+  function yFlow(v) {
+    if (Array.isArray(v)) return "[" + v.map(yFlow).join(", ") + "]";
+    if (v && typeof v === "object") return "{" + Object.keys(v).map(function (k) { return yScalar(k) + ": " + yFlow(v[k]); }).join(", ") + "}";
+    return yScalar(v);
+  }
+  function tilesYaml(list) {
+    var out = ["tiles:"], dflt = C.tile_defaults || {};
+    list.forEach(function (t) {
+      var first = true;
+      Object.keys(t).forEach(function (k) {
+        var v = t[k]; if (v == null || v === "" || (k !== "kind" && dflt[k] === v)) return;
+        var pre = first ? "  - " : "    "; first = false;
+        if (typeof v === "string" && v.indexOf("\n") >= 0) out.push(pre + k + ": |-\n" + v.replace(/\s+$/, "").split("\n").map(function (l) { return "      " + l; }).join("\n"));
+        else if (Array.isArray(v) && v.some(function (x) { return x && typeof x === "object"; })) { out.push(pre + k + ":"); v.forEach(function (x) { out.push("      - " + yFlow(x)); }); }
+        else out.push(pre + k + ": " + yFlow(v));
+      });
+      if (first) out.push("  - {}");
+    });
+    return out.join("\n") + "\n";
+  }
+  function exportYaml() {
+    closeModal();
+    var yaml = tilesYaml(bakeAll());
+    modal = el("div", "dmodal"); modal.setAttribute("role", "dialog"); modal.setAttribute("aria-modal", "true");
+    var card = el("div", "dmcard"), head = el("div", "dmhead"), ta = el("textarea", "dyaml"), note = el("span", "dcount", "");
+    head.appendChild(el("h3", null, "Export YAML: paste under dashboard: in the component's YAML"));
+    var copy = el("button", "dbtn", "Copy"), x = el("button", "dbtn", "Close"); copy.type = x.type = "button";
+    head.appendChild(note); head.appendChild(copy); head.appendChild(x);
+    ta.value = yaml; ta.readOnly = true; ta.setAttribute("aria-label", "Tiles YAML");
+    var doCopy = function () {
+      var done = function () { note.textContent = "Copied"; }, fallback = function () { ta.select(); try { document.execCommand("copy"); done(); } catch (e) { note.textContent = "Select and copy"; } };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(yaml).then(done, fallback); else fallback();
+    };
+    copy.addEventListener("click", doCopy); x.addEventListener("click", closeModal);
+    var bodyEl = el("div", "dmbody"); bodyEl.appendChild(ta);
+    card.appendChild(head); card.appendChild(bodyEl); modal.appendChild(card);
+    modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+    document.body.appendChild(modal); doCopy();
+  }
   function refresh() {
     if (C.live && live.started) liveFetch(false);
     save();
@@ -1881,6 +2316,7 @@ html.embed .chatwrap{max-width:none;min-height:100vh;padding:0 14px 6px}html.emb
   function start() {
     buildFilters();
     C.tiles.forEach(function (_, i) { tiles.push(makeTile(i)); });
+    if (S.edit) setEditing(true);
     refresh();
   }
   if (!C.live) start();
