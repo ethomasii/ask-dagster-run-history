@@ -1,20 +1,20 @@
 {
   "site_type": "summary",
-  "generated_at": "2026-12-20T11:00:48.223686+00:00",
+  "generated_at": "2026-12-20T12:00:44.638469+00:00",
   "summary": {
     "period": "Last 7 days vs the 7 days before",
     "metrics": [
       {
         "label": "Runs",
-        "value": 638.0,
-        "previous": 158.0,
-        "change": 3.037974683544304
+        "value": 640.0,
+        "previous": 160.0,
+        "change": 3.0
       },
       {
         "label": "Failure rate",
-        "value": 0.05642633228840126,
-        "previous": 0.10759493670886076,
-        "change": -0.4755670293195648
+        "value": 0.05625,
+        "previous": 0.10625,
+        "change": -0.47058823529411764
       },
       {
         "label": "Failures",
@@ -24,9 +24,9 @@
       },
       {
         "label": "Avg duration",
-        "value": 81.4800676100629,
-        "previous": 132.83237974683544,
-        "change": -0.3865948365499786
+        "value": 81.42821630094045,
+        "previous": 131.83438125,
+        "change": -0.3823446089793026
       }
     ]
   }
