@@ -1,6 +1,6 @@
 {
   "site_type": "dashboard",
-  "generated_at": "2026-12-20T12:00:44.775420+00:00",
+  "generated_at": "2026-12-20T13:00:49.590127+00:00",
   "dashboard": {
     "tiles": [
       "Runs",
@@ -14,7 +14,7 @@
       "Failure rate by job",
       "50 most recent failures"
     ],
-    "rows": 800,
+    "rows": 804,
     "live": false
   }
 }
